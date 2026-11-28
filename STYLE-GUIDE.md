@@ -93,6 +93,30 @@ Elite FC is **epee-only**, so the word is redundant on anything about our club a
 - Master for Club Results rules: `sections.json` (`club-results.rules`). Those box rules are the same bar; they do not exhaust the rule's scope.
 - Applies to **every printed word**: the club results box, captions, leads, shorts, secondary copy, boards, notes, and deadlines.
 
+## 0e. Sound like a person wrote it (proposed 2026-11-28, branch `polish-and-voice`; not locked until Frank approves)
+
+A reader told Frank the paper "felt very AI". A review of Nos. 7 and 8 found the facts sound and the look fine; the tell was in how the words were built. These rules are for Clark when drafting. They are habits, not gates: `compose/voice_check.py` prints a WATCH line for the countable ones and never blocks a proof. Frank can overrule any of them for a given story.
+
+**The test for any sentence:** would one club parent say this to another at the strip? If not, say it the way they would.
+
+1. **Say a result once.** The results box carries the place. One more telling (headline or story) is plenty. Do not repeat it in the caption beside it. *No. 8 printed "15th of 136" four times on one page.*
+2. **Write a carried-over item again.** If a story runs a second week, open with what changed, cut it shorter, and give it a new headline. Never paste last week's paragraph. A standing table that has not changed can stay. *The holiday party paragraph ran word for word in Nos. 7 and 8.*
+3. **Stop when the useful facts run out.** No last line that points somewhere else, lists the other award winners, or adds a score from far away to fill the inch. A short story is fine; trim the copy or grow the photo instead. *"Parking details are on the convention center's website." "Duke beat North Carolina in their opener."*
+4. **Explain for this weekend, not for the rulebook.** An explainer answers the one or two questions a family has right now. Leave the rest of the rule out, and never write a formula into a sentence. *The SYC piece spelled out "((number of entries minus place plus 1) divided by the number of entries) times 100".*
+5. **Be uneven on purpose.** Spend the words on the one or two things that matter most to the club this week. Everything else gets two or three sentences. A page where every item has the same date-place-number-rule fullness reads as generated.
+6. **Take the facts from a club email, not the phrasing.** Announcement language reads as boilerplate in print, even when a person wrote it. *"Please mark your calendars; the club hopes you can join to celebrate everything we have accomplished" becomes "Everyone is welcome."*
+7. **Headlines and labels say the thing.** Say what happened or what to do. No "What X Is, and Why It Matters", no question-and-answer openers as a habit, and do not reuse a label idea ("next door") in the same or the next issue.
+8. **Make a caveat once.** One note in the box, or one sentence in the story, never both. *"Places are within each field, not the combined entry list" ran three times in No. 8.*
+9. **Go easy on a few constructions.** Each is fine once; in a pile they are the pattern readers notice: "X, not Y" contrasts (two an issue), em dashes in running text (four an issue), "official" as a filler word, openers that clear the throat before the fact ("Every so often...").
+10. **When a real person's words exist, print them.** If Frank passes along something a fencer, parent or coach actually said or wrote, it goes in quotation marks with the name. Never invent one (§0b) and never write around the gap with a made-up voice. An issue with no quote is still fine.
+
+**Keep doing this.** These lines from No. 8 are the target: plain, specific, a little dry.
+- "The official field was four fencers."
+- "Check tips and cords at home, not in line at the strip."
+- "Cobra this weekend is an SYC, so Youth 10 and Youth 12 entrants there check that box."
+
+**Check:** `python3 compose/voice_check.py issues/<date>/issue.html` (also runs on every compose). Read each WATCH line, fix the ones that are real, and leave the ones that are right for the story. The watch-phrase list in that file stays short; add a phrase only after it has shown up in a proof.
+
 ## 1. Page
 - US Letter, 1 sheet front + back = exactly 2 PDF pages. Never 1.5, never 3.
 - Margins: 0.5in sides/top, 0.4in bottom. No more, no less.
@@ -109,6 +133,20 @@ Elite FC is **epee-only**, so the word is redundant on anything about our club a
   comes from size and rules, not decoration.
 - Body: Times New Roman / Liberation Serif. Headlines: Arial Black / Arial bold. **Exception:** dateline edition word uses Playfair Display SC / Cinzel; dateline meta uses Libre Caslon Text (see §12).
 - B&W only. 100% black headlines and rules (1–2.5pt). No gray text under 10pt.
+
+## 2a. Polish layer (proposed 2026-11-28, branch `polish-and-voice`; not locked until Frank approves)
+
+Same layout, grid, sizes and word budgets as §1–§4. What changes is finish. All of it lives in one marked section at the end of `compose/template-a.css`; deleting that section returns the Nov. 24 look. Where this section and §2 disagree on a typeface or a rule weight, this section wins once Frank approves it.
+
+- **The typefaces travel with the file.** `gazette.font_css()` embeds them in each `issue.html` from `compose/fonts/`, so a proof looks the same on every machine. Before this, the look depended on which fonts the rendering computer had, and the bold headlines in Nos. 1–8 were a regular weight thickened by the browser.
+- **Headlines:** Playfair Display (black for the page-two feature, bold elsewhere), the same family as the edition line. Same sizes as §4.
+- **Body:** unchanged in shape and width (Liberation Serif, which matches Times New Roman letter for letter), so every word budget and fit still holds.
+- **Labels, table heads, footer:** Libre Franklin in real weights (bold for kickers and box titles, medium for table heads).
+- **Rules:** hairline (0.5pt) between columns; boxes get a 3pt top rule over a 0.75pt frame.
+- **Small touches:** a diamond each side of the edition word, echoing the nameplate; a two-line drop cap on the page-one lead and the page-two feature; a small diamond end mark closing each story; a hairline around photos; captions in serif italic; the photo credit as a small tracked label.
+- Still black and white only, still nothing below 7pt, still no symbols in or before headlines and box titles.
+- The fill instrument now reads a headline's top from its box, not from the font's taller text rectangle (`compose/render.py`, `inkTop`).
+- Sample: `prototype/polish-no8/compare.html` (No. 8 as published beside the same issue with this layer).
 
 ## 3. Grid: 3 columns
 - Body content flows in 3 columns (flex thirds or CSS columns). Rationale: reads like a newspaper,

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>En Garde Gazette No. 8: before and after the polish</title>
+<style>
+  :root { --bg:#f4f1ea; --fg:#1b1b1b; --mute:#5b5b5b; --card:#fff; --line:#cfc9bb; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#17181a; --fg:#ecebe7; --mute:#a7a7a2; --card:#222326; --line:#3a3b3f; } }
+  * { box-sizing: border-box; } body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 1500px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 30px; line-height:1.15; margin:0 0 6px; } h2 { font-size: 21px; margin: 34px 0 10px; }
+  p, li { max-width: 46em; } .mute { color: var(--mute); }
+  .pair { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+  @media (max-width: 800px) { .pair { grid-template-columns: 1fr; } }
+  figure { margin:0; background:var(--card); border:1px solid var(--line); padding:10px; border-radius:6px; }
+  figcaption { font: 600 13px/1.3 system-ui, sans-serif; letter-spacing:.06em; text-transform:uppercase; margin-bottom:8px; color:var(--mute); }
+  img { width:100%; height:auto; display:block; background:#fff; }
+  table { border-collapse: collapse; margin-top: 8px; } td, th { text-align:left; vertical-align:top; padding:7px 14px 7px 0; border-bottom:1px solid var(--line); }
+  th { font: 600 13px system-ui, sans-serif; letter-spacing:.05em; text-transform:uppercase; color:var(--mute); }
+  a { color: inherit; }
+</style></head><body><main>
+<h1>No. 8, before and after the polish</h1>
+<p class="mute">Same issue, same words, same layout. Left is No. 8 as published on Nov. 24. Right is the same recipe composed with the polish layer on the branch <b>polish-and-voice</b>. Click a page to open it full size. The print-ready file is <a href="no8-polished.pdf">no8-polished.pdf</a>.</p>
+
+<h2>Page one</h2>
+<div class="pair">
+  <figure><figcaption>Before (published)</figcaption><a href="before-p1.png"><img src="before-p1.png" alt="Page one of No. 8 as published"></a></figure>
+  <figure><figcaption>After (polish layer)</figcaption><a href="after-p1.png"><img src="after-p1.png" alt="Page one of No. 8 with the polish layer"></a></figure>
+</div>
+<h2>Page two</h2>
+<div class="pair">
+  <figure><figcaption>Before (published)</figcaption><a href="before-p2.png"><img src="before-p2.png" alt="Page two of No. 8 as published"></a></figure>
+  <figure><figcaption>After (polish layer)</figcaption><a href="after-p2.png"><img src="after-p2.png" alt="Page two of No. 8 with the polish layer"></a></figure>
+</div>
+
+<h2>What changed</h2>
+<table>
+<tr><th>Where</th><th>Before</th><th>After</th></tr>
+<tr><td>Headlines</td><td>Arial, with the bold faked by the browser</td><td>Playfair Display, the family the edition line already uses, in true bold</td></tr>
+<tr><td>Labels, table heads, footer</td><td>Arial</td><td>Libre Franklin in real weights</td></tr>
+<tr><td>Body text</td><td>Times</td><td>Unchanged in shape and width, so every story fits as before</td></tr>
+<tr><td>Edition line</td><td>Plain</td><td>A small diamond each side, echoing the nameplate</td></tr>
+<tr><td>Opening of the two long pieces</td><td>Plain</td><td>A two-line drop cap</td></tr>
+<tr><td>End of each story</td><td>Nothing</td><td>A small diamond end mark</td></tr>
+<tr><td>Boxes</td><td>Even 1.5pt frame</td><td>Heavy top rule over a fine frame</td></tr>
+<tr><td>Column rules</td><td>1pt</td><td>Hairline</td></tr>
+<tr><td>Photos</td><td>No edge; sans caption</td><td>Hairline edge; italic caption; credit as a small label</td></tr>
+<tr><td>Fonts</td><td>Whatever the rendering computer had</td><td>Carried inside the file, so every machine prints the same page</td></tr>
+</table>
+
+<h2>What did not change</h2>
+<ul>
+<li>The layout, the three-column grid, the nameplate, the corner lines, the footer wording, every type size and every word.</li>
+<li>Published Nos. 1 to 8. This is a trial copy; nothing in <code>issues/</code> was touched.</li>
+<li>Black and white only, and nothing smaller than 7pt.</li>
+</ul>
+<p class="mute">To drop the whole look: delete the section marked "Polish layer" at the end of <code>compose/template-a.css</code>. To drop one touch (say, the end marks), delete its few lines in that section.</p>
+</main></body></html>

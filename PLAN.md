@@ -52,6 +52,8 @@ The paper should **read like it knows it is a newsletter**: finite space, one sh
 
 Canonical home for voice = this §1b; STYLE-GUIDE §0a repeats the composition-facing brief so the weekly composer doesn’t miss it.
 
+**Proposed 2026-11-28 (branch `polish-and-voice`, not locked):** STYLE-GUIDE §0e adds ten drafting habits so the copy sounds like a person wrote it, with a warn-only check (`compose/voice_check.py`).
+
 
 ## 1c. Reality lock — invent nothing on real issues (locked 2026-10-07 — Frank)
 
