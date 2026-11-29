@@ -19,6 +19,8 @@ Going-forward home for the print compositor (adopted 2026-11-11 from the Fable d
 | `results_bar.py` | Inclusion-bar scan of printed "Nth of M" places (`check_issue` fails a below-bar place unless Frank marked `data-results-bar-ok`). |
 | `test_art_fixtures.py` | Chrome fixtures (writes only under `/tmp/gz-fixtures/`): `python3 compose/test_art_fixtures.py`. |
 | `recipe_template.py` | Starter recipe for the next issue. Copy it to `issues/<date>/recipe/compose.py` after the budget is approved. |
+| `voice_check.py` | STYLE-GUIDE §0e voice check, warn-only: repeated results, sentences carried over from the last issue, stock phrases. Runs on every compose; `python3 compose/voice_check.py issues/<date>/issue.html` runs it alone. Tests: `python3 compose/test_voice_check.py`. |
+| `fonts/` | The paper's typefaces (open licence), embedded into each `issue.html` by `gazette.font_css()`. See `fonts/README.md`. |
 | `vendor/` | `pyphen` (hyphenation), installed with `pip install --target compose/vendor pyphen`. |
 
 `prototype/render.py` is a thin shim that runs `compose/render.py`, so older commands still work. `prototype/` otherwise stays the historical layout sandbox (`monday-vN.html`).

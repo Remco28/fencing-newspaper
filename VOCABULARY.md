@@ -39,7 +39,10 @@ each with what it means *here*. New terms get added at the bottom with dates.
 - **Measure** — a column's text width (~2.3in here). Shorter measures read faster.
 - **Leading** — line spacing (~1.26× type size here). Never stretched to fake fullness.
 - **Point (pt)** — type size unit. Body 8.5pt; nothing below the 7pt floor, ever.
-- **Sans / serif** — headlines Arial Black (sans), body Times (serif).
+- **Sans / serif** — from No. 9: headlines Playfair Display (serif), labels and table heads Libre Franklin (sans), body Times-width serif. Nos. 1–8: headlines Arial Black.
+- **Drop cap** — the large first letter that opens the lead and the page-two feature. Set by the stylesheet.
+- **End mark** — the small diamond that closes each story. Set by the stylesheet.
+- **Keyline** — the hairline edge around a photo.
 - **Small caps / caps** — box titles and dateline style. Hierarchy without decoration.
 - **Tabular numerals** — digits that all share one width, so stacked numbers align.
 - **Hanging indent** — wrapped lines align under the text, not the label (scoreboard rows).

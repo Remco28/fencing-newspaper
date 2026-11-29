@@ -64,6 +64,32 @@ def base_css():
     return (ROOT / "compose" / "template-a.css").read_text(encoding="utf-8")
 
 
+# The paper's typefaces travel inside each issue.html (STYLE-GUIDE §2a), so a render looks
+# the same on every machine instead of falling back to whatever that machine has installed.
+# (family, weight, style, file in compose/fonts/). All are open-licence; see compose/fonts/README.md.
+FONT_FACES = (
+    ("Gazette Serif", 400, "normal", "serif-400"), ("Gazette Serif", 400, "italic", "serif-400i"),
+    ("Gazette Serif", 700, "normal", "serif-700"), ("Gazette Serif", 700, "italic", "serif-700i"),
+    ("Gazette Head", 700, "normal", "playfair-700"), ("Gazette Head", 900, "normal", "playfair-900"),
+    ("Gazette Head", 500, "italic", "playfair-500i"),
+    ("Gazette Sans", 400, "normal", "franklin-400"), ("Gazette Sans", 400, "italic", "franklin-400i"),
+    ("Gazette Sans", 600, "normal", "franklin-600"), ("Gazette Sans", 800, "normal", "franklin-800"),
+    ("Playfair Display SC", 700, "normal", "playfair-sc-700"),
+    ("Libre Caslon Text", 400, "normal", "caslon-400"), ("Libre Caslon Text", 400, "italic", "caslon-400i"),
+)
+
+
+def font_css():
+    """@font-face rules with the font files embedded as data URIs."""
+    import base64
+    out = []
+    for family, weight, style, name in FONT_FACES:
+        data = base64.b64encode((ROOT / "compose" / "fonts" / f"{name}.woff2").read_bytes()).decode("ascii")
+        out.append(f'  @font-face {{ font-family: "{family}"; font-weight: {weight}; font-style: {style}; '
+                   f'src: url(data:font/woff2;base64,{data}) format("woff2"); }}\n')
+    return "".join(out)
+
+
 # ----------------------------------------------------------------- typography
 _WORD = re.compile(r"(?<![\w/@.’'\-–—‑&#$­])([a-zà-ÿ]{7,})(?![\w/@’'\-–—‑­]|\.\w)")
 
@@ -571,7 +597,7 @@ def page(inner, cls=""):
 def document(title, pages, extra_css="", author="Nico's Dad"):
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             f'<title>{title}</title>\n<meta name="author" content="{html.escape(author)}">\n'
-            f'<style>\n{base_css()}{extra_css}</style>\n</head>\n<body>\n\n'
+            f'<style>\n{font_css()}{base_css()}{extra_css}</style>\n</head>\n<body>\n\n'
             + "\n\n".join(pages) + "\n\n</body>\n</html>\n")
 
 
@@ -614,4 +640,12 @@ def write_issue(issue_dir, doc, argv=None):
             raise SystemExit(f"compose REFUSED: {issue_dir} is approved/published. "
                              "Use --out=PATH for a trial, or --force to overwrite issue.html.")
     target.write_text(doc, encoding="utf-8")
+    # STYLE-GUIDE §0e: warn-only. The writer sees the counts; nothing here blocks a proof.
+    try:
+        import voice_check
+    except ImportError:
+        from compose import voice_check
+    prev = voice_check.previous_issue_html(ROOT / issue_dir)
+    for w in voice_check.check(doc, prev.read_text(encoding="utf-8") if prev else None):
+        print("voice WATCH: " + w, file=sys.stderr)
     print(f"ok: wrote {target}" + (f" ({len(WARNINGS)} warning(s))" if WARNINGS else ""))

@@ -293,7 +293,13 @@ INSTRUMENT_JS = r"""
       for (let n = w.nextNode(); n; n = w.nextNode()) {
         if (!n.nodeValue.trim()) continue;
         range.selectNodeContents(n);
-        for (const r of range.getClientRects()) take(r);
+        // A headline is set tighter than its font's own ascent, so the text rect starts above
+        // the line the reader sees (about 3pt for the display serif). Its box top is the ink edge.
+        const h = n.parentElement && n.parentElement.closest('h1, h2');
+        const floor = h ? h.getBoundingClientRect().top : -Infinity;
+        for (const r of range.getClientRects()) {
+          if (r.width > 0 && r.height > 0) t = Math.min(t, Math.max(r.top, floor));
+        }
       }
       el.querySelectorAll('img, svg, hr, td, th').forEach(e => take(e.getBoundingClientRect()));
       if (el.matches && el.matches('img, svg')) take(el.getBoundingClientRect());

@@ -205,3 +205,63 @@
     font-family: "Arial", "Liberation Sans", sans-serif; font-size: 7pt;
     display: flex; justify-content: space-between; text-transform: uppercase;
     gap: 14pt; letter-spacing: 0.15pt; }
+
+  /* ==== Polish layer (2026-11-28, branch polish-and-voice; STYLE-GUIDE §2a) =================
+     Same layout, same grid, same sizes. What changes is finish: real typefaces that travel
+     with the file (gazette.font_css()), true bold weights, finer rules, and a few small
+     touches a reader notices as care. Every rule here overrides one above, so deleting this
+     whole section returns the paper to the Nov. 24 look. Still black and white, still
+     nothing below 7pt.
+     ========================================================================================= */
+  :root { --serif: "Gazette Serif", "Times New Roman", "Liberation Serif", serif;
+          --head: "Gazette Head", "Playfair Display", "Times New Roman", serif;
+          --sans: "Gazette Sans", "Arial", "Liberation Sans", sans-serif;
+          --hair: 0.5pt; }
+  body { font-family: var(--serif); font-kerning: normal; font-variant-ligatures: common-ligatures; }
+
+  /* Headlines: a newspaper display serif that belongs with the nameplate and the edition line. */
+  h1.head, h2.head { font-family: var(--head); letter-spacing: 0; font-kerning: normal;
+    font-variant-numeric: lining-nums proportional-nums; }
+  h1.head { font-weight: 900; }
+  h2.head { font-weight: 700; }
+  .dek { font-family: var(--head); font-weight: 500; font-style: italic; }
+
+  /* Labels, table heads, captions: one sans family with real weights. */
+  .rail-title, .boxtitle, .byline, table.board th, table.board tr.day td, .tourney-head, .board-cap,
+  .credit, .footer, .span2 p b.run, .qa .q::before, .qa .a::before { font-family: var(--sans); }
+  .tourney-head span, .board-cap span { font-family: var(--serif); }
+  .rail-title { font-weight: 800; letter-spacing: 0.9pt; }
+  .boxtitle { font-weight: 800; letter-spacing: 0.7pt; }
+  table.board th { font-weight: 600; letter-spacing: 0.6pt; }
+  table.board tr.day td { font-weight: 800; letter-spacing: 0.5pt; }
+  .tourney-head, .board-cap { font-weight: 800; }
+
+  /* Rules: hairlines between columns, a heavy-over-light frame on the boxes. */
+  .cols3.ruled > .c + .c, .split > * + *, .page2-lower > * + * { border-left-width: var(--hair); }
+  .textcols { column-rule-width: var(--hair); }
+  .box { border-width: 0.75pt; border-top-width: 3pt; }
+  .box > .boxtitle { border-bottom-width: var(--hair); }
+  table.board th { border-bottom-width: 1pt; }
+
+  /* Dateline: a small diamond each side of the edition word, echoing the nameplate. */
+  .dateline .edition::before, .dateline .edition::after { content: ""; display: inline-block;
+    width: 3.6pt; height: 3.6pt; background: #000; transform: rotate(45deg);
+    vertical-align: 0.26em; margin: 0 0.9em 0 0.74em; }
+  .dateline .edition::before { margin: 0 0.74em 0 0.9em; }
+
+  /* Opening of the page-one lead and the page-two feature: a two-line drop cap. */
+  .c.span2 > .slot-a:first-child > p:first-of-type::first-letter,
+  .c.span2 > .lead > p:first-of-type::first-letter { font-family: var(--head); font-weight: 700;
+    -webkit-initial-letter: 2; initial-letter: 2; margin-right: 3pt; }
+
+  /* End mark: a small diamond closes each story. */
+  .slot-a > p:last-child::after, .lead > p:last-child::after, .rail-block > p:last-child::after,
+  .slot-b > p:last-child::after, .slot-feature > p:last-child::after { content: ""; display: inline-block;
+    width: 3.2pt; height: 3.2pt; background: #000; transform: rotate(45deg); margin-left: 4pt; vertical-align: 0.12em; }
+
+  /* Photos: a hairline keyline; caption in the sans, credit as a small tracked label. */
+  .art img, .photo img { outline: var(--hair) solid #000; outline-offset: -0.5pt; }
+  .caption { font-family: var(--serif); font-style: italic; font-size: 7.6pt; line-height: 1.19; }
+  .credit { text-transform: uppercase; letter-spacing: 0.7pt; font-weight: 400; }
+
+  .footer { font-weight: 600; letter-spacing: 0.1pt; gap: 10pt; white-space: nowrap; }
