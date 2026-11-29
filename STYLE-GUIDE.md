@@ -93,7 +93,7 @@ Elite FC is **epee-only**, so the word is redundant on anything about our club a
 - Master for Club Results rules: `sections.json` (`club-results.rules`). Those box rules are the same bar; they do not exhaust the rule's scope.
 - Applies to **every printed word**: the club results box, captions, leads, shorts, secondary copy, boards, notes, and deadlines.
 
-## 0e. Sound like a person wrote it (proposed 2026-11-28, branch `polish-and-voice`; not locked until Frank approves)
+## 0e. Sound like a person wrote it (locked 2026-11-28 — Frank, plan v3.51)
 
 A reader told Frank the paper "felt very AI". A review of Nos. 7 and 8 found the facts sound and the look fine; the tell was in how the words were built. These rules are for Clark when drafting. They are habits, not gates: `compose/voice_check.py` prints a WATCH line for the countable ones and never blocks a proof. Frank can overrule any of them for a given story.
 
@@ -131,12 +131,12 @@ A reader told Frank the paper "felt very AI". A review of Nos. 7 and 8 found the
 - **Tabular** box titles (`.box > .boxtitle` only): small bold sans caps with a 1pt rule
   beneath. **Prose rail titles** use `.rail-title` — **no** underline (see §8). Hierarchy
   comes from size and rules, not decoration.
-- Body: Times New Roman / Liberation Serif. Headlines: Arial Black / Arial bold. **Exception:** dateline edition word uses Playfair Display SC / Cinzel; dateline meta uses Libre Caslon Text (see §12).
+- Body: Times New Roman / Liberation Serif. Headlines: Playfair Display; labels and table heads: Libre Franklin (§2a, from No. 9; Nos. 1–8 used Arial Black / Arial bold). **Also:** dateline edition word uses Playfair Display SC / Cinzel; dateline meta uses Libre Caslon Text (see §12).
 - B&W only. 100% black headlines and rules (1–2.5pt). No gray text under 10pt.
 
-## 2a. Polish layer (proposed 2026-11-28, branch `polish-and-voice`; not locked until Frank approves)
+## 2a. Polish layer (locked 2026-11-28 — Frank, plan v3.51; applies from No. 9)
 
-Same layout, grid, sizes and word budgets as §1–§4. What changes is finish. All of it lives in one marked section at the end of `compose/template-a.css`; deleting that section returns the Nov. 24 look. Where this section and §2 disagree on a typeface or a rule weight, this section wins once Frank approves it.
+Same layout, grid, sizes and word budgets as §1–§4. What changes is finish. All of it lives in one marked section at the end of `compose/template-a.css`; deleting that section returns the Nov. 24 look. Where this section and an older line elsewhere in this guide disagree on a typeface or a rule weight, this section wins. Published Nos. 1–8 keep the look they printed with.
 
 - **The typefaces travel with the file.** `gazette.font_css()` embeds them in each `issue.html` from `compose/fonts/`, so a proof looks the same on every machine. Before this, the look depended on which fonts the rendering computer had, and the bold headlines in Nos. 1–8 were a regular weight thickened by the browser.
 - **Headlines:** Playfair Display (black for the page-two feature, bold elsewhere), the same family as the edition line. Same sizes as §4.
@@ -144,7 +144,9 @@ Same layout, grid, sizes and word budgets as §1–§4. What changes is finish. 
 - **Labels, table heads, footer:** Libre Franklin in real weights (bold for kickers and box titles, medium for table heads).
 - **Rules:** hairline (0.5pt) between columns; boxes get a 3pt top rule over a 0.75pt frame.
 - **Small touches:** a diamond each side of the edition word, echoing the nameplate; a two-line drop cap on the page-one lead and the page-two feature; a small diamond end mark closing each story; a hairline around photos; captions in serif italic; the photo credit as a small tracked label.
-- Still black and white only, still nothing below 7pt, still no symbols in or before headlines and box titles.
+- Still black and white only, still nothing below 7pt, still no symbols in or before headlines and box titles. The diamonds are drawn by the stylesheet; never type one into copy.
+- **The drop cap is automatic.** It lands on the first paragraph of a `.slot-a` or `.lead` piece that is the first block of a two-column (`.c.span2`) cell. A recipe needs no markup for it. Do not start that paragraph with a quotation mark, a numeral or a bold run-in; reword the opening if it would.
+- **Adding a typeface or weight:** put the `.woff2` in `compose/fonts/`, add a row to `FONT_FACES` in `compose/gazette.py`, and note the licence in `compose/fonts/README.md`. Do not link to a web font service and do not rely on a font installed on one machine.
 - The fill instrument now reads a headline's top from its box, not from the font's taller text rectangle (`compose/render.py`, `inkTop`).
 - Sample: `prototype/polish-no8/compare.html` (No. 8 as published beside the same issue with this layer).
 
