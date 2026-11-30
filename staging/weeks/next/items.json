@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-11-26T07:59:00-05:00",
+  "updated_at": "2026-11-30T07:53:00-05:00",
   "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past.",
   "rolled_forward": {
     "from": [
@@ -1187,6 +1187,66 @@
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-11-24"
+    },
+    {
+      "id": "ft-novi-sad-jc-wc-milinkovic-2026-11-26",
+      "kind": "result",
+      "headline": "Maksim Milinkovic at the Novi Sad Junior/Cadet World Cup",
+      "body": "FencingTracker club page (Nov. 30, 7:53 a.m. ET) lists two new Elite FC results that were not on the Nov. 27 daily pass: Milinkovic, Maksim (Elite Fencers Club) 83rd in Cadet Men's Epee (CDTME) at the Non-Designated FIE Cadet World Cup (individual), Nov. 26, 2026, and 304th in Junior Men's Epee (JNRME) at the Designated FIE Junior World Cup — Indiv & Team, Men's Epee — Novi Sad, Nov. 27, 2026; no rating earned on either. The cadet heading on FencingTracker does not name the city; this is the Novi Sad junior/cadet World Cup weekend already on the Epee on Screen row (Nov. 26–29). Print as Maksim Milinkovic (roster). Field sizes are not on the club page; fencing-api cache had no club-results rows since Nov. 26. Unvetted. These places do not meet the print bar (FIE/international = national+: top 32) and should stay out of article copy unless Frank explicitly clears a place for print.",
+      "source": "web",
+      "from": "FencingTracker club page",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "international",
+        "fie",
+        "novi-sad"
+      ],
+      "facts": [
+        {
+          "claim": "Milinkovic, Maksim (Elite Fencers Club) 83rd, Cadet Men's Epee (CDTME), Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov. 26, 2026; no rating earned listed. FencingTracker heading does not name the city; treated as the Novi Sad junior/cadet World Cup weekend.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
+        },
+        {
+          "claim": "Milinkovic, Maksim (Elite Fencers Club) 304th, Junior Men's Epee (JNRME), Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov. 27, 2026; no rating earned listed.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
+        },
+        {
+          "claim": "fencing-api cached club-results since 2026-11-26 for club 'Elite Fencers Club' returned HTTP 200, source=cache, items empty (nothing cached for these World Cup results yet).",
+          "source": "fencingapi cached club-results --since 2026-11-26 --club 'Elite Fencers Club', called 2026-11-30 7:54 AM ET",
+          "status": "no API-vs-FT disagreement to flag (API had no rows). No live scrape on this daily pass; Monday full pass can fetch field sizes."
+        }
+      ],
+      "print_hint": "Do not print. Cadet 83rd and Junior 304th miss the FIE/international (national+) top-32 bar; no rating earned; no medal or qualification listed. Field sizes not confirmed on this daily pass (club page only). Staging facts for the pile only — not a strong result, no ping.",
+      "vet_notes": "Daily FT quick look 2026-11-30 (first weekday pass since Friday 11/27). New since Friday: these two Maksim Milinkovic World Cup places. Staged unvetted with provenance. Results bar: do not put either place in article copy, captions, notes, or deadlines unless Frank explicitly clears a place for print. Epee on Screen still carries the Nov. 26–29 Novi Sad row; the event window is now past — leave that vetted item alone on this daily pass; Monday full pass can drop the row.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-30T07:53:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Two new tournaments at the top of the club page vs the 2026-11-27 pass. (1) Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov 26, 2026, 1 result: Milinkovic, Maksim, Cadet Men's Epee (CDTME), 83rd, rating earned '-', date 2026-11-26; heading has no city. (2) Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov 27, 2026, 1 result: Milinkovic, Maksim, Junior Men's Epee (JNRME), 304th, rating earned '-', date 2026-11-27. Next tournament still Freehold Fencing - November Youth Foil & Epee (Nov 22), unchanged."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "club-results --since 2026-11-26 --club 'Elite Fencers Club' (cached)",
+          "fetched_at": "2026-11-30T12:54:00Z",
+          "fetched_at_et": "2026-11-30 7:54 AM ET",
+          "note": "HTTP 200, source=cache, items empty, stale=false. These World Cup results are not in the cache yet. No live scrape on the daily pass."
+        }
+      ],
+      "created_at": "2026-11-30T07:53:00-05:00",
+      "updated_at": "2026-11-30T07:53:00-05:00",
+      "word_count": 155
     }
   ]
 }
