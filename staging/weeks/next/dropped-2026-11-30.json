@@ -1,0 +1,258 @@
+{
+  "dropped_at": "2026-11-30T09:01:00-05:00",
+  "by": "Clark Kent Monday full pass 2026-11-30",
+  "items": [
+    {
+      "id": "askfred-njfa-div3-y8-y14-2026-12-01",
+      "kind": "signup_row",
+      "headline": "NJFA Div. 3 and Y8–Y14 Epee (Maplewood, Tue. Dec. 1) — Owen Li entered",
+      "body": "NJFA - Div. 3 and Y8-Y14 Epee, New Jersey Fencing Alliance, 229 Hilton Ave, Maplewood, N.J., Tuesday, Dec. 1, 2026; preregistration closes Nov. 30. Elite FC entered: Li, Owen (Elite Fencers Club, rating U) in D & Under (Div 3) Senior Mixed Epee, check-in 5:45 p.m. (confirmed, not pending). Other events: Y12 Mixed (8 entered), Y10 Mixed (2), Y8 and Y14 Mixed (0), check-in 4:45 p.m. Also on AskFRED, no Elite FC entries: Artdu Epee (Sun. Dec. 6; Junior/Cadet men and women, prereg closes Dec. 4); NJFA Div. 3 and Y8–Y14 again Tue. Dec. 8 and Tue. Dec. 29.",
+      "source": "askfred+fencingapi",
+      "target_week": "next",
+      "vetted": true,
+      "board": "Nearby Tournaments",
+      "slot_hint": "signup",
+      "tags": [
+        "entries",
+        "nearby_tournaments",
+        "local"
+      ],
+      "panels_rows": [
+        [
+          "Tue. Dec. 1 · 5:45 p.m.",
+          "D & Under Mixed",
+          "Owen Li"
+        ]
+      ],
+      "row_count": 1,
+      "vet_notes": "Monday full pass 2026-11-16. AskFRED official prereg (names print as listed; Owen Li is already in the roster). Desk-staged unvetted (fencingapi/AskFRED gather). Weekday-evening local; small board candidate next to Cobra.\n[2026-11-16] Frank budget submission: excluded this slot and set a standing rule — do not recommend any NJFA tournaments for the time being (unreliable organizers; padded signups; turnout often 1–2; they push their class afterwards). Keep the item for the record (Owen Li is entered Dec. 1) but do not propose NJFA events on Nearby Tournaments or Deadlines until Frank lifts the hold. Provenance: Frank budget submission 2026-11-16.",
+      "provenance": [
+        {
+          "type": "api",
+          "source": "askfred",
+          "endpoint": "scripts/askfred.py tournaments --start-date-gteq 2026-11-13 + tournament 18470ab3-92ab-432b-bb4a-c338b7dd25c0",
+          "retrieved_at": "2026-11-16T08:56:00-05:00",
+          "url": "https://www.askfred.net/tournaments/18470ab3-92ab-432b-bb4a-c338b7dd25c0"
+        },
+        {
+          "type": "fencingapi",
+          "endpoint": "/v1/askfred/tournaments/18470ab3-92ab-432b-bb4a-c338b7dd25c0/entries?live=true",
+          "fetched_at": "2026-11-16T13:54:06Z",
+          "fetched_at_et": "2026-11-16 8:54 AM ET",
+          "note": "Li, Owen — Elite Fencers Club, U, confirmed entries list."
+        },
+        {
+          "type": "fencingapi",
+          "endpoint": "/v1/askfred/tournaments/2d507220-567d-4966-b1ae-07003f265891/entries?live=true",
+          "fetched_at_et": "2026-11-16 8:54 AM ET",
+          "note": "Artdu Epee Dec 6: 0 entrants in all four events."
+        }
+      ],
+      "created_at": "2026-11-16T09:20:00-05:00",
+      "updated_at": "2026-11-24T18:05:00-05:00",
+      "vetted_at": "2026-11-16T15:23:09-05:00",
+      "vetted_by": "frank",
+      "do_not_recommend": true,
+      "standing_hold": "njfa-2026-11-16",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Not printed (NJFA hold from Frank's No. 7 budget submission still applies). Dec. 1 still upcoming; kept for the record.",
+      "dropped_why": "past by a Tue. Dec. 1 paper (event Dec. 1; prereg closed Nov. 30) and NJFA hold (Frank 2026-11-16)"
+    },
+    {
+      "id": "ft-freehold-nov-junior-chen-2026-11-20",
+      "kind": "result",
+      "headline": "Xinxuewei Chen 7th at Freehold November Junior Epee",
+      "body": "FencingTracker club page (Nov. 23, 7:51 a.m. ET) lists Chen, Xinxuewei (Elite Fencers Club) 7th in Junior Mixed Epee (JNRXE) at Freehold Fencing - November Junior Epee, Nov. 20, 2026; no rating earned. Official finisher count is not yet on a posted results list (AskFRED has no results table; FencingTimeLive is login-walled; USA Fencing id was not on the AskFRED search record). AskFRED entries (live, Nov. 23, 7:55 a.m. ET) list 10 names in Junior Mixed Epee, including Chen, Xinxuewei (Elite Fencers Club, rating U); that is an entries list, not finishers. Print Xinxuewei Chen via the new roster house form (AskFRED/FencingTracker 'Chen, Xinxuewei'). Unvetted.",
+      "source": "web",
+      "from": "FencingTracker club page",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "local",
+        "freehold"
+      ],
+      "print_rows": [
+        [
+          "Xinxuewei Chen",
+          "Freehold November Junior, Junior Mixed Epee (Nov. 20)",
+          "7th"
+        ]
+      ],
+      "facts": [
+        {
+          "claim": "Chen, Xinxuewei (Elite Fencers Club) 7th, Junior Mixed Epee (JNRXE), Freehold Fencing - November Junior Epee, Nov. 20, 2026; no rating earned listed",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-23 7:51 AM ET"
+        },
+        {
+          "claim": "AskFRED entries list 10 names in Junior Mixed Epee, including Chen, Xinxuewei (Elite Fencers Club, U); pending_or_invalid empty; event predicted rating E1",
+          "source": "fencingapi live /v1/askfred/tournaments/149dcd16-e601-4734-a397-d1357e339784/entries, fetched 2026-11-23 7:55 AM ET",
+          "status": "unvetted; entries list, not a posted finishers list. Do not print 'of 10' until official results confirm the field."
+        }
+      ],
+      "print_hint": "Club Results row: local 7th; field size not yet confirmed. New name on the club result list.",
+      "vet_notes": "Daily FT quick look 2026-11-23. New Elite FC name on FencingTracker and AskFRED (Chen, Xinxuewei). Added to roster/people.json from the official AskFRED spelling under Frank's standing names rule — not asking about the spelling. Result stays unvetted until Frank vets. This tournament was not on the prior Nearby Tournaments board. Monday full pass should fetch official results for the finisher count if they are up.\n[2026-11-23 Monday full pass] No official results list yet (AskFRED has none; FencingTimeLive login-walled). Field under 16 (10 preregistered), so 7th clears the small-field top-8 bar on paper, but it is not a medal; Frank's call.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-23T07:51:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Freehold Fencing - November Junior Epee, Nov 20, 2026, 1 result recorded. Chen, Xinxuewei, Junior Mixed Epee (JNRXE), 7th, rating earned '-', date 2026-11-20."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "/v1/tournaments?q=Freehold+Fencing+-+November+Junior+Epee&period=past&live=true",
+          "fetched_at": "2026-11-23T12:54:47Z",
+          "fetched_at_et": "2026-11-23 7:54 AM ET",
+          "note": "AskFRED search hit: Freehold Fencing - November Junior Epee (Local Points!), askfred_id 149dcd16-e601-4734-a397-d1357e339784, Freehold Fencing Academy, 56 Thoreau Dr, Freehold, NJ, Nov 20, 2026. usfa_id null on the search record."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "/v1/askfred/tournaments/149dcd16-e601-4734-a397-d1357e339784 and /entries?live=true",
+          "fetched_at": "2026-11-23T12:55:04Z/12:55:06Z",
+          "fetched_at_et": "2026-11-23 7:55 AM ET",
+          "final": false,
+          "url": "https://www.askfred.net/tournaments/149dcd16-e601-4734-a397-d1357e339784",
+          "note": "One event: Junior Mixed Epee (JrMxE), clock 18:00 close of registration, authority USFA, event_rating E1. Entries: 10 confirmed, 0 pending, rating mix 1B, 2D, 2E, 5U. Chen, Xinxuewei — Elite Fencers Club, U, fencer_id 9969. Only Elite FC name."
+        },
+        {
+          "type": "url",
+          "url": "https://www.askfred.net/tournaments/149dcd16-e601-4734-a397-d1357e339784",
+          "retrieved_at": "2026-11-23T07:55:00-05:00",
+          "note": "AskFRED tournament page: Verified USA Fencing Sanctioned; Junior Mixed Epee starts at 6 p.m.; live results on FencingTimeLive (login-walled). No results table on the public page."
+        },
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-23T09:02:00-05:00",
+          "note": "Monday full pass: unchanged (7th, JNRXE, no rating earned). No official finisher list found."
+        }
+      ],
+      "created_at": "2026-11-23T07:56:00-05:00",
+      "updated_at": "2026-11-24T18:05:00-05:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "dropped_why": "stale: Nov. 20 local result, offered for No. 8 and not taken; past the 1-2 week shelf life"
+    },
+    {
+      "id": "ft-freehold-nov-youth-jeong-2026-11-22",
+      "kind": "result",
+      "headline": "Joshua Jeong tied for 3rd of 4 in Y12 Men at Freehold Youth",
+      "body": "Official USA Fencing results (final) for Freehold Fencing - November Youth Foil & Epee, Sunday, Nov. 22, 2026: Jeong, Joshua (Elite Fencers Club) tied for 3rd of 4 in Youth 12 Men's Epee (Y12ME, event 79558) with Charna, Luca of Lilov Fencing Academy (two 3rds, no fence-off). No rating earned. FencingTracker lists him as 3rd and does not note the tie. The club's Nov. 23 newsletter congratulated Christina Jiang's gold and did not mention this result.",
+      "source": "web",
+      "from": "FencingTracker club page + USA Fencing results via fencing-api",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "local",
+        "freehold"
+      ],
+      "print_rows": [
+        [
+          "Joshua Jeong",
+          "Freehold Youth, Y12 Men (Nov. 22)",
+          "tied for 3rd of 4"
+        ]
+      ],
+      "facts": [
+        {
+          "claim": "Joshua Jeong tied for 3rd of 4, Youth 12 Men's Epee (Y12ME, event 79558), same tournament, Nov. 22, 2026, with Luca Charna (Lilov); no rating earned",
+          "source": "fencingapi live /v1/usfa/tournaments/12503/events/79558/results (final=true), fetched 2026-11-23 7:54 AM ET; underlying https://member.usafencing.org/details/tournaments/12503",
+          "status": "official results (final); unvetted until Frank vets. Two finishers listed as place 3."
+        },
+        {
+          "claim": "FencingTracker club page lists Jeong, Joshua Y12ME 3rd and Jiang, Christina Y12WE 1st, no rating earned, date 2026-11-22; 2 results recorded",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-23 7:51 AM ET. Does not mark the Y12ME bronze as a tie. [2026-11-24: gold vetted — club Mailchimp congratulated her 1st in Y12 Freehold, and Frank's No. 8 direction treats that confirmation as a vet.]"
+        },
+        {
+          "claim": "Club newsletter congratulates Christina Jiang on her 1st-place finish in Y12 Freehold.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261123145655.18853f37af.71934335@mail67.atl91.mcsv.net>",
+          "status": "verified-email (allowlisted club Mailchimp, auto-club-mailchimp). Does not mention Joshua Jeong or field size. [2026-11-24: gold vetted — club Mailchimp congratulated her 1st in Y12 Freehold, and Frank's No. 8 direction treats that confirmation as a vet.]"
+        }
+      ],
+      "field_note": "'of 4' = number of finishers in the official USA Fencing results list. Catalog official_competitors for both events was also 4.",
+      "print_hint": "Club Results rows: local medals, but fields of 4 — flag the field size if this leads. Joshua was not on the Nov 19 prereg list.",
+      "vet_notes": "Split out of ft-freehold-nov-youth-results-2026-11-22 on 2026-11-24 so Christina Jiang's gold can be vetted on its own. Joshua's shared bronze was not mentioned in the club's Nov. 23 newsletter. Still unvetted. Four-fencer field.",
+      "related_item": "ft-freehold-nov-youth-results-2026-11-22",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-23T07:51:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Newest club-page tournament: Freehold Fencing - November Youth Foil & Epee, Nov 22, 2026, 2 results. Jeong, Joshua, Youth 12 Men's Epee (Y12ME), 3rd, rating earned '-'; Jiang, Christina, Youth 12 Women's Epee (Y12WE), 1st, rating earned '-'. Date 2026-11-22. USFA https://member.usafencing.org/details/tournaments/12503."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12503?live=true",
+          "fetched_at": "2026-11-23T12:53:42Z",
+          "fetched_at_et": "2026-11-23 7:53 AM ET",
+          "final": false,
+          "data_kind": "catalog",
+          "underlying": "https://member.usafencing.org/details/tournaments/12503",
+          "note": "source=live, kind=usfa.tournament. Y12ME event 79558 official_competitors 4; Y12WE event 79559 official_competitors 4. No placements in this catalog payload."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12503/events/79558/results?live=true and /events/79559/results?live=true",
+          "fetched_at": "2026-11-23T12:54:14Z/12:54:17Z",
+          "fetched_at_et": "2026-11-23 7:54 AM ET",
+          "final": true,
+          "underlying": "https://member.usafencing.org/details/tournaments/12503",
+          "note": "Y12ME: 4 finishers — Lee, Jace 1 (Wanglei); Mak, Nolan 2 (Medeo); Charna, Luca 3 (Lilov) and Jeong, Joshua 3 (Elite Fencers Club). Y12WE: 4 finishers — Jiang, Christina 1 (Elite Fencers Club); Choi, Serine 2 (Wanglei); Fleming, Evangeline 3 (Lilov) and Tee, Romana 3 (Unattached). Empty rating fields; no rating earned listed."
+        },
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-23T09:02:00-05:00",
+          "note": "Monday full pass: unchanged (Jeong 3, Jiang 1, no rating earned)."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261123145655.18853f37af.71934335@mail67.atl91.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class! + Thanksgiving",
+          "received_at": "2026-11-23T09:56:58-05:00",
+          "retrieved_at": "2026-11-24T08:01:14-05:00",
+          "url": "https://mailchi.mp/be0b7ca989d6/group-class-thanksgiving?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Allowlisted club Mailchimp congratulates Christina Jiang, 1st in Y12 Freehold. Includes the Y12 Women's podium photo (extracted). Does not mention Joshua Jeong."
+        },
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-24T07:53:12-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Freehold Youth unchanged: Jeong, Joshua Y12ME 3rd; Jiang, Christina Y12WE 1st; no rating earned."
+        }
+      ],
+      "created_at": "2026-11-23T07:56:00-05:00",
+      "updated_at": "2026-11-24T18:05:00-05:00",
+      "related_media": [],
+      "word_count": 76,
+      "carried_from": "staging/weeks/2026-11-24",
+      "dropped_why": "stale: Nov. 22 local result, offered for No. 8 and not taken; Joshua's Cobra Y10 result supersedes"
+    }
+  ]
+}

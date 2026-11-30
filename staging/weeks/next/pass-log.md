@@ -1,5 +1,31 @@
 # Pass log — Issue No. 9 (staging/weeks/next)
 
+## 2026-11-30 Monday full pass + pre-budget email pass (8:51–9:03 AM ET)
+
+Follows the 7:53 AM daily pass (commit 9de75fc: no new mail; Maksim Milinkovic's Novi Sad places staged). Not duplicated here.
+
+**Email (AgentMail efc.weekly)** second pass (8:51 AM ET): nothing new. No messages since the Nov. 25 club Mailchimp (already `processed`); no `unread` messages. Nothing labeled.
+
+**FencingTracker** (2 fetches):
+- Club results page (8:52 AM ET): unchanged since 7:53 AM. Cobra Challenge (Nov. 27–29) not posted yet, so no ratings info for Cobra.
+- Registrations page (Monday-only check, 8:54 AM ET): Cobra gone (past). December SJCC 6/3 (was 5/3: adds Anayaa Sheth JNRWE Sat. Dec. 5) → SJCC item refreshed, new row flagged. Z1 11/7 unchanged → new Nearby board item (unvetted). Fairfax 14/6, Austin 3/1, Boston 1/1, JO + January NAC 6/3, MCW Cup 2/1 unchanged. Neil Lazar 3/2 (was 1/1). Capitol Clash 15/9 (was 13/8). February NAC 5/3 (was 2/1: adds Nico Ng DV1ME + JNRME, Amina Gore JNRWE). Duel of the East Coast 3/2 (adds Ash Shah-Mirani Y14ME). March NAC 9/6 (was 6/4: adds Remy Ng Y14ME + Y12ME, Ash Shah-Mirani Y14ME) → item refreshed. Cherry Blossom 1/1, American Challenge 4/3 unchanged. No roster additions needed (Sarah Sun, Kang Sun, Clara Liu still not printing).
+
+**fencing-api** (10 calls, client cap reached): Cobra (12119) catalog live + live results for all 7 epee events with Elite FC entrants (final=true). Field sizes match the results-button counts on the direct USA Fencing tournament page (no mismatch). Z1 (12141) entries not cached; the live call was refused by the client cap, so Z1 names rest on FencingTracker only (unvetted). Bryce Cheng (entered Y10ME) is not in the Y10ME results; not printed.
+
+**Cobra results vs the bar** (SYC youth = national top 32; Cobra cadet events are RCC = regional top 16): print-eligible Mila Siu 3rd/102 Y12WE (medal) and 14th/129 Y14WE; Stella Kuo 17th/129 Y14WE; Christina Jiang 23rd/102 and Penny Young 26th/102 Y12WE; Joshua Jeong 10th/43 Y10ME. Everything else below the bar, kept as staging facts only.
+
+**AskFRED** (3 calls): upcoming near Chatham unchanged except a new far-off listing (Marcel Miernik Memorial Div II, June 6, 2027; not staged). Artdu Dec. 6 events listed; entry counts not in the API response. NJFA Dec. 1/8/29 on hold.
+
+**Web**: USA Fencing Z1 page (direct): late (triple) fees through Dec. 10, 11:59 p.m. PT confirmed. FIE competitions calendar (headless Chrome): **Dec. 3–6 senior epee World Cup is in Tashkent**, not Vancouver as carried since Oct. 18/19 (and printed in Nos. 4 and 6); added Xiongan (Dec. 11–13, junior/cadet men) and Budapest (Dec. 18–20, junior/cadet women). FIE news: Congress panels (fie.org/news/1812) → refereeing short drafted; cadet No. 1s (1810) noted, not staged; Orléans/Tashkent preview (1814) body is JS-only. USA Fencing epee news: nothing new. Google News RSS: nothing new for epee/NJ. NJ.com HS fencing: still last season's pages.
+
+**X** (3 calls): @FIE_fencing (Congress video, gala, ITA webinar), @njitfencing (results graphics), @CULionsFencing (nothing since Nov. 20). Leads only.
+
+**Clean**: names via roster (Young, Penelope → Penny Young; Shah Mirani, Rahi → Rahi Shah-Mirani; WU → Caden Wu; Anayaà → Anayaa Sheth). Dropped to `dropped-2026-11-30.json`: NJFA Dec. 1 (past/hold), Xinxuewei Chen Freehold Junior and Joshua Jeong Freehold Youth (stale; offered for No. 8 and not taken). Deadlines (4 rows) and Epee on Screen (3 rows) rebuilt.
+
+**New drafts (unvetted)**: lead "Mila Siu Wins Youth 12 Bronze at Cobra" (~158w), By the Book "Where the Strip Ends" (t.19/33–36, ~127w), FIE refereeing short "Referees Everywhere, One Set of Words" (~102w).
+
+**Budget**: No. 9 v1 built (target Tue. Dec. 1, alt Wed. Dec. 2). Fill 16% now (vetted only); about 50% if Frank vets the proposals; low 60s with filler (Photo from History, March NAC short, classes table). Thin week apart from Cobra.
+
 ## 2026-11-30 daily email check + FencingTracker quick look (7:53 AM ET)
 
 Monday after the Thanksgiving weekend (club was back Saturday 11/28). First weekday pass since Friday 11/27.
