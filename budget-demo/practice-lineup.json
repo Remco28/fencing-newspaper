@@ -48,9 +48,9 @@
  ],
  "seed_ids": [],
  "about": "Clark Kent's proposed lineup for staging/weeks/next. mode 'real' = live budget for the issue named below. Judgment lives here. budget-demo/practice.html renders it against live staging/weeks/next/items.json + media/manifest.json.",
- "generated": "2026-11-30T21:38:00-05:00",
+ "generated": "2026-11-30T22:02:00-05:00",
  "target_week": "next",
- "generated_at": "2026-11-30T21:38:00-05:00",
+ "generated_at": "2026-11-30T22:02:00-05:00",
  "issue": {
   "number": 9,
   "label": "Issue No. 9",
@@ -63,9 +63,10 @@
   "why": "Cobra results are final (official USA Fencing, Nov. 30). December SJCC starts Fri. Dec. 4, so the paper should be out by Tuesday (Wednesday at the latest) for the On the Road board to be useful."
  },
  "desk_summary": [
-  "Issue No. 9, target Tue. Dec. 1 (alt Wed. Dec. 2). Budget v2 after the Mon Nov 30 club newsletter (arrived 9:47 AM ET; ingested 9:38 PM ET). Auto placement.",
+  "Issue No. 9, target Tue. Dec. 1 (alt Wed. Dec. 2). Budget v3 after Frank confirmed the Christina Jiang portrait and asked for the Friday group photo plus a turnout short (9:57 PM ET). Auto placement.",
   "Lead (proposed): Mila Siu's Youth 12 bronze at the Cobra Challenge (3rd of 102), her second medal in a month, with Christina Jiang, Penny Young, Stella Kuo and Joshua Jeong in the top 32 (~158w, 2 columns). Now with a proposed 2-column podium photo: Mila third from left on the Y12 Women's medal lineup, from the club email. Official USA Fencing results (final); the club newsletter confirms the highlights. Needs your Vet.",
   "Club Results: six Cobra rows that clear the bar (SYC youth = national top 32): Mila Siu 3rd/102 Y12 and 14th/129 Y14, Joshua Jeong 10th/43 Y10, Stella Kuo 17th/129, Christina Jiang 23rd/102, Penny Young 26th/102. Everyone else stays out. Needs your Vet (API results).",
+  "Also proposed: a short, 'Fifteen From the Club at Cobra' (~123w), with the Friday group photo at 2 columns (names only Mila Siu and Stella Kuo). Fifteen fencers competed (official results). Needs your Vet.",
   "Ratings: none known yet. FencingTracker hasn't posted Cobra; I'll check before compose.",
   "Boards: Nearby Tournaments = Z1, Newtown, Conn., Dec. 12–13 (11 entries / 7 fencers, scraped, needs Vet). On the Road = December SJCC, Milwaukee, Dec. 4–6 (new row: Anayaa Sheth also in Junior Women Sat.). Deadlines rebuilt (4 rows).",
   "Also proposed: By the Book 'Where the Strip Ends' (t.33–36) and a short FIE piece on the Congress refereeing push (real quote from the FIE Sport Director). Club events: Winter Camp and the Dec. 11 holiday party, rewritten shorter (both ran before).",
@@ -92,8 +93,7 @@
    "title": "Mila Siu Wins Youth 12 Bronze at Cobra",
    "summary": "Cobra Challenge SYC, Secaucus, Nov. 27–29: Mila Siu bronze in Y12 Women (field of 102), her second medal in a month after the Kiefer Meinhardt Y14 bronze; 14th of 129 in Y14 the next day. 15 Elite FC fencers competed; Jiang and Young top 32 in Y12, Kuo 17th in Y14, Jeong 10th of 43 in Y10. Closes with one useful fact: Y10/Y12 Cobra fencers have now met the March NAC entry requirement.",
    "questions": [
-    "The Nov. 30 club newsletter has a Y12 Women's podium photo with Mila third from left (proposed at 2 columns for the lead). Use that, the SIU action shot, or neither?",
-    "The solo Cobra portrait appears to be Christina Jiang (from the No. 8 Freehold photo). Is that her?"
+    "The Nov. 30 club newsletter has a Y12 Women's podium photo with Mila third from left (proposed at 2 columns for the lead). Use that, the SIU action shot, or neither?"
    ],
    "flags": [
     {
@@ -107,6 +107,10 @@
     {
      "level": "info",
      "text": "Club Mailchimp (Nov. 30) confirms the Cobra highlights and includes a podium photo of Mila. The draft's field sizes still come from official results and need your Vet."
+    },
+    {
+     "level": "info",
+     "text": "Frank confirmed the solo Cobra portrait is Christina Jiang (9:57 PM ET). The caption now names her; her place is not in the caption. A turnout short and the Friday group photo are proposed separately."
     }
    ]
   },
@@ -190,6 +194,32 @@
     {
      "level": "warn",
      "text": "UNVETTED (fencing-api live results; field sizes match the USA Fencing page)."
+    }
+   ]
+  },
+  {
+   "key": "club-spirit-cobra",
+   "section": "club",
+   "slot": "Short: the club turns out at Cobra",
+   "budget": "~123w, with the Friday group photo at 2 columns",
+   "item": "desk-cobra-team-spirit-2026-11-30",
+   "proposed": true,
+   "waiting": false,
+   "cost": {
+    "type": "prose",
+    "span": 1,
+    "words": 123
+   },
+   "title": "Fifteen From the Club at Cobra",
+   "summary": "Clark draft (~123w). Fifteen Elite FC fencers competed at Cobra over Thanksgiving weekend (official results; the No. 8 preview's 16/26 included one entrant who is not in the final results and is not named). Pairs with the Friday group photo, which names only Mila Siu and Stella Kuo. Mentions Mila's bronze and four more top-32 finishers without repeating places. Frank asked for this (team spirit / how well the club was represented).",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "UNVETTED Clark draft. The 15-fencer count comes from official results that still need your Vet."
+    },
+    {
+     "level": "info",
+     "text": "Frank asked to include the Friday group photo with this short."
     }
    ]
   },
@@ -514,15 +544,15 @@
   },
   {
    "id": "media-efc-cobra-syc-group-2026-11-27",
-   "proposed": false,
-   "span": 1,
-   "note": "Club group at Cobra, Friday Nov. 27. Mila (glasses, peace sign) and Stella Kuo are in the frame; the email does not name anyone. Confirm the others before a named caption."
+   "proposed": true,
+   "span": 2,
+   "note": "Friday group at Cobra, Nov. 27. Frank asked to include it (9:57 PM ET) with the turnout short. Caption names only Mila Siu and Stella Kuo; the others are not named. 2 columns so the faces hold up."
   },
   {
    "id": "media-christina-jiang-cobra-backdrop-2026-11-28",
    "proposed": false,
    "span": 1,
-   "note": "Solo portrait in front of the Cobra backdrop. Appears to be Christina Jiang from the No. 8 Freehold photo; the email does not name her. Confirm before a named caption. Not Mila."
+   "note": "Frank confirmed this is Christina Jiang (9:57 PM ET). He did not have her place at hand; official results (still unvetted) are 23rd of 102 in Y12 Women, already in the Club Results box. Caption names her only. Optional with Club Results; not proposed, since he asked for the group photo."
   },
   {
    "id": "media-winter-camp-flyer-photos-2026-11-10",

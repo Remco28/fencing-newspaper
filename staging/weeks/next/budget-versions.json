@@ -19,6 +19,15 @@
       "decisions_through": null,
       "decisions": 0,
       "out": "budget-demo/out/budget-no-9-2026-12-01-v2.html"
+    },
+    {
+      "v": 3,
+      "built_at": "2026-11-30T22:02:27-05:00",
+      "data": "8c9399864051",
+      "page": "budget-paper-v2",
+      "decisions_through": null,
+      "decisions": 0,
+      "out": "budget-demo/out/budget-no-9-2026-12-01-v3.html"
     }
   ],
   "decisions": []

@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-11-30T21:38:00-05:00",
+  "updated_at": "2026-11-30T22:02:00-05:00",
   "note": "Media for Issue No. 9. Carried at the No. 8 roll-forward: Photo from History 10 (Tímea Nagy), the two Winter Camp graphics, and the held Kiefer Meinhardt podium group. Added 2026-11-30 9:38 PM ET: four Cobra Challenge photos from the club Mailchimp 'Group Class! + Congrats!' (Mon Nov 30, 9:47 AM ET). Elite FC shield logo, social icons, and the tracking pixel were skipped.",
   "items": [
     {
@@ -121,8 +121,8 @@
       "kind": "photo",
       "filename": "efc-cobra-syc-group-2026-11-27.jpg",
       "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
-      "caption": "Elite FC fencers at the Cobra Challenge on Friday, Nov. 27. From previously printed photos, Mila Siu is the girl with glasses giving a peace sign, and Stella Kuo stands in front of her in white kit. The email does not name anyone; confirm the others before a caption names them.",
-      "alt": "A group of young fencers in epee kit posing on a strip in a convention hall, with lettered venue banners behind them. One girl with glasses gives a peace sign; another stands in front of her in white kit.",
+      "caption": "Elite FC fencers on the strip at the Cobra Challenge in Secaucus, N.J., on Friday, Nov. 27. Mila Siu, with glasses, gives a peace sign; Stella Kuo stands in front of her in white kit. The other fencers are not named here.",
+      "alt": "A group of young fencers in kit posing on a strip in a convention hall. Mila Siu, wearing glasses, gives a peace sign; Stella Kuo stands in front of her in white kit.",
       "source": "email",
       "from": "elitefencersclub@111617670.mailchimpapp.com",
       "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
@@ -132,18 +132,21 @@
       "vetted": true,
       "vetted_by": "auto-club-mailchimp",
       "vetted_at": "2026-11-30T21:38:00-05:00",
-      "parent_item_id": "email-mailchimp-congrats-2026-11-30",
+      "parent_item_id": "desk-cobra-team-spirit-2026-11-30",
       "w": 640,
       "h": 480,
-      "note": "Landscape 640x480 (source was an iPhone MPO, iPhone 17 Pro Max). Shot Friday Nov. 27, 10:11 a.m. ET. Mila and Stella identified from the Kiefer Meinhardt photos printed in No. 7. Other fencers in the frame are not named here. Normalized (EXIF orientation applied, first MPO frame saved as JPEG, metadata stripped including any location data); not cropped. Club atmosphere photo, not a lead medal picture."
+      "note": "Landscape 640x480 (source was an iPhone MPO, iPhone 17 Pro Max). Shot Friday Nov. 27, 10:11 a.m. ET. Frank asked to include this group photo and a short on how well the club was represented (Frank t246u, 2026-11-30 9:57 PM ET). Caption names only Mila Siu (glasses, peace sign) and Stella Kuo (in front of her, in white kit), identified from the No. 7 Kiefer Meinhardt photos; no other names. Pairs with desk-cobra-team-spirit-2026-11-30. Proposed at 2 columns so the faces hold up. Normalized (EXIF orientation applied, first MPO frame saved as JPEG, metadata stripped); not cropped.",
+      "updated_at": "2026-11-30T22:02:00-05:00",
+      "wanted_by": "frank",
+      "wanted_at": "2026-11-30T21:57:00-05:00"
     },
     {
       "id": "media-christina-jiang-cobra-backdrop-2026-11-28",
       "kind": "photo",
       "filename": "christina-jiang-cobra-backdrop-2026-11-28.jpg",
       "media_path": "staging/weeks/next/media/christina-jiang-cobra-backdrop-2026-11-28.jpg",
-      "caption": "A young Elite FC fencer in a club jacket stands in front of the Cobra Fencing backdrop, holding an epee. From the Freehold Youth gold photo printed in No. 8, this appears to be Christina Jiang. The email does not name her; confirm before a named caption.",
-      "alt": "A girl in a black Elite FC jacket, white shorts and white socks stands in front of a Cobra Fencing step-and-repeat backdrop, holding a blue epee.",
+      "caption": "Christina Jiang of Elite FC at the Cobra Challenge in Secaucus, N.J., on Saturday, Nov. 28.",
+      "alt": "Christina Jiang stands in front of a Cobra Fencing backdrop, wearing a black Elite FC jacket, white shorts and white socks, and holding a blue epee.",
       "source": "email",
       "from": "elitefencersclub@111617670.mailchimpapp.com",
       "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
@@ -156,7 +159,10 @@
       "parent_item_id": "email-mailchimp-congrats-2026-11-30",
       "w": 640,
       "h": 480,
-      "note": "Landscape 640x480 (source was an iPhone MPO, iPhone 13 Pro Max). Shot Saturday Nov. 28, 12:21 p.m. ET, during Youth 12 Women (Jiang finished 23rd of 102). Identification is from the No. 8 Freehold podium photo, not from the email; do not lock a named caption until Frank confirms. This is not Mila Siu (Mila wears glasses in the printed photos and in the other Cobra frames). Normalized (EXIF orientation applied, first MPO frame saved as JPEG, GPS and other metadata stripped); not cropped."
+      "note": "Landscape 640x480 (source was an iPhone MPO, iPhone 13 Pro Max). Shot Saturday Nov. 28, 12:21 p.m. ET, during Youth 12 Women. Frank confirmed this is Christina Jiang (Frank t246u, 2026-11-30 9:57 PM ET): \"Yeah, that's Christina. I don't know what she finished.\" Official USA Fencing results in fencingapi-cobra-results-2026-11-29 (still unvetted) have her 23rd of 102 in Y12 Women; the club email already confirmed top 32. The caption names her but does not repeat the place (STYLE-GUIDE §0e #1); the Club Results box will carry it once Frank vets the figures. Normalized (EXIF orientation applied, first MPO frame saved as JPEG, GPS and other metadata stripped); not cropped.",
+      "updated_at": "2026-11-30T22:02:00-05:00",
+      "identity_confirmed_by": "frank",
+      "identity_confirmed_at": "2026-11-30T21:57:00-05:00"
     }
   ]
 }

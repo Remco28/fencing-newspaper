@@ -1,5 +1,14 @@
 # Pass log — Issue No. 9 (staging/weeks/next)
 
+## 2026-11-30 evening — Frank on the Cobra photos (9:57–10:02 PM ET)
+
+Frank (t246u, 9:57 PM ET): confirmed the solo Cobra backdrop portrait is Christina Jiang; he did not know her place; asked to include the Friday group photo and a short on how well the club was represented ("some type of team spirit stuff").
+
+- Christina portrait caption now names her only (`christina-jiang-cobra-backdrop-2026-11-28.jpg`). Official results (still unvetted) are 23rd of 102 in Y12 Women; the club email already confirmed top 32. Place kept out of the caption (STYLE-GUIDE §0e #1).
+- Group photo (`efc-cobra-syc-group-2026-11-27.jpg`) marked wanted by Frank, proposed at 2 columns. Caption names only Mila Siu and Stella Kuo; no unconfirmed names.
+- New unvetted draft `desk-cobra-team-spirit-2026-11-30` ("Fifteen From the Club at Cobra," 123w), paired with the group photo. Turnout rechecked against the official-results item: 15 fencers / 25 results competed. The No. 8 preview's 16 fencers / 26 entries included Bryce Cheng, entered in Y10 Men but not in the final results — already a staging-only note; not printed.
+- Budget v3 built under budget-demo/out (not committed).
+
 ## 2026-11-30 evening ingest — club newsletter "Group Class! + Congrats!" (9:38 PM ET)
 
 Frank noted (9:31 PM ET) that the latest club newsletter had been sent around 11 and had photos. The morning passes (7:53 AM daily; 8:51 AM pre-budget) had no new mail. One new message was in the Gazette inbox:

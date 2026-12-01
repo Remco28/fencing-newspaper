@@ -1,7 +1,7 @@
 {
   "target_week": "next",
-  "updated_at": "2026-11-30T21:38:00-05:00",
-  "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json. 2026-11-30 9:38 PM ET: ingested the Mon Nov 30 club Mailchimp 'Group Class! + Congrats!' (arrived 9:47 AM ET, after the morning passes). Four Cobra photos staged (Mila Siu on the Y12 Women's podium, a SIU action shot, a club group, and a portrait that appears to be Christina Jiang). Club email confirms the six print-eligible Cobra highlights already in the pile (no field sizes; Y14 called top 16). Day-sheet class times are mostly past by this hour. Winter Camp reminder renewed. Budget v2 built to add the photos.",
+  "updated_at": "2026-11-30T22:02:00-05:00",
+  "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json. 2026-11-30 9:38 PM ET: ingested the Mon Nov 30 club Mailchimp 'Group Class! + Congrats!' (arrived 9:47 AM ET, after the morning passes). Four Cobra photos staged (Mila Siu on the Y12 Women's podium, a SIU action shot, a club group, and a portrait that appears to be Christina Jiang). Club email confirms the six print-eligible Cobra highlights already in the pile (no field sizes; Y14 called top 16). Day-sheet class times are mostly past by this hour. Winter Camp reminder renewed. Budget v2 built to add the photos. 2026-11-30 10:02 PM ET: Frank confirmed the solo Cobra portrait is Christina Jiang (he did not have her place at hand; official results, still unvetted, are 23rd of 102 Y12 Women). He wants the Friday group photo included, with a short on how well the club was represented that weekend. Team-spirit draft staged as desk-cobra-team-spirit-2026-11-30 (15 fencers competed / 25 results; the No. 8 preview's 16/26 included Bryce Cheng, entered in Y10 Men but not in the final results — not for print). Budget v3 built.",
   "rolled_forward": {
     "from": [
       "staging/weeks/2026-11-24",
@@ -1188,9 +1188,9 @@
       ],
       "word_count": 158,
       "print_hint": "Lead, 2 columns. Says each place once beyond the box (STYLE-GUIDE §0e #1); no below-bar places.",
-      "vet_notes": "Clark lead draft, Monday full pass 2026-11-30. Strong club result first (sections.json lead pick order). Kiefer Meinhardt bronze already printed in No. 7. Last paragraph is a useful fact for Y10/Y12 families (not a pointer); cut it first if tight. Needs Frank's Vet. Photo: none yet; a club podium photo would help if the Mailchimp sends one. | 2026-11-30 9:38 PM ET: the Mon Nov 30 club Mailchimp arrived with Cobra photos. Recommended lead photo: media-mila-siu-cobra-y12-podium-2026-11-28 (Mila third from left on the Y12 Women's medal lineup; 2 columns). Alternative: media-cobra-syc-siu-action-2026-11-28 (SIU USA on the back; face not visible). The draft itself is still unvetted — the email confirms the highlights but not the field sizes or the exact Y14/top-32 places used in the copy.",
+      "vet_notes": "Clark lead draft, Monday full pass 2026-11-30. Strong club result first (sections.json lead pick order). Kiefer Meinhardt bronze already printed in No. 7. Last paragraph is a useful fact for Y10/Y12 families (not a pointer); cut it first if tight. Needs Frank's Vet. Photo: none yet; a club podium photo would help if the Mailchimp sends one. | 2026-11-30 9:38 PM ET: the Mon Nov 30 club Mailchimp arrived with Cobra photos. Recommended lead photo: media-mila-siu-cobra-y12-podium-2026-11-28 (Mila third from left on the Y12 Women's medal lineup; 2 columns). Alternative: media-cobra-syc-siu-action-2026-11-28 (SIU USA on the back; face not visible). The draft itself is still unvetted — the email confirms the highlights but not the field sizes or the exact Y14/top-32 places used in the copy. | Frank t246u, 2026-11-30 9:57 PM ET: Christina portrait confirmed; group photo and a turnout short now staged separately as desk-cobra-team-spirit-2026-11-30, so this lead can stay on the bronze.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T21:38:00-05:00",
+      "updated_at": "2026-11-30T22:02:00-05:00",
       "related_photos": [
         "media-mila-siu-cobra-y12-podium-2026-11-28",
         "media-cobra-syc-siu-action-2026-11-28"
@@ -1413,7 +1413,7 @@
       "vetted_by": "auto-club-mailchimp",
       "vetted_at": "2026-11-30T21:38:00-05:00",
       "created_at": "2026-11-30T21:38:00-05:00",
-      "updated_at": "2026-11-30T21:38:00-05:00",
+      "updated_at": "2026-11-30T22:02:00-05:00",
       "provenance": [
         {
           "type": "email",
@@ -1459,7 +1459,54 @@
         "photos",
         "newsletter"
       ],
-      "vet_notes": "Allowlisted sender; facts auto-vetted. Confirms the Cobra highlights already in the official-results item (no conflict; email is less precise on places and has no field sizes). Do not treat this email as vetting the exact official figures or the lead draft's wording. Class times = day sheet, mostly past, not printed. Winter Camp urgency already covered by the existing reminder. Photos: club's own channel; Mila identified on the Y12 podium (third from left) and in the Friday group from No. 7 photos; Stella in the group from the same; the solo portrait appears to be Christina Jiang from the No. 8 Freehold photo — ask Frank to confirm that one before a named caption. Podium photo recommended for the lead (2 columns)."
+      "vet_notes": "Allowlisted sender; facts auto-vetted. Confirms the Cobra highlights already in the official-results item (no conflict; email is less precise on places and has no field sizes). Do not treat this email as vetting the exact official figures or the lead draft's wording. Class times = day sheet, mostly past, not printed. Winter Camp urgency already covered by the existing reminder. Photos: club's own channel; Mila identified on the Y12 podium (third from left) and in the Friday group from No. 7 photos; Stella in the group from the same; the solo portrait appears to be Christina Jiang from the No. 8 Freehold photo — ask Frank to confirm that one before a named caption. Podium photo recommended for the lead (2 columns). | Frank t246u, 2026-11-30 9:57 PM ET: confirmed the solo portrait is Christina Jiang; asked to include the Friday group photo and a team-spirit short on how well the club was represented. He did not know Christina's place; caption names her only."
+    },
+    {
+      "id": "desk-cobra-team-spirit-2026-11-30",
+      "kind": "graf",
+      "headline": "Fifteen From the Club at Cobra",
+      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday morning shows a group of them standing on the strip in kit, Mila Siu and Stella Kuo among them, before the day got going. Mila's Youth 12 bronze led the way, and four more club fencers reached the top 32. It was a good weekend to be sitting in an Elite FC jacket at the edge of the strip.",
+      "word_count": 123,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "secondary",
+      "suggested_slot": "secondary",
+      "tags": [
+        "club",
+        "cobra",
+        "syc",
+        "team",
+        "photos"
+      ],
+      "related_item": "fencingapi-cobra-results-2026-11-29",
+      "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
+      "related_photos": [
+        "media-efc-cobra-syc-group-2026-11-27"
+      ],
+      "print_hint": "Short, 1 column, with the Friday group photo at 2 columns. Results are named only at the highlight level (bronze, top 32); exact places stay in the Club Results box and the lead (STYLE-GUIDE §0e #1). Turnout figure is 15 fencers who appear in the official results, not the No. 8 preview's 16 entries.",
+      "facts": [
+        {
+          "claim": "15 Elite FC fencers / 25 results at the Cobra Challenge SYC/RCC, Meadowlands Expo Center, Secaucus, N.J., Nov. 27–29, 2026.",
+          "source": "fencingapi-cobra-results-2026-11-29 (official USA Fencing results, final, fetched 2026-11-30 8:52–8:53 AM ET)",
+          "status": "official results (final); unvetted until Frank vets. Rechecked 2026-11-30 10:02 PM ET against the staged result list: 15 unique names in the official results. The No. 8 vetted preview was 16 fencers / 26 entries; the 16th is Bryce Cheng, entered in Y10 Men but not in the final results (already a staging-only note — do not print)."
+        },
+        {
+          "claim": "Mila Siu won Youth 12 bronze; Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32 (and Mila did so again in Youth 14). Copy in this short does not repeat exact places.",
+          "source": "email-mailchimp-congrats-2026-11-30 (club Mailchimp allowlist: Mila 3rd Y12 and top 16 Y14; Jiang, Young, Kuo top 32; Jeong 10th Y10) plus fencingapi-cobra-results-2026-11-29 for the medal and the four additional people",
+          "status": "highlights verified-email (auto-club-mailchimp); exact official places still unvetted in the results item"
+        },
+        {
+          "claim": "Friday morning group photo includes Mila Siu and Stella Kuo; an Elite FC jacket is visible at the edge of a strip in the Saturday action photo.",
+          "source": "media-efc-cobra-syc-group-2026-11-27 and media-cobra-syc-siu-action-2026-11-28, from the Nov. 30 club Mailchimp; Mila and Stella identified from No. 7 photos",
+          "status": "verified-email photos; Mila and Stella named in the group caption; Frank asked to include the group photo (t246u)"
+        }
+      ],
+      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27.",
+      "frank_direction": "Frank t246u, 2026-11-30 9:57 PM ET: include the group photo; mention how well the club was represented; team spirit.",
+      "created_at": "2026-11-30T22:02:00-05:00",
+      "updated_at": "2026-11-30T22:02:00-05:00"
     }
   ]
 }
