@@ -1,0 +1,248 @@
+{
+  "issue": "2026-12-01",
+  "pretend": false,
+  "items": [
+    {
+      "id": "desk-lead-cobra-siu-bronze-2026-11-30",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "source": "desk",
+      "from": "clark",
+      "kind": "graf"
+    },
+    {
+      "id": "fencingapi-cobra-results-2026-11-29",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "source": "fencingapi",
+      "from": "USA Fencing results via fencing-api (live) + direct USA Fencing tournament page",
+      "provenance": [
+        {
+          "type": "api",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12119?live=true + /events/{75259,75286,75271,75268,75265,75262,75283}/results?live=true",
+          "fetched_at": "2026-11-30T13:52:35Z..13:53:33Z (8:52-8:53 AM ET)",
+          "underlying": "https://member.usafencing.org/details/tournaments/12119"
+        },
+        {
+          "type": "web",
+          "source": "usafencing",
+          "url": "https://member.usafencing.org/details/tournaments/12119",
+          "retrieved_at": "2026-11-30T08:55:00-05:00",
+          "note": "results counts per event"
+        }
+      ],
+      "url": "https://member.usafencing.org/details/tournaments/12119",
+      "kind": "result"
+    },
+    {
+      "id": "desk-cobra-team-spirit-2026-11-30",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "source": "desk",
+      "from": "clark",
+      "kind": "graf"
+    },
+    {
+      "id": "ft-efc-nearby-z1-2026-11-30",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "kind": "signup"
+    },
+    {
+      "id": "ft-efc-on-the-road-dec-sjcc-2026-11-23",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-24T15:39:59-05:00",
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "retrieved_at": "2026-11-23T09:01:56-05:00",
+          "note": "December SJCC: 5 active entries from 3 club members, all Approved."
+        },
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "retrieved_at": "2026-11-30T08:54:00-05:00",
+          "note": "6 active entries / 3 club members"
+        }
+      ],
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "kind": "signup"
+    },
+    {
+      "id": "desk-deadlines-2026-10-18",
+      "vetted": true,
+      "vetted_by": "frank (voice 2026-10-18: refresh Deadlines box from USA Fencing/AskFRED)",
+      "vetted_at": "2026-10-18T08:45:00-04:00",
+      "source": "usafencing+njsiaa",
+      "provenance": [
+        {
+          "type": "url",
+          "url": "https://member.usafencing.org/details/tournaments/12119",
+          "retrieved_at": "2026-10-18T08:42:00-04:00"
+        },
+        {
+          "type": "url",
+          "url": "https://www.usafencing.org/2027-junior-olympics-january-nac",
+          "retrieved_at": "2026-10-18T08:40:00-04:00"
+        },
+        {
+          "type": "url",
+          "url": "https://www.njsiaa.org/sports/fencing",
+          "retrieved_at": "2026-10-18T08:38:00-04:00"
+        },
+        {
+          "type": "api",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12095/entries (cached) + /v1/usfa/tournaments/12158/entries?live=true",
+          "fetched_at": "2026-10-18T12:33:15Z"
+        },
+        {
+          "type": "api",
+          "source": "askfred",
+          "endpoint": "scripts/askfred.py tournaments --start-date-gteq 2026-10-16",
+          "retrieved_at": "2026-10-18T08:31:00-04:00"
+        },
+        {
+          "type": "api",
+          "source": "askfred",
+          "endpoint": "scripts/askfred.py tournaments (Chatham 75mi epee)",
+          "retrieved_at": "2026-11-09T09:00:00-05:00",
+          "note": "Monday full pass No. 6: Bernards HS Winter Fencing Senior Open Fundraiser Dec 19 (close Dec 18) new; NJFA Div 3/Y8–Y14 Nov 10 (close Nov 9), Dec 1, Dec 8, Dec 29."
+        }
+      ],
+      "kind": "fact"
+    },
+    {
+      "id": "email-holiday-party-2026-12-11",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-16T21:51:00-05:00",
+      "source": "email",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261116151823.8f59fffb3b.49d225ef@mail67.atl91.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class + HOLIDAY PARTY!",
+          "sent_at": "2026-11-16T15:18:28Z",
+          "sent_at_et": "2026-11-16 10:18 AM ET",
+          "retrieved_at": "2026-11-16T21:53:00-05:00",
+          "note": "Club Mailchimp newsletter, DKIM/DMARC pass, auto-vet allowlist plus Frank t226u."
+        },
+        {
+          "type": "chat",
+          "from": "frank",
+          "at": "2026-11-16T21:51:00-05:00",
+          "note": "t226u: remaining No. 7 content includes the holiday party announcement."
+        }
+      ],
+      "kind": "graf"
+    },
+    {
+      "id": "desk-epee-on-screen-2026-10-18",
+      "vetted": true,
+      "vetted_by": "frank (voice 2026-10-18: fresh 3–5 rows from FIE calendar/FencingTV)",
+      "vetted_at": "2026-10-18T08:45:00-04:00",
+      "source": "fie",
+      "provenance": [
+        {
+          "type": "web",
+          "url": "https://fie.org/calendar",
+          "retrieved_at": "2026-10-18T08:41:00-04:00",
+          "note": "fie.org public JSON /api/fie/tournaments + /tournaments/{117,118,124,125,129}: epee events + isStreamed flag (true = FencingTV). No start times or prices listed, so none print."
+        },
+        {
+          "type": "web",
+          "url": "https://fie.org/calendar",
+          "retrieved_at": "2026-10-19T09:15:00-04:00",
+          "note": "fie.org public JSON /api/fie/tournaments (weapons E) + /tournaments/{118,126}: Manama 118 Nov 5-8 J/C isStreamed false; Novi Sad 126 (SRB) Nov 26-29 J/C epee isStreamed false; Berne 124 / Wuxi 125 / Vancouver 129 isStreamed true. San José (117, Oct 22-25) dropped: over before No. 4."
+        },
+        {
+          "type": "x",
+          "source": "@FIE_fencing",
+          "retrieved_at": "2026-11-02T09:05:00-05:00",
+          "note": "Dakar 2026 YOG: fencing Nov 8–13 at Dakar Expo Centre (FIE's own posts, tier A)."
+        },
+        {
+          "type": "x",
+          "source": "@FIE_fencing",
+          "url": "https://x.com/FIE_fencing/status/2119072078649311441",
+          "posted_at": "2026-11-07T14:18:48Z",
+          "posted_at_et": "2026-11-07 9:18 AM ET",
+          "retrieved_at": "2026-11-09T09:05:00-05:00",
+          "note": "Tier A, own event: Dakar YOG fencing schedule — Nov 8 WF, Nov 9 MF, Nov 10 WE, Nov 11 ME, Nov 12 WS, Nov 13 MS; watch live (FIE). Nov 5 post (2118304391279071535) also names the FIE Fencing Channel on YouTube."
+        },
+        {
+          "type": "web",
+          "url": "https://fie.org/tournaments/2027/129",
+          "retrieved_at": "2026-11-09T09:10:00-05:00",
+          "note": "Vancouver World Cup 2026: Dec 3–6, Vancouver CAN, senior men's and women's individual + team epee, 'Watch on fencingtv.com'."
+        },
+        {
+          "type": "web",
+          "source": "fie",
+          "url": "https://fie.org/competitions",
+          "retrieved_at": "2026-11-30T09:00:00-05:00",
+          "method": "headless Chrome render"
+        }
+      ],
+      "kind": "fact"
+    },
+    {
+      "id": "ft-efc-march-nac-registrations-2026-11-23",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-24T15:39:59-05:00",
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "retrieved_at": "2026-11-23T09:01:56-05:00"
+        }
+      ],
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "kind": "fact"
+    }
+  ],
+  "photos": [
+    {
+      "id": "mila-siu-cobra-y12-podium",
+      "file": "issues/2026-12-01/media/mila-siu-cobra-y12-podium-2026-11-28.jpg",
+      "credit": "Photo: Elite Fencers Club",
+      "source": "Elite Fencers Club Mailchimp newsletter, 2026-11-30",
+      "note": "Y12 Women's medal lineup, Cobra Challenge, Sat Nov 28. Mila third from left. Other medalists unnamed in the caption."
+    },
+    {
+      "id": "efc-cobra-syc-group",
+      "file": "issues/2026-12-01/media/efc-cobra-syc-group-2026-11-27.jpg",
+      "credit": "Photo: Elite Fencers Club",
+      "source": "Elite Fencers Club Mailchimp newsletter, 2026-11-30",
+      "note": "Friday Nov 27 group on the strip after pools, waiting for DE. Caption names only Mila Siu and Stella Kuo."
+    },
+    {
+      "id": "christina-jiang-cobra-backdrop",
+      "file": "issues/2026-12-01/media/christina-jiang-cobra-backdrop-2026-11-28-cropped.jpg",
+      "credit": "Photo: Elite Fencers Club (cropped)",
+      "source": "Elite Fencers Club Mailchimp newsletter, 2026-11-30; crop authorized by Frank t247u",
+      "note": "Christina Jiang, Sat Nov 28. Cropped from 640x480 staging master (box 150,24,505,480) to tighten empty backdrop. Caption names her only; place is in Club Results, not the caption."
+    }
+  ]
+}

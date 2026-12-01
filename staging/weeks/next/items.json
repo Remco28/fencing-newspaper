@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-11-30T22:02:00-05:00",
+  "updated_at": "2026-11-30T23:15:00-05:00",
   "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json. 2026-11-30 9:38 PM ET: ingested the Mon Nov 30 club Mailchimp 'Group Class! + Congrats!' (arrived 9:47 AM ET, after the morning passes). Four Cobra photos staged (Mila Siu on the Y12 Women's podium, a SIU action shot, a club group, and a portrait that appears to be Christina Jiang). Club email confirms the six print-eligible Cobra highlights already in the pile (no field sizes; Y14 called top 16). Day-sheet class times are mostly past by this hour. Winter Camp reminder renewed. Budget v2 built to add the photos. 2026-11-30 10:02 PM ET: Frank confirmed the solo Cobra portrait is Christina Jiang (he did not have her place at hand; official results, still unvetted, are 23rd of 102 Y12 Women). He wants the Friday group photo included, with a short on how well the club was represented that weekend. Team-spirit draft staged as desk-cobra-team-spirit-2026-11-30 (15 fencers competed / 25 results; the No. 8 preview's 16/26 included Bryce Cheng, entered in Y10 Men but not in the final results — not for print). Budget v3 built.",
   "rolled_forward": {
     "from": [
@@ -1029,7 +1029,7 @@
       "from": "USA Fencing results via fencing-api (live) + direct USA Fencing tournament page",
       "url": "https://member.usafencing.org/details/tournaments/12119",
       "target_week": "next",
-      "vetted": false,
+      "vetted": true,
       "slot_hint": "club_results",
       "suggested_slot": "club_results",
       "tags": [
@@ -1149,7 +1149,9 @@
         }
       ],
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T21:38:00-05:00"
+      "updated_at": "2026-11-30T21:38:00-05:00",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank"
     },
     {
       "id": "desk-lead-cobra-siu-bronze-2026-11-30",
@@ -1159,7 +1161,7 @@
       "source": "desk",
       "from": "clark",
       "target_week": "next",
-      "vetted": false,
+      "vetted": true,
       "slot_hint": "lead",
       "suggested_slot": "lead",
       "tags": [
@@ -1194,7 +1196,9 @@
       "related_photos": [
         "media-mila-siu-cobra-y12-podium-2026-11-28",
         "media-cobra-syc-siu-action-2026-11-28"
-      ]
+      ],
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank"
     },
     {
       "id": "desk-by-the-book-strip-ends-2026-11-30",
@@ -1343,7 +1347,7 @@
       "from": "FencingTracker registrations",
       "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
       "target_week": "next",
-      "vetted": false,
+      "vetted": true,
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
       "tags": [
@@ -1372,7 +1376,9 @@
       "print_hint": "Nearby Tournaments board (core). Names in roster form (Young, Penelope -> Penny Young; Shah Mirani, Rahi -> Rahi Shah-Mirani). Not NJFA.",
       "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00"
+      "updated_at": "2026-11-30T09:01:00-05:00",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank"
     },
     {
       "id": "email-mailchimp-congrats-2026-11-30",
@@ -1465,12 +1471,12 @@
       "id": "desk-cobra-team-spirit-2026-11-30",
       "kind": "graf",
       "headline": "Fifteen From the Club at Cobra",
-      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday morning shows a group of them standing on the strip in kit, Mila Siu and Stella Kuo among them, before the day got going. Mila's Youth 12 bronze led the way, and four more club fencers reached the top 32. It was a good weekend to be sitting in an Elite FC jacket at the edge of the strip.",
-      "word_count": 123,
+      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday shows a group of them standing on the strip in kit, Mila Siu and Stella Kuo among them. The pools were finished and direct elimination had not yet begun. At a Super Youth Circuit event, every fencer advances from the pools, so the group was still together, waiting for the next round.\n\nMila's Youth 12 bronze led the way. Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32.",
+      "word_count": 137,
       "source": "desk",
       "from": "clark",
       "target_week": "next",
-      "vetted": false,
+      "vetted": true,
       "slot_hint": "secondary",
       "suggested_slot": "secondary",
       "tags": [
@@ -1503,10 +1509,12 @@
           "status": "verified-email photos; Mila and Stella named in the group caption; Frank asked to include the group photo (t246u)"
         }
       ],
-      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27.",
+      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27. | 2026-11-30 11:15 PM ET: rewritten for proof v1 per Frank's slot note (t247u): the group photo is after pools, waiting for DE; the closing line about sitting in an Elite FC jacket was cut.",
       "frank_direction": "Frank t246u, 2026-11-30 9:57 PM ET: include the group photo; mention how well the club was represented; team spirit.",
       "created_at": "2026-11-30T22:02:00-05:00",
-      "updated_at": "2026-11-30T22:02:00-05:00"
+      "updated_at": "2026-11-30T23:20:00-05:00",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank"
     }
   ]
 }

@@ -1,0 +1,94 @@
+{
+  "issue": 9,
+  "vol": "I",
+  "date": "2026-12-01",
+  "dateline": "Tuesday Edition · Vol. I — No. 9 · Chatham, N.J. · December 1, 2026",
+  "status": "PROOF — v1, not approved, not published. Fill instrument is clean; eye check --verify is not SENDABLE (page 2 pixel hole beside Christina, 2.42x4.3in / 10.41 sq in, and 0.08in footer gap under Deadlines).",
+  "proof_version": 1,
+  "proof_history": [
+    {
+      "v": 1,
+      "at": "2026-11-30T23:38:00-05:00",
+      "arrangement": "manual",
+      "lengths": {
+        "lead": "standard",
+        "spirit": "standard",
+        "party": "standard",
+        "march-nac": "standard"
+      },
+      "word_counts": {
+        "lead": 158,
+        "spirit": 137,
+        "party": 25,
+        "march-nac": 77
+      },
+      "eye_check": {
+        "verdict": "FAIL",
+        "pdf_sha256": "66ad6b459e774eacbfe70dc4410d506657ab1e918123f15c3f060ba80292ce90",
+        "model": "haiku (claude-haiku-5-5)",
+        "clark_looked": true,
+        "checked_at": "2026-11-30T23:39:43-05:00"
+      },
+      "note": "Proof v1 from Frank's Manual budget submission (2026-11-30 11:08 PM ET, budget v3, data 8c9399864051). Ingest applied vets to the lead, Club Results, turnout short, and Z1 board; SJCC and March NAC were already vetted and were kept, including Anayaa Sheth's new Junior Women row and the Remy Ng and Ash Shah-Mirani March NAC sign-ups. Lead photo is the Mila Y12 podium (Frank: use the photo already selected). Tashkent correction is printed in Epee on Screen. Christina's portrait was cropped as requested (credit discloses cropped); the caption names her only, no place. Turnout short was rewritten: after-pools / waiting for DE, everyone advances from SYC pools, and the cringey jacket closer was cut. Check_issue and voice_check passed; hyphenation WARN (0 hyphenated breaks, 19 soft hyphens available). Fill instrument: no FLAGs, header-rule gaps 7.0pt both pages, 2 pages. Eye check FAIL on the 10.41 sq in hole to the right of Christina under the group photo, and on the 0.08in footer gap under Deadlines. Not published."
+    }
+  ],
+  "composed_at": "2026-11-30T23:38:00-05:00",
+  "pdf": "issues/2026-12-01/en-garde-gazette-no-9-2026-12-01.pdf",
+  "previews": [
+    "issues/2026-12-01/preview-p1.png",
+    "issues/2026-12-01/preview-p2.png"
+  ],
+  "pdf_metadata": {
+    "Title": "En Garde Gazette — Vol. I No. 9 — December 1, 2026",
+    "Author": "Nico's Dad"
+  },
+  "build": {
+    "recipe": "issues/2026-12-01/recipe/compose.py",
+    "arrangement": "manual",
+    "template": "A"
+  },
+  "budget": {
+    "submission": "issues/2026-12-01/budget-submission.json",
+    "mode": "manual",
+    "pageVersion": "budget-paper-v2",
+    "lineup": "budget-demo/archive/practice-lineup-issue9-2026-12-01.json",
+    "submitted_at": "2026-11-30T23:08:12-05:00"
+  },
+  "pages": {
+    "1": [
+      "Lead (span 2): Mila Siu Wins Youth 12 Bronze at Cobra (158w) + podium photo",
+      "Rail: The Holiday Party Is in Ten Days (25w); On the Road (December SJCC board, Anayaa Sheth kept); Epee on Screen (Tashkent correction)",
+      "Full-width wide board: Nearby Tournaments — Z1, Newtown, Conn. (Sat | Sun)",
+      "FILL: footer gap 0.24in [OK]; column spread 0.00in [OK] 6.05in / 6.05in; board spread 0.12in [OK]; inter-block 7.0-7.9pt; header-rule gap 7.0pt [OK]"
+    ],
+    "2": [
+      "Rail: Fifteen From the Club at Cobra (137w); Club Results (6 above-bar rows); Two More Sign Up for the March NAC (77w)",
+      "Span 2: group photo, then Christina Jiang portrait held to rail width (side hole remains, 2.42x4.3in)",
+      "Full-width band: Deadlines (four rows in two halves)",
+      "FILL: footer gap 0.08in [OK for instrument, tight for eye check]; column spread 0.25in [OK] 8.11in / 7.86in; header-rule gap 7.0pt [OK]; no instrument FLAGs; eye-check pixel hole 10.41 sq in"
+    ]
+  },
+  "fill": {
+    "p1_gap_in": 0.24,
+    "p1_col_gaps_in": [
+      0.08,
+      0.08
+    ],
+    "p1_row1_spread_in": 0.0,
+    "p1_board_spread_in": 0.12,
+    "p2_gap_in": 0.08,
+    "p2_col_gaps_in": [
+      0.01,
+      0.26
+    ],
+    "p2_row1_spread_in": 0.25,
+    "p2_row2_spread_in": 0.0,
+    "footer_drop_in": 0.0,
+    "header_gap_pt": {
+      "1": 7.0,
+      "2": 7.0
+    }
+  },
+  "approval": null,
+  "published": null
+}
