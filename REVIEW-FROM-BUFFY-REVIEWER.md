@@ -156,8 +156,8 @@ already documented in REDDIT-SETUP.md; nothing more needed until approval lands.
 - **Timezone**: "Monday ~6am" — whose Monday? Weekend FIE results in US time zones land
   late Sunday night ET; pin the timezone (and the Fetch-Until timestamp) in PLAN so Monday's
   lead isn't missing the biggest result.
-- **Fetch failures are normal**: searxng/firecrawl services are local (office tools list);
-  when one is down mid-run the paper should still assemble from the remaining sources and
+- **Fetch failures are normal**: web search and page fetches can fail mid-run;
+  when one does, the paper should still assemble from the remaining sources and
   *flag the gap to Frank* rather than fail the whole run. Write the degrade-path down once.
 
 ### 10. V1 operating loop: give Frank a cheap red-pen feedback path

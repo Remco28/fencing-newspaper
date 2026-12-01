@@ -87,7 +87,7 @@ Keep all checklists below; do not delete sources when editing cadence.
 - [ ] Newsletters by email: subscribe `efc.weekly@agentmail.to` to USA Fencing + FIE updates — arrives as input, zero scraping.
 
 ## Social verdict (tested 2026-10-06)
-- X: firecrawl fails outright (login wall since 2023). **Superseded 2026-10-08:** the built-in read-only `x` tools work. See **§ X (Twitter)** below.
+- X: plain page fetch fails outright (login wall since 2023). **Superseded 2026-10-08:** the built-in read-only `x` tools work. See **§ X (Twitter)** below.
 - Instagram: profile fetch returns app-deep-link stubs, zero post content. Same wall. Exception: our OWN @elitefencersclub posts could come via Meta Graph API with the club's own token (our data, no scraping issue) — optional later.
 - Rule for all social: never a fact source; angles only, verified against Tier 1–3 before print.
 

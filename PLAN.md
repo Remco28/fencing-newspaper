@@ -89,8 +89,8 @@ Epee filter applies to everything: FIE, national, high-school, club. If a source
 - No crowd submissions. If it's not in an emailed source or a fetched page, it doesn't print.
 
 **Reddit (r/Fencing) — tip sheet only, auth possible**
-- Tested 2026-10-06: anonymous fetch of reddit.com / old.reddit.com / RSS is **login-walled / blocked** (network policy + account gate). Firecrawl returns a login page; RSS returns "blocked due to network policy."
-- What works today: local searxng discovers r/Fencing threads via search snippets (Google CSE engine).
+- Tested 2026-10-06: anonymous fetch of reddit.com / old.reddit.com / RSS is **login-walled / blocked** (network policy + account gate). a page fetch returns a login page; RSS returns "blocked due to network policy."
+- What works today: web search finds r/Fencing threads via search snippets.
 - With a login: yes, it can work — but not with username+password alone in a fetcher. Need a Reddit **script-type app** (client_id + client_secret) plus the account credentials for OAuth (PRAW script flow), stored in env, never in git/chat. Post-2023 API limits apply (rate caps, mod compliance). This upgrades Reddit from "snippets" to "authenticated read of threads/comments."
 - Rule either way: Reddit never auto-ingests as fact. It suggests angles ("people are arguing about X"); every printed fact still comes from FIE / USA Fencing / NJ.com / emailed data, editor-verified. Cheapest v1 alternative: Frank forwards interesting thread links by email like any other tip.
 

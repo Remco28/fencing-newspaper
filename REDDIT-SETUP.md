@@ -56,5 +56,5 @@ request, run fallbacks meanwhile, skip the CLI entirely.
 - Snippet-first: title + top comments only; full pull only if the angle survives the editor filter.
 - Never print usernames verbatim without need; paraphrase ("fencers online are debating X").
 - Every Reddit-derived angle still needs a primary source (FIE/USA/NJ.com/email) before it prints.
-- If auth breaks or limits bite: fall back to searxng snippets + Frank forwards links by email.
+- If auth breaks or limits bite: fall back to web-search snippets + Frank forwards links by email.
 - Do NOT store these credentials in office memory, git, or the PDF. Env file on the runner only.
