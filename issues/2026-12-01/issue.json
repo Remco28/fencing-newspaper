@@ -3,7 +3,7 @@
   "vol": "I",
   "date": "2026-12-01",
   "dateline": "Tuesday Edition · Vol. I — No. 9 · Chatham, N.J. · December 1, 2026",
-  "status": "PROOF — v2, not approved, not published. Fill instrument is clean; eye check --verify is SENDABLE (PASS).",
+  "status": "APPROVED — final, published (Frank, chat, 2026-12-01 4:01 AM ET). Proof v2 is the print version.",
   "proof_version": 2,
   "proof_history": [
     {
@@ -119,6 +119,10 @@
       "2": 7.0
     }
   },
-  "approval": null,
-  "published": null
+  "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). Eye check PASS, --verify SENDABLE (sha256 922f5acd02a2).",
+  "published": {
+    "at": "2026-12-01",
+    "commit": "PENDING",
+    "via": "scripts/publish_issue.py 2026-12-01"
+  }
 }
