@@ -3,6 +3,7 @@
 Newest first. Earlier versions (v3.3–v3.19) are summarized in PLAN.md (status line, §8, §9).
 
 ## v3.53 — 2026-12-01
+- **No. 9 re-issued** (Frank, chat 2026-12-01 4:48 PM ET: "Please publish this copy."): typographic correction of the edition first published 4:01 AM ET (proof v2, commit d2c9c2f, sha256 922f5acd02a2). Proof v3 (sha256 1d31425fb6ec) suppresses the drop-cap M under "Mila Siu Wins…"; approved copy is unchanged. The first print remains archived at `issues/2026-12-01/published-v2/`. No. 10 staging was not touched.
 - **Drop cap does not repeat the headline's first letter** (Frank, chat 2026-12-01 4:18 PM ET, published No. 9: the lead "Mila Siu Wins…" sat over a drop-cap M on "Mila Siu came home…"). STYLE-GUIDE §2a: if those letters match, compose suppresses the drop cap (`no-drop`) and leaves a plain opening; recipes need no markup and copy is not rewritten to dodge the letter. `check_issue` warns if a span-2 lead or feature would still show the clash. CSS in `compose/template-a.css`; helpers in `compose/gazette.py`. Tests: `python3 compose/test_gazette.py`, `python3 compose/test_spacing.py`.
 
 ## v3.52 — 2026-11-30

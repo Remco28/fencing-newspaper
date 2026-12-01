@@ -3,7 +3,7 @@
   "vol": "I",
   "date": "2026-12-01",
   "dateline": "Tuesday Edition · Vol. I — No. 9 · Chatham, N.J. · December 1, 2026",
-  "status": "PROOF v3 — typographic correction (drop-cap clash, STYLE-GUIDE v3.53). Not republished. The site still serves published proof v2 (commit d2c9c2f). Awaiting Frank's approval before a second publish.",
+  "status": "APPROVED — final, republished (Frank, chat, 2026-12-01 4:48 PM ET). Proof v3 is the print version. First published 2026-12-01 4:01 AM ET as proof v2 (commit d2c9c2f); that edition remains archived in published-v2/.",
   "proof_version": 3,
   "proof_history": [
     {
@@ -89,7 +89,7 @@
         "checked_at": "2026-12-01T16:25:26-05:00",
         "verify": "SENDABLE"
       },
-      "note": "Proof v3 typographic correction after Frank t251u (2026-12-01 4:18 PM ET): the published lead, \"Mila Siu Wins…\", sat over a drop-cap M on \"Mila Siu came home….\" STYLE-GUIDE v3.53 §2a now suppresses the drop cap when the story's first letter matches the headline's; compose adds no-drop automatically and the lead opens in ordinary body type. Copy, arrangement, and word counts are unchanged from approved v2. Published v2 artifacts (PDF sha256 922f5acd02a2, commit d2c9c2f) are archived in issues/2026-12-01/published-v2/. A Claude Code CLI sonnet reader (read-only) reviewed the v3 page images and PDF; remaining notes were pre-existing v2 minors or house-style confirmations, and no further copy or layout changes were made. check_issue OK (no drop-cap warning), voice_check nothing to look at, eye check --verify SENDABLE. Not republished; site/docs still serve v2."
+      "note": "Proof v3 typographic correction after Frank t251u (2026-12-01 4:18 PM ET): the published lead, \"Mila Siu Wins…\", sat over a drop-cap M on \"Mila Siu came home….\" STYLE-GUIDE v3.53 §2a now suppresses the drop cap when the story's first letter matches the headline's; compose adds no-drop automatically and the lead opens in ordinary body type. Copy, arrangement, and word counts are unchanged from approved v2. Published v2 artifacts (PDF sha256 922f5acd02a2, commit d2c9c2f) are archived in issues/2026-12-01/published-v2/. A Claude Code CLI sonnet reader (read-only) reviewed the v3 page images and PDF; remaining notes were pre-existing v2 minors or house-style confirmations, and no further copy or layout changes were made. check_issue OK (no drop-cap warning), voice_check nothing to look at, eye check --verify SENDABLE. Not republished; site/docs still serve v2. Frank approved 2026-12-01 4:48 PM ET (t252u: \"Please publish this copy.\"). Republished as the live edition; published-v2/ kept as the record of the first print."
     }
   ],
   "composed_at": "2026-12-01T16:22:00-05:00",
@@ -149,10 +149,13 @@
       "2": 7.0
     }
   },
-  "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). That edition was published (commit d2c9c2f, sha256 922f5acd02a2). Proof v3 is a typographic correction of that edition (t251u, 4:18 PM ET). Eye check PASS, --verify SENDABLE (sha256 1d31425fb6ec). Not republished pending Frank's re-approval.",
+  "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). That edition was published (commit d2c9c2f, sha256 922f5acd02a2). Frank approved proof v3 in chat 2026-12-01 4:48 PM ET (\"Please publish this copy.\") as a typographic correction of that edition (t252u). Eye check PASS, --verify SENDABLE (sha256 1d31425fb6ec). Republished with scripts/publish_issue.py 2026-12-01 --headline \"Mila Siu Wins Youth 12 Bronze at Cobra\". Copy unchanged from approved v2.",
   "published": {
     "at": "2026-12-01",
-    "commit": "d2c9c2f",
-    "via": "scripts/publish_issue.py 2026-12-01"
+    "commit": "16d7647",
+    "via": "scripts/publish_issue.py 2026-12-01 --headline 'Mila Siu Wins Youth 12 Bronze at Cobra'",
+    "reissue_of": "d2c9c2f",
+    "previous_pdf_sha256": "922f5acd02a2551f982d1e954ef2ed1b2133206176d812cdc8ad7d6b39e95ec8",
+    "pdf_sha256": "1d31425fb6ecf56752ac6de3d28bbc23e5e0caa4d6b6a40bbcfe2d36bb9cf3c9"
   }
 }
