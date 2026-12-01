@@ -1,23 +1,22 @@
 # Eye check: PASS
 
-PDF `issues/2026-12-01/en-garde-gazette-no-9-2026-12-01.pdf` (sha256 922f5acd02a2), checked 2026-12-01T00:04:58-05:00.
+PDF `issues/2026-12-01/en-garde-gazette-no-9-2026-12-01.pdf` (sha256 1d31425fb6ec), checked 2026-12-01T16:25:26-05:00.
 
 ## Vision critique (claude-sonnet-5-5): PASS
 
-Both pages are clean: the lead and its photo are strong, gaps are uniform, and there are no holes, widows or slivers. Only minor polish items remain.
+The layout is clean. The lead photo is strong, the gaps are even, and no holes or widows meet the major threshold. The remaining issues are minor column-bottom alignment and table wrapping polish.
 
-- blank_space: pass - The only flagged hole is on page 1, under the lead photo caption and above the Nearby Tournaments box. It measures 1.61 sq in, but that figure includes the ragged caption line. By eye the gap is about 0.3in, with no visible hole. The page 2 blanks (0.68 and 0.61 sq in) are ragged-right space beside the 'Two More Sign Up' headline and after 'nothing (t.36).'. The footer bands are 0.36in and 0.41in, both within the approved reference's ~0.4in.
-- even_gaps: pass - Measured inter-block gaps are 7.0 to 7.9pt on both pages, which look uniform. Nothing touches. The gaps above the bottom boxes and above the footer look consistent.
-- no_widows: pass - No stranded top-of-column lines. The 'Dec. 4–6' wrap in On the Road and the two-line 'Y12 Women' cells in Club Results are short but not slivers. Short last lines at paragraph ends are minor.
-- photo_sizing: pass - The page 1 lead photo is large and reads as the lead. The page 2 group photo is large. The Christina Jiang portrait is a moderate size and clearly readable. No lettered cartoons are present.
-- focal_point: pass - Page 1 has a clear focal point: the large headline plus the wide medal-stand photo.
-- alignment: pass - Column bottoms are close. On page 1 the right sidebar ends about 0.2in lower than the left caption. On page 2 the Christina photo column ends about 0.15in above the text column beside it. Both are within what the approved reference shows.
-- [minor] p1 Bottom of left column, under the lead photo caption: The caption block ends about 0.2in higher than the right sidebar and the vertical rule, which leaves a small ragged gap above the Nearby Tournaments box. -> Scale the lead photo up about 3% or add a short caption line so the left column bottom matches the sidebar.
-- [minor] p1 On the Road header, 'DECEMBER SJCC · Milwaukee, Wis. · Dec. 4–6': The date wraps onto its own short second line. -> Shorten the venue line or drop 'Wis.' so it fits on one line.
-- [minor] p2 Club Results table, event column: 'Y12 Women' and 'Y14 Women' wrap to two lines in most rows, which makes the table taller than it needs to be. -> Widen the event column or use 'Y12 W' abbreviations.
-- [minor] p2 Winter Camp story, last line 'possible. ◆': A one-word last line ends the paragraph. -> Trim about 3 words from the Winter Camp story.
-- [minor] p2 Christina Jiang photo column vs 'Where the Strip Ends' column: The photo caption ends slightly above the neighbouring text column bottom. -> Scale the portrait up slightly so its caption ends level with the text.
-- [minor] p2 Deadlines box: The right-aligned date column leaves odd indents before the 'What's due' text. -> Left-align the dates, or set them in a consistent narrow column.
+- blank_space: pass - The one flagged hole is on page 1, under the lead photo's credit line and above the Nearby Tournaments box (about 3.4 x 0.48 in, 1.61 sq in). By eye it reads as a normal gap under a caption, and the left column simply ends about 0.2 in higher than the sidebar. The footer bands (0.36 in and 0.41 in) are in line with the approved reference. The page 2 blanks are ragged-right white space inside the table and story text, not holes.
+- even_gaps: pass - The measured inter-block gaps are 7.0 to 7.9 pt on both pages, which looks consistent. Nothing touches. The page 2 columns end close to the Deadlines box, but they don't touch it.
+- no_widows: pass - No stranded words at column tops and no one-line paragraphs. The cells that wrap, such as 'Y12 Women' in Club Results and the names in On the Road, wrap to at most 2 lines. That is not a tall sliver, and the approved reference does the same.
+- photo_sizing: pass - The page 1 lead photo is large and clearly the lead. The page 2 group photo is wide and strong. The cropped portrait is smaller but sized fine for a secondary photo. There is no lettered cartoon art.
+- focal_point: pass - On page 1 the 'Mila Siu Wins Youth 12 Bronze at Cobra' headline and its large photo form one clear focal point.
+- alignment: pass - The page 1 left column ends about 0.2 in above the sidebar boxes, and on page 2 the two column rules end at slightly different heights. Both are visible but small. Box rules and borders are consistent.
+- [minor] p1 Lead story column bottom (under photo credit) vs. sidebar bottom: The lead column ends about 0.2 in higher than the sidebar and the vertical rule. This leaves a 1.6 sq in pale band above the Nearby Tournaments box. -> Scale the lead photo up slightly (about 4%), or add about 10 words to the lead story, so the column bottoms line up.
+- [minor] p1 On the Road box, 'DECEMBER SJCC' header line: The date 'Dec. 4–6' wraps alone onto a second line. -> Shorten the venue text (for example 'Milwaukee · Dec. 4–6') so it fits on one line.
+- [minor] p2 Club Results table, Event column: 'Y12 Women' and 'Y14 Women' wrap to two lines in most rows, which makes the table taller than it needs to be. -> Widen the Event column or abbreviate the labels to 'Y12 W'.
+- [minor] p2 Bottom of the two middle columns and the left column, above Deadlines: The column rules end at slightly different heights (about 1755 px vs 1795 px). -> Trim or add about 10 words to 'Winter Camp Starts Dec. 27' or 'Where the Strip Ends' so the columns end together.
+- [minor] p2 Deadlines box: The date column is right-aligned with the 'DATE' header offset and sits tight against the 'WHAT'S DUE' text. -> Left-align the dates and add padding to the column.
 
 ## Pixel blank map
 

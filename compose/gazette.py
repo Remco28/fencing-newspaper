@@ -24,7 +24,7 @@ What lives here
   box_table()           a box in its tall (one column) or wide (two halves) shape
   masthead(), dateline(), footer(), page(), document(), write_issue()
   PAGE_CONTENT_IN    Letter content box (10.1in): 11in minus 0.5in top and 0.4in bottom
-  check_issue()         compose-time checks (credit form, weapon spelling, results bar)
+  check_issue()         compose-time checks (credit form, weapon spelling, results bar, drop-cap clash)
 """
 import html, json, math, re, sys
 from pathlib import Path
@@ -162,6 +162,61 @@ def protect_hyphens(s):
 def plain(s):
     """Visible text of an HTML fragment (for estimates and checks)."""
     return html.unescape(re.sub(r"<[^>]+>", "", s)).replace(SHY, "").replace(NBH, "-").replace(" ", " ")
+
+
+def first_letter(text):
+    """First alphabetic character in typographic or HTML text, case-folded, or ''."""
+    for ch in plain(text or ""):
+        if ch.isalpha():
+            return ch.casefold()
+    return ""
+
+
+def first_paragraph_html(body_html):
+    """The first <p> in a piece body, or the whole body if there isn't one."""
+    m = re.search(r"<p\b[^>]*>.*?</p>", body_html or "", flags=re.S)
+    return m.group(0) if m else (body_html or "")
+
+
+def dropcap_clash(head, body_html):
+    """True when a drop cap would repeat the headline's first letter (STYLE-GUIDE §2a)."""
+    a = first_letter(head)
+    b = first_letter(first_paragraph_html(body_html))
+    return bool(a and a == b)
+
+
+def dropcap_cls(cls, head, body_html):
+    """Add no-drop to a lead / slot-a piece whose opening letter matches its headline."""
+    classes = (cls or "").split()
+    if any(c in ("lead", "slot-a") for c in classes) and dropcap_clash(head, body_html):
+        if "no-drop" not in classes:
+            classes.append("no-drop")
+    return " ".join(classes)
+
+
+def dropcap_clash_flags(doc):
+    """Warn when a span-2 lead or feature would still show a colliding drop cap."""
+    flags = []
+    for m in re.finditer(
+        r'<div class="c span2"[^>]*>\s*<div class="([^"]*)">(.*?)</div>',
+        doc, flags=re.S,
+    ):
+        classes, inner = m.group(1), m.group(2)
+        if not re.search(r"(?:^|\s)(lead|slot-a)(?:\s|$)", classes):
+            continue
+        if re.search(r"(?:^|\s)no-drop(?:\s|$)", classes):
+            continue
+        hm = re.search(r"<h[12]\b[^>]*>(.*?)</h[12]>", inner, flags=re.S)
+        pm = re.search(r"<p\b[^>]*>.*?</p>", inner, flags=re.S)
+        if not hm or not pm:
+            continue
+        if dropcap_clash(hm.group(1), pm.group(0)):
+            letter = first_letter(hm.group(1)).upper()
+            flags.append(
+                "drop cap repeats the headline's first letter "
+                f"({letter}); add class no-drop (STYLE-GUIDE §2a)"
+            )
+    return flags
 
 
 # ----------------------------------------------------------------- text measure (estimates only)
@@ -386,8 +441,10 @@ def piece(head, body_html, kicker=None, cls="rail-block", level=2, extra=""):
 
 def render_piece(p, show_kicker=True):
     k = f'<div class="rail-title">{ty(p["kicker"])}</div>' if (p["kicker"] and show_kicker) else ""
-    h = f'<h{p["level"]} class="head">{ty(p["head"])}</h{p["level"]}>' if p["head"] else ""
-    return f'<div class="{p["cls"]}">{k}{h}{p["body"]}{p["extra"]}</div>'
+    head = ty(p["head"]) if p["head"] else ""
+    h = f'<h{p["level"]} class="head">{head}</h{p["level"]}>' if p["head"] else ""
+    cls = dropcap_cls(p["cls"], head, p["body"])
+    return f'<div class="{cls}">{k}{h}{p["body"]}{p["extra"]}</div>'
 
 
 def stack(*items):
@@ -602,7 +659,10 @@ def document(title, pages, extra_css="", author="Nico's Dad"):
 
 
 def check_issue(doc):
-    """Compose-time checks. Spelling and credit form warn; a below-bar printed place fails."""
+    """Compose-time checks. Spelling, credit form and a colliding drop cap warn; a below-bar printed place fails."""
+    for msg in dropcap_clash_flags(doc):
+        warn(msg)
+
     text = plain(re.sub(r"<style>.*?</style>", "", doc, flags=re.S))
     a = len(re.findall(r"\bépée\b", text)); b = len(re.findall(r"\bepee\b", text))     # lowercase = running text
     if a and b:

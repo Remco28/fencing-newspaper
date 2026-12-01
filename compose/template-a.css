@@ -250,8 +250,8 @@
   .dateline .edition::before { margin: 0 0.74em 0 0.9em; }
 
   /* Opening of the page-one lead and the page-two feature: a two-line drop cap. */
-  .c.span2 > .slot-a:first-child > p:first-of-type::first-letter,
-  .c.span2 > .lead > p:first-of-type::first-letter { font-family: var(--head); font-weight: 700;
+  .c.span2 > .slot-a:first-child:not(.no-drop) > p:first-of-type::first-letter,
+  .c.span2 > .lead:not(.no-drop) > p:first-of-type::first-letter { font-family: var(--head); font-weight: 700;
     -webkit-initial-letter: 2; initial-letter: 2; margin-right: 3pt; }
 
   /* End mark: a small diamond closes each story. */

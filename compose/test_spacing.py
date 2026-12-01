@@ -38,6 +38,9 @@ check("one page-level rhythm rule includes the first block after the dateline",
 check("one column rhythm rule", css.count(".c > * + :not(p), .c > :not(p) + p") == 1)
 check("render.py's token matches the CSS", abs(R.BLOCK_GAP_PT - 7.0) < 1e-9)
 check("photo pairs have no column rule", ".split.pair > * + * { border-left: none" in css)
+check("drop cap skips a no-drop lead",
+      ".c.span2 > .lead:not(.no-drop) > p:first-of-type::first-letter" in css
+      and ".c.span2 > .slot-a:first-child:not(.no-drop) > p:first-of-type::first-letter" in css)
 
 # ----- copy lengths -------------------------------------------------------------
 print("=== copy lengths ===")

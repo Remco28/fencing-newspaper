@@ -101,3 +101,39 @@ assert "wrapInSplit(" in fit_js
 assert (g.ROOT / "compose" / "balance.py").is_file()
 
 print("gazette: all checks passed")
+
+
+# Drop cap does not repeat the headline's first letter (STYLE-GUIDE §2a, v3.53)
+assert g.first_letter("Mila Siu Wins Youth 12 Bronze at Cobra") == "m"
+assert g.first_letter(" “Mila came home”") == "m"
+assert g.first_letter("<p>She won bronze.</p>") == "s"
+assert g.first_letter("123") == ""
+assert g.dropcap_clash("Mila Siu Wins Youth 12 Bronze at Cobra",
+                       "<p>Mila Siu came home from Thanksgiving weekend with a medal.</p>")
+assert not g.dropcap_clash("Mila Siu Wins Youth 12 Bronze at Cobra",
+                           "<p>She won bronze in Youth 12 Women.</p>")
+html_clash = g.render_piece(g.piece(
+    "Mila Siu Wins Youth 12 Bronze at Cobra",
+    "<p>Mila Siu came home from Thanksgiving weekend with a medal.</p>",
+    level=1, cls="lead"))
+assert 'class="lead no-drop"' in html_clash, html_clash
+html_ok = g.render_piece(g.piece(
+    "Mila Siu Wins Youth 12 Bronze at Cobra",
+    "<p>She won bronze in Youth 12 Women.</p>",
+    level=1, cls="lead"))
+assert 'class="lead"' in html_ok and "no-drop" not in html_ok
+rail = g.render_piece(g.piece("Mila at Cobra", "<p>Mila won bronze.</p>", kicker="At Cobra"))
+assert "no-drop" not in rail  # rail-block is not a drop-cap slot
+
+span_clash = '<div class="c span2">\n<div class="lead"><h1 class="head">Mila Siu Wins</h1><p>Mila Siu came home.</p></div>\n</div>'
+span_fixed = span_clash.replace('class="lead"', 'class="lead no-drop"')
+assert g.dropcap_clash_flags(span_clash)
+assert not g.dropcap_clash_flags(span_fixed)
+g.WARNINGS.clear()
+g.check_issue(span_fixed)
+assert not any("drop cap" in w for w in g.WARNINGS)
+g.WARNINGS.clear()
+g.check_issue(span_clash)
+assert any("drop cap repeats the headline's first letter (M)" in w for w in g.WARNINGS), g.WARNINGS
+g.WARNINGS.clear()
+print("gazette: drop-cap clash checks passed")

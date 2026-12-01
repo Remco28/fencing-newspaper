@@ -3,8 +3,8 @@
   "vol": "I",
   "date": "2026-12-01",
   "dateline": "Tuesday Edition · Vol. I — No. 9 · Chatham, N.J. · December 1, 2026",
-  "status": "APPROVED — final, published (Frank, chat, 2026-12-01 4:01 AM ET). Proof v2 is the print version.",
-  "proof_version": 2,
+  "status": "PROOF v3 — typographic correction (drop-cap clash, STYLE-GUIDE v3.53). Not republished. The site still serves published proof v2 (commit d2c9c2f). Awaiting Frank's approval before a second publish.",
+  "proof_version": 3,
   "proof_history": [
     {
       "v": 1,
@@ -60,9 +60,39 @@
         "verify": "SENDABLE"
       },
       "note": "Proof v2 after Frank t248u (2026-11-30 11:53 PM ET): By the Book fills the page-2 hole beside Christina; a short Winter Camp mention (Dec. 27–31, 9:30 a.m.–2 p.m.; reach out as soon as possible) follows it. Group-photo caption names no one and describes the scene; the podium caption drops the 'other medalists are not named' hedge; the turnout short no longer names people as being in the photo. STYLE-GUIDE v3.52 §0e #11 / §19: never say people are unnamed. Deadlines Pacific-time note dropped so the footer gap is 0.41in. Z1 day heads shortened. Y12/Y14 Women still wrap in Club Results (widening the event column reopened a column hole). Check_issue and voice_check passed (no WATCH). Fill instrument: no FLAGs, header-rule gaps 7.0pt both pages, 2 pages. Eye check --verify SENDABLE. Not published."
+    },
+    {
+      "v": 3,
+      "at": "2026-12-01T16:27:00-05:00",
+      "arrangement": "manual",
+      "lengths": {
+        "lead": "standard",
+        "spirit": "standard",
+        "party": "standard",
+        "march-nac": "standard",
+        "by-the-book": "standard",
+        "winter-camp": "standard"
+      },
+      "word_counts": {
+        "lead": 158,
+        "spirit": 130,
+        "party": 25,
+        "march-nac": 77,
+        "by-the-book": 136,
+        "winter-camp": 34
+      },
+      "eye_check": {
+        "verdict": "PASS",
+        "pdf_sha256": "1d31425fb6ecf56752ac6de3d28bbc23e5e0caa4d6b6a40bbcfe2d36bb9cf3c9",
+        "model": "sonnet (claude-sonnet-5-5)",
+        "clark_looked": true,
+        "checked_at": "2026-12-01T16:25:26-05:00",
+        "verify": "SENDABLE"
+      },
+      "note": "Proof v3 typographic correction after Frank t251u (2026-12-01 4:18 PM ET): the published lead, \"Mila Siu Wins…\", sat over a drop-cap M on \"Mila Siu came home….\" STYLE-GUIDE v3.53 §2a now suppresses the drop cap when the story's first letter matches the headline's; compose adds no-drop automatically and the lead opens in ordinary body type. Copy, arrangement, and word counts are unchanged from approved v2. Published v2 artifacts (PDF sha256 922f5acd02a2, commit d2c9c2f) are archived in issues/2026-12-01/published-v2/. A Claude Code CLI sonnet reader (read-only) reviewed the v3 page images and PDF; remaining notes were pre-existing v2 minors or house-style confirmations, and no further copy or layout changes were made. check_issue OK (no drop-cap warning), voice_check nothing to look at, eye check --verify SENDABLE. Not republished; site/docs still serve v2."
     }
   ],
-  "composed_at": "2026-12-01T00:04:00-05:00",
+  "composed_at": "2026-12-01T16:22:00-05:00",
   "pdf": "issues/2026-12-01/en-garde-gazette-no-9-2026-12-01.pdf",
   "previews": [
     "issues/2026-12-01/preview-p1.png",
@@ -86,7 +116,7 @@
   },
   "pages": {
     "1": [
-      "Lead (span 2): Mila Siu Wins Youth 12 Bronze at Cobra (158w) + podium photo",
+      "Lead (span 2): Mila Siu Wins Youth 12 Bronze at Cobra (158w) + podium photo; drop cap suppressed (no-drop) because the opening M matches the headline",
       "Rail: The Holiday Party Is in Ten Days (25w); On the Road (December SJCC board, Anayaa Sheth kept); Epee on Screen (Tashkent correction)",
       "Full-width wide board: Nearby Tournaments — Z1, Newtown, Conn. (Sat | Sun); day heads shortened to Z1 · Newtown, Conn. · Dec. 12/13",
       "FILL: footer gap 0.36in [OK]; column spread 0.13in [OK] 5.92in / 6.05in; board spread 0.02in [OK]; inter-block 7.0-7.9pt; header-rule gap 7.0pt [OK]"
@@ -119,7 +149,7 @@
       "2": 7.0
     }
   },
-  "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). Eye check PASS, --verify SENDABLE (sha256 922f5acd02a2).",
+  "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). That edition was published (commit d2c9c2f, sha256 922f5acd02a2). Proof v3 is a typographic correction of that edition (t251u, 4:18 PM ET). Eye check PASS, --verify SENDABLE (sha256 1d31425fb6ec). Not republished pending Frank's re-approval.",
   "published": {
     "at": "2026-12-01",
     "commit": "d2c9c2f",

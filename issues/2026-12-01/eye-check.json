@@ -1,147 +1,140 @@
 {
-  "verdict": "PASS",
-  "pdf": "issues/2026-12-01/en-garde-gazette-no-9-2026-12-01.pdf",
-  "pdf_sha256": "922f5acd02a2551f982d1e954ef2ed1b2133206176d812cdc8ad7d6b39e95ec8",
-  "checked_at": "2026-12-01T00:04:58-05:00",
-  "reasons": [],
-  "length_targets": [],
-  "pixel_blank_map": {
-    "1": [
-      {
-        "w_in": 3.36,
-        "h_in": 0.48,
-        "sq_in": 1.61,
-        "x_in": 2.14,
-        "y_in": 7.82,
-        "bottom_band": false
-      }
-    ],
-    "2": [
-      {
-        "w_in": 1.14,
-        "h_in": 0.6,
-        "sq_in": 0.68,
-        "x_in": 1.74,
-        "y_in": 7.1,
-        "bottom_band": false
-      },
-      {
-        "w_in": 1.46,
-        "h_in": 0.42,
-        "sq_in": 0.61,
-        "x_in": 6.54,
-        "y_in": 7.52,
-        "bottom_band": false
-      }
-    ]
-  },
-  "inter_block_gaps_pt": {
-    "1": [
-      7.0,
-      7.9,
-      7.9,
-      7.0
-    ],
-    "2": [
-      7.9,
-      7.9,
-      7.0,
-      7.5
-    ]
-  },
-  "instrument_flags": [],
-  "vision": {
-    "meta": {
-      "model_alias": "sonnet",
-      "cmd": "claude -p --model sonnet (Read only)",
-      "returncode": 0,
-      "cost_usd": 0.13838319999999998,
-      "num_turns": 7,
-      "model": "claude-sonnet-5-5"
-    },
-    "critique": {
-      "verdict": "PASS",
-      "rubric": {
-        "blank_space": {
-          "pass": true,
-          "notes": "The only flagged hole is on page 1, under the lead photo caption and above the Nearby Tournaments box. It measures 1.61 sq in, but that figure includes the ragged caption line. By eye the gap is about 0.3in, with no visible hole. The page 2 blanks (0.68 and 0.61 sq in) are ragged-right space beside the 'Two More Sign Up' headline and after 'nothing (t.36).'. The footer bands are 0.36in and 0.41in, both within the approved reference's ~0.4in."
-        },
-        "even_gaps": {
-          "pass": true,
-          "notes": "Measured inter-block gaps are 7.0 to 7.9pt on both pages, which look uniform. Nothing touches. The gaps above the bottom boxes and above the footer look consistent."
-        },
-        "no_widows": {
-          "pass": true,
-          "notes": "No stranded top-of-column lines. The 'Dec. 4–6' wrap in On the Road and the two-line 'Y12 Women' cells in Club Results are short but not slivers. Short last lines at paragraph ends are minor."
-        },
-        "photo_sizing": {
-          "pass": true,
-          "notes": "The page 1 lead photo is large and reads as the lead. The page 2 group photo is large. The Christina Jiang portrait is a moderate size and clearly readable. No lettered cartoons are present."
-        },
-        "focal_point": {
-          "pass": true,
-          "notes": "Page 1 has a clear focal point: the large headline plus the wide medal-stand photo."
-        },
-        "alignment": {
-          "pass": true,
-          "notes": "Column bottoms are close. On page 1 the right sidebar ends about 0.2in lower than the left caption. On page 2 the Christina photo column ends about 0.15in above the text column beside it. Both are within what the approved reference shows."
-        }
-      },
-      "issues": [
-        {
-          "page": 1,
-          "severity": "minor",
-          "where": "Bottom of left column, under the lead photo caption",
-          "problem": "The caption block ends about 0.2in higher than the right sidebar and the vertical rule, which leaves a small ragged gap above the Nearby Tournaments box.",
-          "fix": "Scale the lead photo up about 3% or add a short caption line so the left column bottom matches the sidebar."
-        },
-        {
-          "page": 1,
-          "severity": "minor",
-          "where": "On the Road header, 'DECEMBER SJCC · Milwaukee, Wis. · Dec. 4–6'",
-          "problem": "The date wraps onto its own short second line.",
-          "fix": "Shorten the venue line or drop 'Wis.' so it fits on one line."
-        },
-        {
-          "page": 2,
-          "severity": "minor",
-          "where": "Club Results table, event column",
-          "problem": "'Y12 Women' and 'Y14 Women' wrap to two lines in most rows, which makes the table taller than it needs to be.",
-          "fix": "Widen the event column or use 'Y12 W' abbreviations."
-        },
-        {
-          "page": 2,
-          "severity": "minor",
-          "where": "Winter Camp story, last line 'possible. ◆'",
-          "problem": "A one-word last line ends the paragraph.",
-          "fix": "Trim about 3 words from the Winter Camp story."
-        },
-        {
-          "page": 2,
-          "severity": "minor",
-          "where": "Christina Jiang photo column vs 'Where the Strip Ends' column",
-          "problem": "The photo caption ends slightly above the neighbouring text column bottom.",
-          "fix": "Scale the portrait up slightly so its caption ends level with the text."
-        },
-        {
-          "page": 2,
-          "severity": "minor",
-          "where": "Deadlines box",
-          "problem": "The right-aligned date column leaves odd indents before the 'What's due' text.",
-          "fix": "Left-align the dates, or set them in a consistent narrow column."
-        }
-      ],
-      "summary": "Both pages are clean: the lead and its photo are strong, gaps are uniform, and there are no holes, widows or slivers. Only minor polish items remain."
-    }
-  },
-  "reference": "issues/2026-11-11",
-  "previews": [
-    "/workspace/fencing-newspaper/issues/2026-12-01/preview-p1.png",
-    "/workspace/fencing-newspaper/issues/2026-12-01/preview-p2.png"
+ "verdict": "PASS",
+ "pdf": "issues/2026-12-01/en-garde-gazette-no-9-2026-12-01.pdf",
+ "pdf_sha256": "1d31425fb6ecf56752ac6de3d28bbc23e5e0caa4d6b6a40bbcfe2d36bb9cf3c9",
+ "checked_at": "2026-12-01T16:25:26-05:00",
+ "reasons": [],
+ "length_targets": [],
+ "pixel_blank_map": {
+  "1": [
+   {
+    "w_in": 3.36,
+    "h_in": 0.48,
+    "sq_in": 1.61,
+    "x_in": 2.14,
+    "y_in": 7.82,
+    "bottom_band": false
+   }
   ],
-  "rules": {
-    "hole_max_sq_in": 1.5,
-    "bottom_band_max_in": 0.5
+  "2": [
+   {
+    "w_in": 1.14,
+    "h_in": 0.6,
+    "sq_in": 0.68,
+    "x_in": 1.74,
+    "y_in": 7.1,
+    "bottom_band": false
+   },
+   {
+    "w_in": 1.46,
+    "h_in": 0.42,
+    "sq_in": 0.61,
+    "x_in": 6.54,
+    "y_in": 7.52,
+    "bottom_band": false
+   }
+  ]
+ },
+ "inter_block_gaps_pt": {
+  "1": [
+   7.0,
+   7.9,
+   7.9,
+   7.0
+  ],
+  "2": [
+   7.9,
+   7.9,
+   7.0,
+   7.5
+  ]
+ },
+ "instrument_flags": [],
+ "vision": {
+  "meta": {
+   "model_alias": "sonnet",
+   "cmd": "claude -p --model sonnet (Read only)",
+   "returncode": 0,
+   "cost_usd": 0.1390701,
+   "num_turns": 7,
+   "model": "claude-sonnet-5-5"
   },
-  "clark_looked": true
+  "critique": {
+   "verdict": "PASS",
+   "rubric": {
+    "blank_space": {
+     "pass": true,
+     "notes": "The one flagged hole is on page 1, under the lead photo's credit line and above the Nearby Tournaments box (about 3.4 x 0.48 in, 1.61 sq in). By eye it reads as a normal gap under a caption, and the left column simply ends about 0.2 in higher than the sidebar. The footer bands (0.36 in and 0.41 in) are in line with the approved reference. The page 2 blanks are ragged-right white space inside the table and story text, not holes."
+    },
+    "even_gaps": {
+     "pass": true,
+     "notes": "The measured inter-block gaps are 7.0 to 7.9 pt on both pages, which looks consistent. Nothing touches. The page 2 columns end close to the Deadlines box, but they don't touch it."
+    },
+    "no_widows": {
+     "pass": true,
+     "notes": "No stranded words at column tops and no one-line paragraphs. The cells that wrap, such as 'Y12 Women' in Club Results and the names in On the Road, wrap to at most 2 lines. That is not a tall sliver, and the approved reference does the same."
+    },
+    "photo_sizing": {
+     "pass": true,
+     "notes": "The page 1 lead photo is large and clearly the lead. The page 2 group photo is wide and strong. The cropped portrait is smaller but sized fine for a secondary photo. There is no lettered cartoon art."
+    },
+    "focal_point": {
+     "pass": true,
+     "notes": "On page 1 the 'Mila Siu Wins Youth 12 Bronze at Cobra' headline and its large photo form one clear focal point."
+    },
+    "alignment": {
+     "pass": true,
+     "notes": "The page 1 left column ends about 0.2 in above the sidebar boxes, and on page 2 the two column rules end at slightly different heights. Both are visible but small. Box rules and borders are consistent."
+    }
+   },
+   "issues": [
+    {
+     "page": 1,
+     "severity": "minor",
+     "where": "Lead story column bottom (under photo credit) vs. sidebar bottom",
+     "problem": "The lead column ends about 0.2 in higher than the sidebar and the vertical rule. This leaves a 1.6 sq in pale band above the Nearby Tournaments box.",
+     "fix": "Scale the lead photo up slightly (about 4%), or add about 10 words to the lead story, so the column bottoms line up."
+    },
+    {
+     "page": 1,
+     "severity": "minor",
+     "where": "On the Road box, 'DECEMBER SJCC' header line",
+     "problem": "The date 'Dec. 4–6' wraps alone onto a second line.",
+     "fix": "Shorten the venue text (for example 'Milwaukee · Dec. 4–6') so it fits on one line."
+    },
+    {
+     "page": 2,
+     "severity": "minor",
+     "where": "Club Results table, Event column",
+     "problem": "'Y12 Women' and 'Y14 Women' wrap to two lines in most rows, which makes the table taller than it needs to be.",
+     "fix": "Widen the Event column or abbreviate the labels to 'Y12 W'."
+    },
+    {
+     "page": 2,
+     "severity": "minor",
+     "where": "Bottom of the two middle columns and the left column, above Deadlines",
+     "problem": "The column rules end at slightly different heights (about 1755 px vs 1795 px).",
+     "fix": "Trim or add about 10 words to 'Winter Camp Starts Dec. 27' or 'Where the Strip Ends' so the columns end together."
+    },
+    {
+     "page": 2,
+     "severity": "minor",
+     "where": "Deadlines box",
+     "problem": "The date column is right-aligned with the 'DATE' header offset and sits tight against the 'WHAT'S DUE' text.",
+     "fix": "Left-align the dates and add padding to the column."
+    }
+   ],
+   "summary": "The layout is clean. The lead photo is strong, the gaps are even, and no holes or widows meet the major threshold. The remaining issues are minor column-bottom alignment and table wrapping polish."
+  }
+ },
+ "reference": "issues/2026-11-11",
+ "previews": [
+  "/workspace/fencing-newspaper/issues/2026-12-01/preview-p1.png",
+  "/workspace/fencing-newspaper/issues/2026-12-01/preview-p2.png"
+ ],
+ "rules": {
+  "hole_max_sq_in": 1.5,
+  "bottom_band_max_in": 0.5
+ },
+ "clark_looked": false
 }

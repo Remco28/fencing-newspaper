@@ -7,7 +7,7 @@ article size-by-importance + stretch hierarchy refreshed 2026-10-07 (plan v3.7);
 masthead flanks = publisher + rotating quip ears (v3.8 → v3.14); dateline = centered
 Playfair `<Weekday> Edition` (from actual publish day) / `Page Two` + meta (v3.12); photo fit no silent crop (v3.9); art-fit for photos/comics/diagrams §19 (v3.48);
 Clark Kent composition §0 (v3.10); voice §0a (v3.11); §8 tabular-only `.box` +
-`.rail-title` no underline (v3.12–v3.14); guests-only bylines; reality/provenance §0b (v3.16); **Parent Q&A** category + `.qa` pattern (v3.18); **epee assumed — no weapon labels in club context** §0c + captions name only people who can be named confidently, and never say anyone is unnamed §19 / §0e #11 (v3.52) + content-heavy cut order §11 (v3.20).
+`.rail-title` no underline (v3.12–v3.14); guests-only bylines; reality/provenance §0b (v3.16); **Parent Q&A** category + `.qa` pattern (v3.18); **epee assumed — no weapon labels in club context** §0c + captions name only people who can be named confidently, and never say anyone is unnamed §19 / §0e #11 (v3.52) + drop cap does not repeat the headline's first letter §2a (v3.53) + content-heavy cut order §11 (v3.20).
 If a render violates any rule below, it does not print — fix and re-render.
 
 
@@ -135,7 +135,7 @@ A reader told Frank the paper "felt very AI". A review of Nos. 7 and 8 found the
 - Body: Times New Roman / Liberation Serif. Headlines: Playfair Display; labels and table heads: Libre Franklin (§2a, from No. 9; Nos. 1–8 used Arial Black / Arial bold). **Also:** dateline edition word uses Playfair Display SC / Cinzel; dateline meta uses Libre Caslon Text (see §12).
 - B&W only. 100% black headlines and rules (1–2.5pt). No gray text under 10pt.
 
-## 2a. Polish layer (locked 2026-11-28 — Frank, plan v3.51; applies from No. 9)
+## 2a. Polish layer (locked 2026-11-28 — Frank, plan v3.51; applies from No. 9; drop-cap clash v3.53)
 
 Same layout, grid, sizes and word budgets as §1–§4. What changes is finish. All of it lives in one marked section at the end of `compose/template-a.css`; deleting that section returns the Nov. 24 look. Where this section and an older line elsewhere in this guide disagree on a typeface or a rule weight, this section wins. Published Nos. 1–8 keep the look they printed with.
 
@@ -147,6 +147,7 @@ Same layout, grid, sizes and word budgets as §1–§4. What changes is finish. 
 - **Small touches:** a diamond each side of the edition word, echoing the nameplate; a two-line drop cap on the page-one lead and the page-two feature; a small diamond end mark closing each story; a hairline around photos; captions in serif italic; the photo credit as a small tracked label.
 - Still black and white only, still nothing below 7pt, still no symbols in or before headlines and box titles. The diamonds are drawn by the stylesheet; never type one into copy.
 - **The drop cap is automatic.** It lands on the first paragraph of a `.slot-a` or `.lead` piece that is the first block of a two-column (`.c.span2`) cell. A recipe needs no markup for it. Do not start that paragraph with a quotation mark, a numeral or a bold run-in; reword the opening if it would.
+- **No doubled first letter (v3.53, Frank 2026-12-01).** If that opening letter is the same as the headline's first letter, the drop cap is suppressed and the paragraph starts in ordinary body type. The collision is a content relationship CSS cannot see, so compose adds a `no-drop` class automatically (`gazette.render_piece`); recipes still need no markup, and the opening is not rewritten just to avoid the letter. `check_issue` warns if a span-2 lead or feature would still show the clash. *No. 9's published lead, "Mila Siu Wins…", sat over a drop-cap M on "Mila Siu came home…."*
 - **Adding a typeface or weight:** put the `.woff2` in `compose/fonts/`, add a row to `FONT_FACES` in `compose/gazette.py`, and note the licence in `compose/fonts/README.md`. Do not link to a web font service and do not rely on a font installed on one machine.
 - The fill instrument now reads a headline's top from its box, not from the font's taller text rectangle (`compose/render.py`, `inkTop`).
 - Sample: `prototype/polish-no8/compare.html` (No. 8 as published beside the same issue with this layer).
@@ -224,6 +225,8 @@ Render to PDF, rasterize pages to PNG, and LOOK at them. Checklist:
 - [ ] Captions (§19 / §0e #11): only names that can be used confidently; no left/right
       order unless verifiable; if a name is not certain, describe the scene and do not
       say that anyone is unnamed, unknown, or unidentified?
+- [ ] Drop cap (§2a): on the page-one lead / page-two feature, the drop cap is not the
+      same letter as the headline's first letter (compose adds `no-drop` when they match)?
 - [ ] Composition bar (§0): tailor-made for Elite FC — not slot-dump; hierarchy alive;
       flanks/dateline designed; page 2 not equal tiles?
 - [ ] Voice (§0a): newsletter-tight; reporter unless guest/opinion; tone fits each piece;

@@ -2,6 +2,9 @@
 
 Newest first. Earlier versions (v3.3–v3.19) are summarized in PLAN.md (status line, §8, §9).
 
+## v3.53 — 2026-12-01
+- **Drop cap does not repeat the headline's first letter** (Frank, chat 2026-12-01 4:18 PM ET, published No. 9: the lead "Mila Siu Wins…" sat over a drop-cap M on "Mila Siu came home…"). STYLE-GUIDE §2a: if those letters match, compose suppresses the drop cap (`no-drop`) and leaves a plain opening; recipes need no markup and copy is not rewritten to dodge the letter. `check_issue` warns if a span-2 lead or feature would still show the clash. CSS in `compose/template-a.css`; helpers in `compose/gazette.py`. Tests: `python3 compose/test_gazette.py`, `python3 compose/test_spacing.py`.
+
 ## v3.52 — 2026-11-30
 - **Captions never say people are unnamed** (Frank, chat 2026-11-30 11:53 PM ET, No. 9 proof v1: a club group photo must not announce that names are unknown). STYLE-GUIDE §0e #11 and §19: if a name is not certain, describe the scene and leave the names out; never write that someone is unnamed, unknown, unidentified, or "not named here." `compose/README.md`, STAGING.md, `staging/weeks/next/COMPOSE.md`.
 
