@@ -220,6 +220,26 @@
       ],
       "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
       "kind": "fact"
+    },
+    {
+      "id": "desk-by-the-book-strip-ends-2026-11-30",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:53:00-05:00",
+      "source": "desk",
+      "from": "clark",
+      "kind": "graf",
+      "note": "Brought into No. 9 by Frank t248u to fill the page-2 hole beside Christina. Facts from the Oct 2026 USA Fencing rulebook (t.19, t.33–36, t.35.3). t.19 softened at compose to 'are marked, often in a different color.'"
+    },
+    {
+      "id": "chat-winter-camp-reminder",
+      "vetted": true,
+      "vetted_by": "frank",
+      "source": "chat",
+      "from": "frank",
+      "kind": "graf",
+      "note": "Quick mention only, added after By the Book still left a little space (Frank t248u). Printed facts: starts Sunday, Dec. 27, through Thursday, Dec. 31, 9:30 a.m. to 2 p.m.; members who are going should reach out to the club as soon as possible. No price or contact email.",
+      "vetted_at": "2026-10-07T18:53:00-04:00"
     }
   ],
   "photos": [
@@ -228,14 +248,14 @@
       "file": "issues/2026-12-01/media/mila-siu-cobra-y12-podium-2026-11-28.jpg",
       "credit": "Photo: Elite Fencers Club",
       "source": "Elite Fencers Club Mailchimp newsletter, 2026-11-30",
-      "note": "Y12 Women's medal lineup, Cobra Challenge, Sat Nov 28. Mila third from left. Other medalists unnamed in the caption."
+      "note": "Y12 Women's medal lineup, Cobra Challenge, Sat Nov 28. Mila third from left."
     },
     {
       "id": "efc-cobra-syc-group",
       "file": "issues/2026-12-01/media/efc-cobra-syc-group-2026-11-27.jpg",
       "credit": "Photo: Elite Fencers Club",
       "source": "Elite Fencers Club Mailchimp newsletter, 2026-11-30",
-      "note": "Friday Nov 27 group on the strip after pools, waiting for DE. Caption names only Mila Siu and Stella Kuo."
+      "note": "Friday Nov 27 group on the strip after pools, waiting for DE. Print caption names no one; it describes the scene (Frank t248u)."
     },
     {
       "id": "christina-jiang-cobra-backdrop",

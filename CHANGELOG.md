@@ -2,6 +2,9 @@
 
 Newest first. Earlier versions (v3.3–v3.19) are summarized in PLAN.md (status line, §8, §9).
 
+## v3.52 — 2026-11-30
+- **Captions never say people are unnamed** (Frank, chat 2026-11-30 11:53 PM ET, No. 9 proof v1: a club group photo must not announce that names are unknown). STYLE-GUIDE §0e #11 and §19: if a name is not certain, describe the scene and leave the names out; never write that someone is unnamed, unknown, unidentified, or "not named here." `compose/README.md`, STAGING.md, `staging/weeks/next/COMPOSE.md`.
+
 ## v3.51 — 2026-11-28
 - **Voice habits and polish layer** (Frank, chat 2026-11-28: "the changes you made are good enough. Let's go with it"). Came out of a reader's remark that the paper "felt very AI" and a review of Nos. 7 and 8 (`review-loop/`, kept outside git).
 - **Writing, STYLE-GUIDE §0e:** ten drafting habits (say a result once, rewrite carried-over items, stop when the facts run out, explain for this weekend, be uneven on purpose, facts not phrasing from club emails, plain headlines, one caveat, go easy on a few constructions, print real words when they exist). `compose/voice_check.py` prints `voice WATCH:` lines on every compose and never blocks a proof. Tests: `python3 compose/test_voice_check.py`.

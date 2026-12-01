@@ -55,9 +55,9 @@ SPIRIT = {
     "short": (
         "Fifteen Elite FC fencers made the short trip to Secaucus for the Cobra "
         "Challenge over Thanksgiving weekend, Nov. 27–29. A photograph from Friday "
-        "shows a group of them on the strip in kit, Mila Siu and Stella Kuo among "
-        "them, after the pools, waiting for direct elimination. Mila's Youth 12 "
-        "bronze led the way, and four more club fencers reached the top 32."
+        "shows a group of them on the strip in kit, after the pools, waiting for "
+        "direct elimination. Mila's Youth 12 bronze led the way, and four more club "
+        "fencers reached the top 32."
     ),
     "standard": (
         "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center "
@@ -65,11 +65,10 @@ SPIRIT = {
         "That is a lot of club on the strips of a national youth event, from Youth 10 "
         "through Cadet, Friday through Sunday. They were there for their own bouts, "
         "and they were there for each other.\n\n"
-        "A photograph from Friday shows a group of them standing on the strip in kit, "
-        "Mila Siu and Stella Kuo among them. The pools were finished and direct "
-        "elimination had not yet begun. At a Super Youth Circuit event, every fencer "
-        "advances from the pools, so the group was still together, waiting for the "
-        "next round.\n\n"
+        "A photograph from Friday shows a group of them standing on the strip in kit. "
+        "The pools were finished and direct elimination had not yet begun. At a Super "
+        "Youth Circuit event, every fencer advances from the pools, so the group was "
+        "still together, waiting for the next round.\n\n"
         "Mila's Youth 12 bronze led the way. Stella Kuo, Christina Jiang, Penny Young "
         "and Joshua Jeong also reached the top 32."
     ),
@@ -105,6 +104,44 @@ MARCH = {
     ),
 }
 
+# Frank t248u: bring this into No. 9 to fill the page-2 hole beside Christina.
+# t.19 softened at compose per the staged fact note.
+BOOK = {
+    "short": (
+        "Back off the end of the strip with both feet and the touch goes to your "
+        "opponent (t.34). Step off the side with one or both feet and the referee "
+        "calls Halt; you then give up one meter from where you left (t.33, t.35). "
+        "If that meter puts both feet past the end line, it counts as a touch against "
+        "you. Getting bumped off by accident costs nothing (t.36)."
+    ),
+    "standard": (
+        "Back off the end of the strip with both feet and the touch goes to your "
+        "opponent (t.34). The last two meters before each end line are marked, often "
+        "in a different color, so fencers can see it coming (t.19). Step off the side "
+        "with one or both feet and the referee calls \"Halt\"; you then give up one "
+        "meter from where you left (t.33, t.35). If that meter puts both feet past "
+        "the end line, it counts as a touch against you. In epee, if one fencer goes "
+        "off the side with both feet, only a touch by the fencer still on the strip "
+        "can count, even on a double. Leaving the side on purpose to dodge a touch is "
+        "a yellow card the first time (t.35.3). Getting bumped off by accident costs "
+        "nothing (t.36)."
+    ),
+}
+
+# Quick mention, used only if the By the Book column still runs short (Frank t248u).
+# Facts from chat-winter-camp-reminder (vetted): starts Dec. 27; reach out soon.
+CAMP = {
+    "short": (
+        "Elite FC Winter Camp starts Sunday, Dec. 27. Members who are going should "
+        "reach out to the club as soon as possible."
+    ),
+    "standard": (
+        "Elite FC Winter Camp starts Sunday, Dec. 27, and runs through Thursday, "
+        "Dec. 31, from 9:30 a.m. to 2 p.m. Members who are going should reach out "
+        "to the club as soon as possible."
+    ),
+}
+
 # Club Results, grouped by day so the table does not re-open the same date.
 # Places and field sizes from fencingapi-cobra-results-2026-11-29 (Frank vetted).
 CLUB_ROWS = [
@@ -127,7 +164,7 @@ for day, event, names in Z1["rows"]:
         _z1_days.append([day, [[cell_event, cell_names]]])
 z1_days = [(ty(day), rows) for day, rows in _z1_days]
 z1_sat = tourney(
-    "Z1 Tournament of Champions",
+    "Z1",
     "Newtown, Conn.",
     "Dec.&nbsp;12",
     ["Event", "Elite FC"],
@@ -136,7 +173,7 @@ z1_sat = tourney(
     layout="rows",
 )
 z1_sun = tourney(
-    "Z1 Tournament of Champions",
+    "Z1",
     "Newtown, Conn.",
     "Dec.&nbsp;13",
     ["Event", "Elite FC"],
@@ -180,7 +217,7 @@ dead_rows = [
     [ty("Jan. 8"), ty("N.J. high school: independent fencers' entries close")],
 ]
 dead_table = table(["Date", "What's due"], dead_rows, ["0.72in", None], numcol=0)
-dead_note = ty("Fee deadlines are 11:59 p.m. Pacific.")
+dead_note = None
 
 # Epee on Screen. Frank: print a one-line correction for Tashkent (was Vancouver in Nos. 4 and 6).
 # Stream badge moves into the event cell so the wide box stays two columns.
@@ -237,6 +274,16 @@ def build(arrangement=DEFAULT_ARRANGEMENT, picks=None):
         paras(copy_length("march-nac", MARCH, picks)),
         kicker="March NAC",
     )
+    book = piece(
+        "Where the Strip Ends",
+        paras(copy_length("by-the-book", BOOK, picks)),
+        kicker="By the Book",
+    )
+    camp = piece(
+        "Winter Camp Starts Dec. 27",
+        paras(copy_length("winter-camp", CAMP, picks)),
+        kicker="Club Events",
+    )
 
     club = box(
         "Club Results",
@@ -283,23 +330,27 @@ def build(arrangement=DEFAULT_ARRANGEMENT, picks=None):
     )
 
     # Page 2 — turnout short, Club Results and the March NAC short stack in
-    # the rail; the group photo sits in a true span-2 with Christina's portrait
-    # under it, held to rail width so the 3:4 figure is not blown up. Deadlines
-    # is a full-width two-half band under that row. Z1 is on page 1 (wide).
-    # Keep Christina at rail width inside the span-2. Zero her figure's top
-    # margin so it does not stack with the group photo's bottom margin (14.5pt).
+    # the rail; the group photo sits in a true span-2. Under it, Christina sits
+    # in a split with By the Book (Frank t248u) filling the hole at her right.
+    # A short Winter Camp mention follows the rule piece if space remains.
+    # Zero the split's top margin so it does not stack with the group photo's
+    # bottom margin (14.5pt). Deadlines is a full-width band; Z1 is on page 1.
     christina = (
         '<div class="christina-rail">'
         + art(photo_christina, credit=PHOTO_CREDIT_CROPPED)
         + "</div>"
     )
+    beside = stack(render_piece(book), render_piece(camp))
     top = cols_left_rail(
         stack(render_piece(spirit), club, march),
-        stack(art(photo_group, credit=PHOTO_CREDIT), christina),
+        stack(
+            art(photo_group, credit=PHOTO_CREDIT),
+            split(christina, beside, cls="beside-photo"),
+        ),
     )
     dead_left = table(["Date", "What's due"], dead_rows[:2], ["0.72in", None], numcol=0)
     dead_right = table(["Date", "What's due"], dead_rows[2:], ["0.72in", None], numcol=0)
-    deadlines_w = box("Deadlines", split(dead_left, dead_right, widths=[1, 1]), note=dead_note, cls="w3")
+    deadlines_w = box("Deadlines", split(dead_left, dead_right, widths=[1, 1]), note=dead_note, cls="w3 deadlines-band")
     page2 = page(
         dateline("Page Two", "Club Calendar &amp; Notes &nbsp;·&nbsp; Vol. I — No. 9", first=False)
         + "\n"
@@ -313,8 +364,13 @@ def build(arrangement=DEFAULT_ARRANGEMENT, picks=None):
 
     title = "En Garde Gazette — Vol. I No. 9 — December 1, 2026"
     extra = (
+        ".beside-photo { margin-top: 0; }"
         ".christina-rail { width: 2.42in; margin-top: 0; }"
         ".christina-rail > .art { margin-top: 0; }"
+        ".beside-photo .c > .art { margin-top: 0; }"
+        ".beside-photo .c > .kicker:first-child { margin-top: 0; }"
+        ".beside-photo .rail-block + .rail-block { margin-top: var(--gap-block); }"
+        ".deadlines-band { margin-top: 0; }"
     )
     return document(title, [page1, page2], extra_css=extra)
 
@@ -332,6 +388,8 @@ def main():
         ("spirit", SPIRIT),
         ("party", PARTY),
         ("march-nac", MARCH),
+        ("by-the-book", BOOK),
+        ("winter-camp", CAMP),
     ):
         text = copy_length(key, variants, lengths_for(ISSUE))
         print(f"  {key}: {LENGTH_CHOICES.get(key)} {words(text)}w")

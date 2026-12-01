@@ -131,7 +131,7 @@ On ingest from AgentMail (planned automation; first manual pass done 2026-10-06)
    - tracking pixels (1×1 / `list-manage` / known trackers)
    - social icons (Instagram, website, Mailchimp monkey, etc. — known icon hosts)
    - tiny logos / brand marks under ~80px (or obvious logo assets)
-3. **Store** under `staging/weeks/<target>/media/` with a `manifest.json` (or per-item records) carrying provenance: `message_id`, `url` or attachment id, `from`, `vetted`, `kind: photo`, caption.
+3. **Store** under `staging/weeks/<target>/media/` with a `manifest.json` (or per-item records) carrying provenance: `message_id`, `url` or attachment id, `from`, `vetted`, `kind: photo`, caption. Print captions follow STYLE-GUIDE §19 / §0e #11: if a name is not certain, describe the scene; never write that people are unnamed or unidentified.
 4. **The Budget page** reads photos from that media folder (thumbnails on the spread and in the bank). The fallback demo server maps `/staging-media/*` → `staging/weeks/next/media/`.
 5. Until this pass, the pretend budget demo used **synthetic PNGs** under `budget-demo/photos/` only. Those remain as clearly labeled **PRETEND** placeholders; real photos from Frank’s test mail now lead the photo bank.
 

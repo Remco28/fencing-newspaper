@@ -1209,7 +1209,7 @@
       "source": "desk",
       "from": "clark",
       "target_week": "next",
-      "vetted": false,
+      "vetted": true,
       "slot_hint": "by_the_book",
       "suggested_slot": "by-the-book",
       "tags": [
@@ -1250,9 +1250,11 @@
         }
       ],
       "print_hint": "By the Book filler (~90-130w). Trim the t.19 sentence first if tight.",
-      "vet_notes": "Clark's By the Book draft from the Oct. 2026 USA Fencing rulebook (random rule; past topics: one quiet minute, 40-ms double, three calls/two minutes, two of everything). Needs Frank's Vet.",
+      "vet_notes": "Clark's By the Book draft from the Oct. 2026 USA Fencing rulebook (random rule; past topics: one quiet minute, 40-ms double, three calls/two minutes, two of everything). Needs Frank's Vet. | Frank t248u 2026-11-30 11:53 PM ET: bring By the Book into No. 9 to fill the page-2 hole beside Christina.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00"
+      "updated_at": "2026-11-30T23:54:00-05:00",
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:53:00-05:00"
     },
     {
       "id": "desk-secondary-fie-referee-language-2026-11-30",
@@ -1471,7 +1473,7 @@
       "id": "desk-cobra-team-spirit-2026-11-30",
       "kind": "graf",
       "headline": "Fifteen From the Club at Cobra",
-      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday shows a group of them standing on the strip in kit, Mila Siu and Stella Kuo among them. The pools were finished and direct elimination had not yet begun. At a Super Youth Circuit event, every fencer advances from the pools, so the group was still together, waiting for the next round.\n\nMila's Youth 12 bronze led the way. Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32.",
+      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday shows a group of them standing on the strip in kit. The pools were finished and direct elimination had not yet begun. At a Super Youth Circuit event, every fencer advances from the pools, so the group was still together, waiting for the next round.\n\nMila's Youth 12 bronze led the way. Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32.",
       "word_count": 137,
       "source": "desk",
       "from": "clark",
@@ -1509,10 +1511,10 @@
           "status": "verified-email photos; Mila and Stella named in the group caption; Frank asked to include the group photo (t246u)"
         }
       ],
-      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27. | 2026-11-30 11:15 PM ET: rewritten for proof v1 per Frank's slot note (t247u): the group photo is after pools, waiting for DE; the closing line about sitting in an Elite FC jacket was cut.",
+      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27. | 2026-11-30 11:15 PM ET: rewritten for proof v1 per Frank's slot note (t247u): the group photo is after pools, waiting for DE; the closing line about sitting in an Elite FC jacket was cut. Frank t248u 2026-11-30 11:53 PM ET: group-photo caption and any article line that flags unnamed people must be rewritten; the turnout short no longer names people as being 'among them' in the photo.",
       "frank_direction": "Frank t246u, 2026-11-30 9:57 PM ET: include the group photo; mention how well the club was represented; team spirit.",
       "created_at": "2026-11-30T22:02:00-05:00",
-      "updated_at": "2026-11-30T23:20:00-05:00",
+      "updated_at": "2026-11-30T23:54:00-05:00",
       "vetted_at": "2026-11-30T23:10:47-05:00",
       "vetted_by": "frank"
     }

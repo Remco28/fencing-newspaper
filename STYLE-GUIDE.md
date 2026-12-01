@@ -7,7 +7,7 @@ article size-by-importance + stretch hierarchy refreshed 2026-10-07 (plan v3.7);
 masthead flanks = publisher + rotating quip ears (v3.8 → v3.14); dateline = centered
 Playfair `<Weekday> Edition` (from actual publish day) / `Page Two` + meta (v3.12); photo fit no silent crop (v3.9); art-fit for photos/comics/diagrams §19 (v3.48);
 Clark Kent composition §0 (v3.10); voice §0a (v3.11); §8 tabular-only `.box` +
-`.rail-title` no underline (v3.12–v3.14); guests-only bylines; reality/provenance §0b (v3.16); **Parent Q&A** category + `.qa` pattern (v3.18); **epee assumed — no weapon labels in club context** §0c + captions name only Frank-confirmed people §19 + content-heavy cut order §11 (v3.20).
+`.rail-title` no underline (v3.12–v3.14); guests-only bylines; reality/provenance §0b (v3.16); **Parent Q&A** category + `.qa` pattern (v3.18); **epee assumed — no weapon labels in club context** §0c + captions name only people who can be named confidently, and never say anyone is unnamed §19 / §0e #11 (v3.52) + content-heavy cut order §11 (v3.20).
 If a render violates any rule below, it does not print — fix and re-render.
 
 
@@ -109,6 +109,7 @@ A reader told Frank the paper "felt very AI". A review of Nos. 7 and 8 found the
 8. **Make a caveat once.** One note in the box, or one sentence in the story, never both. *"Places are within each field, not the combined entry list" ran three times in No. 8.*
 9. **Go easy on a few constructions.** Each is fine once; in a pile they are the pattern readers notice: "X, not Y" contrasts (two an issue), em dashes in running text (four an issue), "official" as a filler word, openers that clear the throat before the fact ("Every so often...").
 10. **When a real person's words exist, print them.** If Frank passes along something a fencer, parent or coach actually said or wrote, it goes in quotation marks with the name. Never invent one (§0b) and never write around the gap with a made-up voice. An issue with no quote is still fine.
+11. **Never say people are unnamed.** If a name is not certain, describe the scene and leave the names out. Do not write that someone is unnamed, unknown, unidentified, or "not named here," and do not point at the gap with a phrase like "the other fencers are from other clubs." A club paper does not announce that it does not know its own members. *No. 9 proof v1 captioned a club group photo with "The other fencers are not named here."*
 
 **Keep doing this.** These lines from No. 8 are the target: plain, specific, a little dry.
 - "The official field was four fencers."
@@ -220,8 +221,9 @@ Render to PDF, rasterize pages to PNG, and LOOK at them. Checklist:
 - [ ] B&W-safe: no washed gray text, no muddy fills?
 - [ ] Proofread: names spelled right, dates/days consistent, no foil/saber leaks? No
       “Epee”/“(Epee)” labels on club boxes, headings, captions or our fencers’ events (§0c)?
-- [ ] Captions (§19): only Frank-confirmed names; no left/right order unless verifiable;
-      others = “other medalists”/similar?
+- [ ] Captions (§19 / §0e #11): only names that can be used confidently; no left/right
+      order unless verifiable; if a name is not certain, describe the scene and do not
+      say that anyone is unnamed, unknown, or unidentified?
 - [ ] Composition bar (§0): tailor-made for Elite FC — not slot-dump; hierarchy alive;
       flanks/dateline designed; page 2 not equal tiles?
 - [ ] Voice (§0a): newsletter-tight; reporter unless guest/opinion; tone fits each piece;
@@ -504,11 +506,13 @@ Recurring **content category** (CONTENT-HIERARCHY slot **Parent Q&A**). Not a bo
   is not CSS `object-fit: cover` and is not a silent crop. Lettered comics are never
   cover-cropped; they may shrink within the art-fit floors. Photos may also scale
   within the 2.2in ceiling and the 1.2in crop floor.
-- **Caption naming (v3.20, first real run):** name **only people Frank has confirmed** (chat /
-  vetted source). No left/right order unless Clark can actually tell who is who from the
-  image. People from other clubs are “other medalists” (or similar) — never imply they are
-  Elite FC. Don’t call a placing “podium” unless the photo shows one; tie the caption to
-  results already printed. Look at the image before writing.
+- **Caption naming (v3.20, tightened v3.52):** name **only people who can be named
+  confidently** (Frank has confirmed them, or a vetted club source identifies them). No
+  left/right order unless Clark can actually tell who is who from the image. If a name is
+  not certain, describe what the picture shows and do not put any name in. Never write
+  that people are unnamed, unknown, unidentified, or "not named here," and never draw
+  attention to the omission (§0e #11). Don’t call a placing “podium” unless the photo
+  shows one; tie the caption to results already printed. Look at the image before writing.
 
 ### Art-fit — size the picture, not the type (v3.48)
 
