@@ -1,7 +1,7 @@
 {
   "target_week": "next",
-  "updated_at": "2026-11-30T09:01:00-05:00",
-  "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json.",
+  "updated_at": "2026-11-30T21:38:00-05:00",
+  "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json. 2026-11-30 9:38 PM ET: ingested the Mon Nov 30 club Mailchimp 'Group Class! + Congrats!' (arrived 9:47 AM ET, after the morning passes). Four Cobra photos staged (Mila Siu on the Y12 Women's podium, a SIU action shot, a club group, and a portrait that appears to be Christina Jiang). Club email confirms the six print-eligible Cobra highlights already in the pile (no field sizes; Y14 called top 16). Day-sheet class times are mostly past by this hour. Winter Camp reminder renewed. Budget v2 built to add the photos.",
   "rolled_forward": {
     "from": [
       "staging/weeks/2026-11-24",
@@ -257,9 +257,10 @@
         ],
         "text_copy": "staging/weeks/next/sources/email-fwd-winter-camp-2026-10-07.txt"
       },
-      "updated_at": "2026-11-24T18:05:00-05:00",
+      "updated_at": "2026-11-30T21:38:00-05:00",
       "ingest_notes": [
-        "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending)."
+        "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending).",
+        "2026-11-30 9:38 PM ET: Mon Nov 30 club Mailchimp ('Group Class! + Congrats!') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. No new camp graphic in this mail."
       ],
       "held_for": "Issue No. 3",
       "hold_note": "chat: Frank 2026-10-12: skip Winter Camp this week; hold for No. 3.",
@@ -1121,11 +1122,16 @@
           "claim": "Bryce Cheng was entered in Y10ME (Nov. 23 entries) but is not in the final results",
           "source": "/v1/usfa/tournaments/12119/events/75271/results",
           "status": "staging note only; do not print"
+        },
+        {
+          "claim": "Club newsletter (Mon Nov 30) confirms the same six print-eligible highlights: Mila 3rd Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Joshua Jeong 10th Y10; Stella Kuo top 32.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email (club Mailchimp allowlist), 2026-11-30 9:38 PM ET. Confirms the names and the highlight level; does not confirm field sizes or the exact official places for Y14 / Jiang / Young / Kuo. This official-results item stays unvetted until Frank vets the figures."
         }
       ],
       "field_note": "'of N' = finishers in the final official results list (not entries).",
       "print_hint": "Club Results box: the six print_rows. Lead candidate: Mila Siu's Y12 bronze. Never print the below-bar places listed in facts (Frank 2026-11-24 rule). No rating claims until FencingTracker posts Cobra.",
-      "vet_notes": "Monday full pass 2026-11-30. Official USA Fencing results via Frank's fencing-api (live, final=true), cross-checked against finisher counts on the direct USA Fencing page. FencingTracker club page has not posted Cobra yet (checked 8:52 AM ET). Names in roster form (Young, Penelope -> Penny Young). Inclusion bar: SYC youth events = national (top 32); RCC cadet events = regional (top 16).",
+      "vet_notes": "Monday full pass 2026-11-30. Official USA Fencing results via Frank's fencing-api (live, final=true), cross-checked against finisher counts on the direct USA Fencing page. FencingTracker club page has not posted Cobra yet (checked 8:52 AM ET). Names in roster form (Young, Penelope -> Penny Young). Inclusion bar: SYC youth events = national (top 32); RCC cadet events = regional (top 16). | 2026-11-30 9:38 PM ET: club Mailchimp confirms the six print-eligible highlights (less precise on places, no field sizes). Item stays unvetted for the official figures. Related photos in media/manifest.json.",
       "provenance": [
         {
           "type": "api",
@@ -1143,7 +1149,7 @@
         }
       ],
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00"
+      "updated_at": "2026-11-30T21:38:00-05:00"
     },
     {
       "id": "desk-lead-cobra-siu-bronze-2026-11-30",
@@ -1182,9 +1188,13 @@
       ],
       "word_count": 158,
       "print_hint": "Lead, 2 columns. Says each place once beyond the box (STYLE-GUIDE §0e #1); no below-bar places.",
-      "vet_notes": "Clark lead draft, Monday full pass 2026-11-30. Strong club result first (sections.json lead pick order). Kiefer Meinhardt bronze already printed in No. 7. Last paragraph is a useful fact for Y10/Y12 families (not a pointer); cut it first if tight. Needs Frank's Vet. Photo: none yet; a club podium photo would help if the Mailchimp sends one.",
+      "vet_notes": "Clark lead draft, Monday full pass 2026-11-30. Strong club result first (sections.json lead pick order). Kiefer Meinhardt bronze already printed in No. 7. Last paragraph is a useful fact for Y10/Y12 families (not a pointer); cut it first if tight. Needs Frank's Vet. Photo: none yet; a club podium photo would help if the Mailchimp sends one. | 2026-11-30 9:38 PM ET: the Mon Nov 30 club Mailchimp arrived with Cobra photos. Recommended lead photo: media-mila-siu-cobra-y12-podium-2026-11-28 (Mila third from left on the Y12 Women's medal lineup; 2 columns). Alternative: media-cobra-syc-siu-action-2026-11-28 (SIU USA on the back; face not visible). The draft itself is still unvetted — the email confirms the highlights but not the field sizes or the exact Y14/top-32 places used in the copy.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00"
+      "updated_at": "2026-11-30T21:38:00-05:00",
+      "related_photos": [
+        "media-mila-siu-cobra-y12-podium-2026-11-28",
+        "media-cobra-syc-siu-action-2026-11-28"
+      ]
     },
     {
       "id": "desk-by-the-book-strip-ends-2026-11-30",
@@ -1363,6 +1373,93 @@
       "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.",
       "created_at": "2026-11-30T09:01:00-05:00",
       "updated_at": "2026-11-30T09:01:00-05:00"
+    },
+    {
+      "id": "email-mailchimp-congrats-2026-11-30",
+      "kind": "graf",
+      "headline": "Club newsletter: Group Class + Cobra SYC congrats",
+      "body": "Club Mailchimp (Mon Nov 30, 9:47 AM ET): Thanksgiving greeting; all lessons Mon Nov 30 and Tue Dec 1; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. \"We had many kids competing this weekend at the Cobra SYC! Congratulations to everyone who competed! Some of our highlights:\" Mila Siu 3rd place Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Josh Jeong 10th place Y10 (print Joshua Jeong); Stella Kuo top 32. Winter Camp is coming up on 12/27; \"please reach out as soon as possible.\" Four photos (no captions in the email), all at Cobra. Field sizes and exact places beyond Mila's 3rd and Joshua's 10th are not in the email; official USA Fencing figures already staged as fencingapi-cobra-results-2026-11-29. Class times match the standing schedule; Monday's class had already ended by the time this mail was ingested.",
+      "facts": [
+        {
+          "claim": "Mila Siu 3rd place Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Joshua Jeong 10th place Y10; Stella Kuo top 32 at the Cobra SYC (Thanksgiving weekend).",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email (club Mailchimp allowlist). Confirms the six print-eligible highlights already staged from official USA Fencing results (fencingapi-cobra-results-2026-11-29). Email gives no field sizes; calls Mila's Y14 'top 16' (official: 14th of 129) and Jiang/Young/Kuo 'top 32' (official: 23rd/26th of 102 Y12 and 17th of 129 Y14). Print Joshua Jeong, not the email's Josh. Does not mention below-bar finishes; those stay out of print."
+        },
+        {
+          "claim": "Musketeers Group Class Mon Nov 30 4:30 PM; Advanced Group Class Tue Dec 1 6:00 PM; all lessons Mon+Tue.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email (day sheet; matches standing schedule). Monday's class is past as of ingest (9:38 PM ET). Tuesday's 6:00 PM class is still ahead if the issue publishes Tuesday morning."
+        },
+        {
+          "claim": "Winter Camp is coming up on Dec. 27; members should reach out as soon as possible.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email. Same camp already staged and vetted as chat-winter-camp-reminder (Dec. 27–31); this renews the sign-up urgency. No new dates, hours, or price."
+        }
+      ],
+      "strong_results": [
+        "Mila Siu 3rd, Y12 (Cobra Challenge SYC, Nov. 28)",
+        "Joshua Jeong 10th, Y10 (Cobra Challenge SYC, Nov. 27)",
+        "Mila Siu top 16, Y14 (Cobra Challenge SYC, Nov. 29)",
+        "Stella Kuo top 32, Y14 (Cobra Challenge SYC, Nov. 29)",
+        "Christina Jiang top 32, Y12 (Cobra Challenge SYC, Nov. 28)",
+        "Penny Young top 32, Y12 (Cobra Challenge SYC, Nov. 28)"
+      ],
+      "source": "email",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "subject": "Group Class! + Congrats!🏅",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-club-mailchimp",
+      "vetted_at": "2026-11-30T21:38:00-05:00",
+      "created_at": "2026-11-30T21:38:00-05:00",
+      "updated_at": "2026-11-30T21:38:00-05:00",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "to": "frankcng@gmail.com (forwarded into efc.weekly@agentmail.to)",
+          "subject": "Group Class! + Congrats!🏅",
+          "received_at": "2026-11-30T09:47:40-05:00",
+          "retrieved_at": "2026-11-30T21:38:00-05:00",
+          "web_version": "https://mailchi.mp/e451fb0ff5f5/group-class-congrats"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/14f54bfb-5547-f63c-5e87-e7ea2fb973cb.jpeg",
+          "media_path": "staging/weeks/next/media/mila-siu-cobra-y12-podium-2026-11-28.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/6f16be60-8f3f-4c50-39b3-6c73a8192cae.jpg",
+          "media_path": "staging/weeks/next/media/cobra-syc-siu-action-2026-11-28.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/0dc920cf-8e2c-1237-980e-8f7aecc61920.jpeg",
+          "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/4ff70117-471b-5aaf-be07-6cdba77c41e4.jpeg",
+          "media_path": "staging/weeks/next/media/christina-jiang-cobra-backdrop-2026-11-28.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        }
+      ],
+      "suggested_slot": "club_photos",
+      "slot_hint": "club_photos",
+      "tags": [
+        "club",
+        "cobra",
+        "syc",
+        "photos",
+        "newsletter"
+      ],
+      "vet_notes": "Allowlisted sender; facts auto-vetted. Confirms the Cobra highlights already in the official-results item (no conflict; email is less precise on places and has no field sizes). Do not treat this email as vetting the exact official figures or the lead draft's wording. Class times = day sheet, mostly past, not printed. Winter Camp urgency already covered by the existing reminder. Photos: club's own channel; Mila identified on the Y12 podium (third from left) and in the Friday group from No. 7 photos; Stella in the group from the same; the solo portrait appears to be Christina Jiang from the No. 8 Freehold photo — ask Frank to confirm that one before a named caption. Podium photo recommended for the lead (2 columns)."
     }
   ]
 }

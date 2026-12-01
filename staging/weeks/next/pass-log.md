@@ -1,5 +1,23 @@
 # Pass log — Issue No. 9 (staging/weeks/next)
 
+## 2026-11-30 evening ingest — club newsletter "Group Class! + Congrats!" (9:38 PM ET)
+
+Frank noted (9:31 PM ET) that the latest club newsletter had been sent around 11 and had photos. The morning passes (7:53 AM daily; 8:51 AM pre-budget) had no new mail. One new message was in the Gazette inbox:
+
+- Club Mailchimp "Group Class! + Congrats!🏅" from elitefencersclub@111617670.mailchimpapp.com, message-ID <d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>, received Mon Nov 30, 9:47:40 AM ET (Frank remembered it as around 11). Public URL: https://mailchi.mp/e451fb0ff5f5/group-class-congrats. DKIM/DMARC pass. Allowlisted; auto-vetted by auto-club-mailchimp. No MIME attachments; four content photos were HTML CDN embeds (mcusercontent.com). The Elite FC shield logo (500×500, displayed at 100px), Instagram/website icons, the Mailchimp badge, and a 1×1 tracking pixel were skipped.
+
+**Text facts.** Thanksgiving greeting (no new print fact). Day sheet: all lessons Mon Nov 30 and Tue Dec 1; Musketeers Group Class Mon 4:30 PM (already past at ingest); Advanced Group Class Tue 6:00 PM (still ahead if we publish Tuesday morning) — matches the standing schedule, not re-added as a separate item. Cobra SYC highlights: Mila Siu 3rd Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Josh Jeong 10th Y10 (print Joshua Jeong); Stella Kuo top 32. These confirm the six print-eligible official results already staged as fencingapi-cobra-results-2026-11-29; the email has no field sizes and is less precise on places, so that official-results item and the lead draft stay unvetted. Winter Camp "coming up on 12/27; please reach out as soon as possible" — same camp already in chat-winter-camp-reminder; urgency noted on that item, no new dates or price. No below-bar results in the email; none added to print copy.
+
+**Photos** (all 640×480; normalized to JPEG q82, EXIF/GPS stripped, not cropped or resized):
+- mila-siu-cobra-y12-podium-2026-11-28.jpg — Y12 Women's medal lineup, Sat Nov 28 2:15 PM ET. Mila Siu third from left (identified from the No. 7 Kiefer Meinhardt photos; only Elite FC fencer in the Y12 Women top 8). Proposed as the 2-column lead photo.
+- cobra-syc-siu-action-2026-11-28.jpg — bout, Sat 1:14 PM ET; SIU USA on the back (almost certainly Mila; face not visible); Elite Fencers Club jacket in the foreground. Optional lead alternative.
+- efc-cobra-syc-group-2026-11-27.jpg — club group, Fri Nov 27 10:11 AM ET. Mila (glasses, peace sign) and Stella Kuo identified from No. 7 photos; others unnamed pending Frank.
+- christina-jiang-cobra-backdrop-2026-11-28.jpg — solo portrait, Sat 12:21 PM ET. Appears to be Christina Jiang from the No. 8 Freehold gold photo; email does not name her. Not Mila.
+
+Staged as email-mailchimp-congrats-2026-11-30 and four media/manifest entries. Message labeled `processed`; unread cleared. No reply.
+
+**Budget v2** built under budget-demo/out (not committed) so Frank has the podium photo on the page. Lineup updated: Mila's Y12 podium proposed at 2 columns; the other three photos in the bank.
+
 ## 2026-11-30 Monday full pass + pre-budget email pass (8:51–9:03 AM ET)
 
 Follows the 7:53 AM daily pass (commit 9de75fc: no new mail; Maksim Milinkovic's Novi Sad places staged). Not duplicated here.

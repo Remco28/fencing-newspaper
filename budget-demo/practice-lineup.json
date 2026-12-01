@@ -48,9 +48,9 @@
  ],
  "seed_ids": [],
  "about": "Clark Kent's proposed lineup for staging/weeks/next. mode 'real' = live budget for the issue named below. Judgment lives here. budget-demo/practice.html renders it against live staging/weeks/next/items.json + media/manifest.json.",
- "generated": "2026-11-30T09:02:00-05:00",
+ "generated": "2026-11-30T21:38:00-05:00",
  "target_week": "next",
- "generated_at": "2026-11-30T09:02:00-05:00",
+ "generated_at": "2026-11-30T21:38:00-05:00",
  "issue": {
   "number": 9,
   "label": "Issue No. 9",
@@ -63,8 +63,8 @@
   "why": "Cobra results are final (official USA Fencing, Nov. 30). December SJCC starts Fri. Dec. 4, so the paper should be out by Tuesday (Wednesday at the latest) for the On the Road board to be useful."
  },
  "desk_summary": [
-  "Issue No. 9, target Tue. Dec. 1 (alt Wed. Dec. 2). Budget v1 from the Monday full pass. Auto placement.",
-  "Lead (proposed): Mila Siu's Youth 12 bronze at the Cobra Challenge (3rd of 102), her second medal in a month, with Christina Jiang, Penny Young, Stella Kuo and Joshua Jeong in the top 32 (~158w, 2 columns). Official USA Fencing results (final). Needs your Vet.",
+  "Issue No. 9, target Tue. Dec. 1 (alt Wed. Dec. 2). Budget v2 after the Mon Nov 30 club newsletter (arrived 9:47 AM ET; ingested 9:38 PM ET). Auto placement.",
+  "Lead (proposed): Mila Siu's Youth 12 bronze at the Cobra Challenge (3rd of 102), her second medal in a month, with Christina Jiang, Penny Young, Stella Kuo and Joshua Jeong in the top 32 (~158w, 2 columns). Now with a proposed 2-column podium photo: Mila third from left on the Y12 Women's medal lineup, from the club email. Official USA Fencing results (final); the club newsletter confirms the highlights. Needs your Vet.",
   "Club Results: six Cobra rows that clear the bar (SYC youth = national top 32): Mila Siu 3rd/102 Y12 and 14th/129 Y14, Joshua Jeong 10th/43 Y10, Stella Kuo 17th/129, Christina Jiang 23rd/102, Penny Young 26th/102. Everyone else stays out. Needs your Vet (API results).",
   "Ratings: none known yet. FencingTracker hasn't posted Cobra; I'll check before compose.",
   "Boards: Nearby Tournaments = Z1, Newtown, Conn., Dec. 12–13 (11 entries / 7 fencers, scraped, needs Vet). On the Road = December SJCC, Milwaukee, Dec. 4–6 (new row: Anayaa Sheth also in Junior Women Sat.). Deadlines rebuilt (4 rows).",
@@ -92,7 +92,8 @@
    "title": "Mila Siu Wins Youth 12 Bronze at Cobra",
    "summary": "Cobra Challenge SYC, Secaucus, Nov. 27–29: Mila Siu bronze in Y12 Women (field of 102), her second medal in a month after the Kiefer Meinhardt Y14 bronze; 14th of 129 in Y14 the next day. 15 Elite FC fencers competed; Jiang and Young top 32 in Y12, Kuo 17th in Y14, Jeong 10th of 43 in Y10. Closes with one useful fact: Y10/Y12 Cobra fencers have now met the March NAC entry requirement.",
    "questions": [
-    "Do you have a podium photo of Mila (or anyone) from Cobra? A photo would make this lead."
+    "The Nov. 30 club newsletter has a Y12 Women's podium photo with Mila third from left (proposed at 2 columns for the lead). Use that, the SIU action shot, or neither?",
+    "The solo Cobra portrait appears to be Christina Jiang (from the No. 8 Freehold photo). Is that her?"
    ],
    "flags": [
     {
@@ -102,6 +103,10 @@
     {
      "level": "info",
      "text": "Below-bar Cobra places (Y14 Men, Y12 Men, Cadet events, etc.) are kept out of all copy."
+    },
+    {
+     "level": "info",
+     "text": "Club Mailchimp (Nov. 30) confirms the Cobra highlights and includes a podium photo of Mila. The draft's field sizes still come from official results and need your Vet."
     }
    ]
   },
@@ -495,6 +500,30 @@
   }
  ],
  "photos": [
+  {
+   "id": "media-mila-siu-cobra-y12-podium-2026-11-28",
+   "proposed": true,
+   "span": 2,
+   "note": "Mila Siu, third from left, on the Youth 12 Women's medal lineup at Cobra, Nov. 28. From the club's Nov. 30 email; auto-vetted. Best lead photo — 2 columns so the faces hold up. The other medalists are from other clubs and are not named."
+  },
+  {
+   "id": "media-cobra-syc-siu-action-2026-11-28",
+   "proposed": false,
+   "span": 1,
+   "note": "Action at Cobra; the fencer on the left has SIU USA on the back (almost certainly Mila, face not visible). Optional lead alternative."
+  },
+  {
+   "id": "media-efc-cobra-syc-group-2026-11-27",
+   "proposed": false,
+   "span": 1,
+   "note": "Club group at Cobra, Friday Nov. 27. Mila (glasses, peace sign) and Stella Kuo are in the frame; the email does not name anyone. Confirm the others before a named caption."
+  },
+  {
+   "id": "media-christina-jiang-cobra-backdrop-2026-11-28",
+   "proposed": false,
+   "span": 1,
+   "note": "Solo portrait in front of the Cobra backdrop. Appears to be Christina Jiang from the No. 8 Freehold photo; the email does not name her. Confirm before a named caption. Not Mila."
+  },
   {
    "id": "media-winter-camp-flyer-photos-2026-11-10",
    "proposed": false,
