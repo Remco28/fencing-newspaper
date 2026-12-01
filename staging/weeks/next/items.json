@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-01T04:05:00-05:00",
+  "updated_at": "2026-12-01T07:55:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -1137,6 +1137,51 @@
       "carried_from": "staging/weeks/2026-12-01",
       "carried_at": "2026-12-01T04:05:00-05:00",
       "carry_note": "Unvetted; not printed in No. 9."
+    },
+    {
+      "id": "email-agentmail-fencers-club-youth-epee-cup-entries-2026-12-01",
+      "kind": "signup_row",
+      "headline": "Fencers Club Youth Epee Cup (Dec. 6) — Christina Jiang in Y12 Women's Epee",
+      "body": "Fencers Club Youth Epee Cup (Fencers Club Inc.), Sun. Dec. 6. 1:00 p.m. Y12 Women's Epee: Christina Jiang. (Chunky Monkey club-schedule digest Tue. Dec. 1; data as of Nov. 30, 9:35 p.m.) 1 entry / 1 fencer.",
+      "source": "email",
+      "message_id": "<010001a23179eb49-ecbd010b-0242-4932-8257-0417a2690c51-000000@email.amazonses.com>",
+      "from": "chunkymonkey@agentmail.to",
+      "subject": "Club schedule · Tuesday, December 1",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-chunkymonkey",
+      "vetted_at": "2026-12-01T07:55:00-05:00",
+      "created_at": "2026-12-01T07:55:00-05:00",
+      "updated_at": "2026-12-01T07:55:00-05:00",
+      "entries_last_confirmed": "2026-12-01T07:55:00-05:00",
+      "board": "Nearby Tournaments",
+      "slot_hint": "signup",
+      "suggested_slot": "nearby-tournaments",
+      "tags": [
+        "entries",
+        "nearby_tournaments"
+      ],
+      "rows": [
+        [
+          "Sun. Dec. 6",
+          "Y12 Women's Epee",
+          "Christina Jiang"
+        ]
+      ],
+      "row_count": 1,
+      "entries_count": "1 fencer / 1 entry",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. Digest data as of Nov. 30, 9:35 p.m. ET, not a same-morning refresh. Candidate for Nearby Tournaments. Event is Sun. Dec. 6; if No. 10 publishes after that date, this may become a results watch rather than a preview. Print as Christina Jiang (roster).",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<010001a23179eb49-ecbd010b-0242-4932-8257-0417a2690c51-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Tuesday, December 1",
+          "received_at": "2026-12-01T07:00:03-05:00",
+          "retrieved_at": "2026-12-01T07:55:00-05:00",
+          "note": "First Elite FC entrant seen for this event. Watched-tournaments digest lists Fencers Club Youth Epee Cup, Fencers Club Inc., Dec. 6; Sunday, December 6, 1:00 PM Y12 Women's Epee: Jiang, Christina, Elite Fencers Club. Data as of Nov. 30, 9:35 PM. Print as Christina Jiang (roster)."
+        }
+      ]
     }
   ]
 }
