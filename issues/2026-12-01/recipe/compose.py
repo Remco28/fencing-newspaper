@@ -23,7 +23,7 @@ from gazette import *  # noqa: E402
 
 ISSUE = "issues/2026-12-01"
 LINEUP = "budget-demo/archive/practice-lineup-issue9-2026-12-01.json"
-WEEK = "staging/weeks/next"
+WEEK = "staging/weeks/2026-12-01"
 
 items = {i["id"]: i for i in load(WEEK + "/items.json")["items"]}
 PHOTO_CREDIT = "Photo: Elite Fencers Club"

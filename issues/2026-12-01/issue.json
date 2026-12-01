@@ -122,7 +122,7 @@
   "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). Eye check PASS, --verify SENDABLE (sha256 922f5acd02a2).",
   "published": {
     "at": "2026-12-01",
-    "commit": "PENDING",
+    "commit": "d2c9c2f",
     "via": "scripts/publish_issue.py 2026-12-01"
   }
 }

@@ -1,59 +1,35 @@
 {
   "target_week": "next",
-  "updated_at": "2026-11-30T23:15:00-05:00",
-  "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json. 2026-11-30 9:38 PM ET: ingested the Mon Nov 30 club Mailchimp 'Group Class! + Congrats!' (arrived 9:47 AM ET, after the morning passes). Four Cobra photos staged (Mila Siu on the Y12 Women's podium, a SIU action shot, a club group, and a portrait that appears to be Christina Jiang). Club email confirms the six print-eligible Cobra highlights already in the pile (no field sizes; Y14 called top 16). Day-sheet class times are mostly past by this hour. Winter Camp reminder renewed. Budget v2 built to add the photos. 2026-11-30 10:02 PM ET: Frank confirmed the solo Cobra portrait is Christina Jiang (he did not have her place at hand; official results, still unvetted, are 23rd of 102 Y12 Women). He wants the Friday group photo included, with a short on how well the club was represented that weekend. Team-spirit draft staged as desk-cobra-team-spirit-2026-11-30 (15 fencers competed / 25 results; the No. 8 preview's 16/26 included Bryce Cheng, entered in Y10 Men but not in the final results — not for print). Budget v3 built.",
+  "updated_at": "2026-12-01T04:05:00-05:00",
+  "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
-      "staging/weeks/2026-11-24",
+      "staging/weeks/2026-12-01",
       "staging/weeks/after-next"
     ],
-    "at": "2026-11-24T18:05:00-05:00",
-    "why": "Issue No. 8 (2026-11-24) approved by Frank 5:59 PM ET and published; still-relevant items carried into next (Issue No. 9)."
+    "at": "2026-12-01T04:05:00-05:00",
+    "why": "Issue No. 9 (2026-12-01) approved by Frank 4:01 AM ET and published; still-relevant items carried into next (Issue No. 10)."
   },
-  "not_carried_2026_11_24": [
+  "not_carried_2026_12_01": [
     {
-      "id": "email-thanksgiving-schedule-2026-11-20",
-      "why": "past: Thanksgiving closure printed in No. 8; the closure will have ended"
+      "id": "desk-lead-cobra-siu-bronze-2026-11-30",
+      "why": "printed in No. 9; Cobra weekend is over"
     },
     {
-      "id": "x-college-season-opens-2026-11-09",
-      "why": "printed in No. 8; season-open short is stale"
+      "id": "fencingapi-cobra-results-2026-11-29",
+      "why": "printed in No. 9; event is over"
     },
     {
-      "id": "fencingapi-cobra-efc-entries-2026-10-19",
-      "why": "past: Cobra entries board printed in No. 8"
+      "id": "desk-cobra-team-spirit-2026-11-30",
+      "why": "printed in No. 9; Cobra turnout short is past"
     },
     {
-      "id": "ft-efc-travel-registrations-nov-dec-2026-10-28",
-      "why": "past: November NAC travel; results already printed"
+      "id": "desk-by-the-book-strip-ends-2026-11-30",
+      "why": "printed in No. 9"
     },
     {
-      "id": "ft-november-nac-results-2026-11-24",
-      "why": "printed in No. 8; event is over"
-    },
-    {
-      "id": "usaf-march-nac-feature-no8",
-      "why": "used: No. 8 printed the March NAC feature as desk-march-nac-feature-2026-11-23"
-    },
-    {
-      "id": "ft-freehold-nov-youth-results-2026-11-22",
-      "why": "printed in No. 8 (Christina Jiang 1st of 4)"
-    },
-    {
-      "id": "desk-march-nac-feature-2026-11-23",
-      "why": "printed in No. 8"
-    },
-    {
-      "id": "desk-secondary-fair-play-schembri-2026-11-23",
-      "why": "printed in No. 8"
-    },
-    {
-      "id": "desk-by-the-book-two-of-everything-2026-11-23",
-      "why": "printed in No. 8"
-    },
-    {
-      "id": "desk-cobra-syc-ryc-explainer-2026-11-24",
-      "why": "past: Cobra preview printed in No. 8 (event Nov. 27–29)"
+      "id": "email-mailchimp-congrats-2026-11-30",
+      "why": "used as the No. 9 photo/congrats source; Cobra newsletter is past as a story"
     }
   ],
   "items": [
@@ -257,7 +233,7 @@
         ],
         "text_copy": "staging/weeks/next/sources/email-fwd-winter-camp-2026-10-07.txt"
       },
-      "updated_at": "2026-11-30T21:38:00-05:00",
+      "updated_at": "2026-12-01T04:05:00-05:00",
       "ingest_notes": [
         "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending).",
         "2026-11-30 9:38 PM ET: Mon Nov 30 club Mailchimp ('Group Class! + Congrats!') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. No new camp graphic in this mail."
@@ -266,13 +242,13 @@
       "hold_note": "chat: Frank 2026-10-12: skip Winter Camp this week; hold for No. 3.",
       "moved_from": "staging/weeks/next",
       "moved_at": "2026-10-12T09:45:00-04:00",
-      "carried_from": "staging/weeks/2026-11-24",
-      "carry_note": "Ran in No. 7 (bottom of page 1). Camp Dec. 27–31 still upcoming; recurring reminder until camp.",
+      "carried_from": "staging/weeks/2026-12-01",
+      "carry_note": "Ran a short mention in No. 9. Camp Dec. 27–31 still upcoming; recurring reminder until camp.",
       "body_prior": "Elite FC Winter Camp runs Dec. 27–31, 9:30 a.m. to 2 p.m., and it's open to all levels: footwork, technical and tactical drills, strength and conditioning, and games. Call it a tune-up for the second half of the season, or a good excuse to escape visiting relatives for a few hours. The club asks campers to register as soon as possible; contact the club for price and sign-up.",
       "body_prior_note": "v3 as printed in No. 3 (Oct 19), 68 words. Kept for reference/rollback.",
       "revision": "v4",
       "revision_status": "approved for No. 5 at full length (Frank chat 2026-11-02 20:56 ET)",
-      "carried_at": "2026-11-03T15:20:00-05:00",
+      "carried_at": "2026-12-01T04:05:00-05:00",
       "frank_direction": "full write-up (chat 2026-11-02 20:56 ET)",
       "short_version": "Winter Camp runs Dec. 27–31, 9:30 a.m. to 2 p.m., open to all levels. Tell the club soon if you're going so they can get a headcount; contact the club for price and sign-up."
     },
@@ -316,9 +292,10 @@
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-11-24T18:05:00-05:00",
-      "carried_from": "staging/weeks/2026-11-24",
-      "carry_note": "Ran in No. 7 (page 2). Party Fri. Dec. 11 still upcoming; reminder candidate for No. 8. Time, place and RSVP are still not in any vetted source; do not print them until the club or Frank says."
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "carried_from": "staging/weeks/2026-12-01",
+      "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11 still upcoming. Time, place and RSVP are still not in any vetted source; do not print them until the club or Frank says.",
+      "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "web-efc-standing-schedule",
@@ -556,11 +533,11 @@
         "freshness-unknown"
       ],
       "created_at": "2026-10-07T17:15:00-04:00",
-      "carried_from": "staging/weeks/2026-11-24",
-      "carried_at": "2026-11-03T15:20:00-05:00",
+      "carried_from": "staging/weeks/2026-12-01",
+      "carried_at": "2026-12-01T04:05:00-05:00",
       "carry_note": "Standing club schedule reference; still held (classes table out).",
       "budget_note": "Excluded from No. 3 by Frank's budget submission 2026-10-18 09:13 ET.",
-      "updated_at": "2026-11-24T18:05:00-05:00"
+      "updated_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "history-photo-10-timea-nagy",
@@ -579,14 +556,15 @@
       "slot_hint": "photo_history",
       "word_count": 142,
       "created_at": "2026-11-09T09:20:00-05:00",
-      "carried_from": "staging/weeks/2026-11-24",
+      "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Still held (Photo from History 10, Tímea Nagy).",
-      "updated_at": "2026-11-24T18:05:00-05:00"
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "desk-deadlines-2026-10-18",
       "kind": "fact",
-      "headline": "Deadlines box: No. 9",
+      "headline": "Deadlines box: No. 10",
       "body": "Deadlines for No. 9 (week of Nov. 30). USA Fencing fee deadlines are 11:59 p.m. Pacific. Fairfax regular fees ended Nov. 30 (past by publish day; dropped).",
       "rows": [
         [
@@ -747,18 +725,18 @@
         "desk-built"
       ],
       "created_at": "2026-10-18T08:45:00-04:00",
-      "carried_from": "staging/weeks/2026-11-24",
-      "carry_note": "Ran in No. 7. Clark refreshes the Deadlines box each issue; drop passed dates (Nov. 23 Z1 RYC row passes around No. 8's publish day). Add the March NAC regular-fee deadline (Jan. 6) if the feature runs.",
+      "carried_from": "staging/weeks/2026-12-01",
+      "carry_note": "Ran in No. 9. Clark refreshes the Deadlines box each issue; drop passed dates. December fee deadlines and the March NAC / Junior Olympics rows may still apply.",
       "dropped_for_no4": [
         "Morris Cup late entry (Oct 22) — passes before No. 4 publishes"
       ],
-      "updated_at": "2026-11-30T09:01:00-05:00",
-      "carried_at": "2026-11-03T15:20:00-05:00"
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "desk-epee-on-screen-2026-10-18",
       "kind": "fact",
-      "headline": "Epee on Screen: No. 9",
+      "headline": "Epee on Screen: No. 10",
       "body": "Epee on Screen for No. 9, from the FIE competitions calendar (rendered 2026-11-30 ~9:00 AM ET). Novi Sad row dropped (past). The Dec. 3–6 senior epee World Cup is listed in TASHKENT, not Vancouver as carried since the Oct. 18/19 checks (and printed in Nos. 4 and 6); FIE news 1814 (Nov. 27) also places a December World Cup in Tashkent. Watch-on badge (FencingTV) only on Tashkent.",
       "rows": [
         [
@@ -832,10 +810,10 @@
         "desk-built"
       ],
       "created_at": "2026-10-18T08:45:00-04:00",
-      "carried_from": "staging/weeks/2026-11-24",
-      "carry_note": "Not printed in No. 7. Clark refreshes rows for No. 8's week.",
-      "updated_at": "2026-11-30T09:01:00-05:00",
-      "carried_at": "2026-11-03T15:20:00-05:00"
+      "carried_from": "staging/weeks/2026-12-01",
+      "carry_note": "Ran in No. 9. Clark refreshes rows for No. 10's week.",
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "askfred-bernards-hs-senior-open-2026-12-19",
@@ -857,9 +835,10 @@
         }
       ],
       "created_at": "2026-11-09T09:20:00-05:00",
-      "carried_from": "staging/weeks/2026-11-24",
+      "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Unvetted AskFRED listing; Dec. 19 still upcoming.",
-      "updated_at": "2026-11-24T18:05:00-05:00"
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "ft-efc-on-the-road-dec-sjcc-2026-11-23",
@@ -921,10 +900,12 @@
       ],
       "vet_notes": "Monday full pass 2026-11-23. Scraped registrations (unvetted rule). The same three names were listed as 'next travel' in the vetted November NAC item (official USA Fencing entries, Nov. 16); event days are new from FencingTracker. Replaces the November NAC table in On the Road (that event is over).\n[2026-11-30 Monday full pass] FencingTracker registrations now 6 entries / 3 fencers (was 5/3): NEW Anayaa Sheth, Junior Women, Sat. Dec. 5 (scraped; the rest Frank vetted Nov. 24). Flag the new row on the slip.",
       "created_at": "2026-11-23T09:12:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-12-01T04:05:00-05:00",
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
-      "carried_from": "staging/weeks/2026-11-24"
+      "carried_from": "staging/weeks/2026-12-01",
+      "carried_at": "2026-12-01T04:05:00-05:00",
+      "carry_note": "Ran in No. 9. December SJCC, Milwaukee, Dec. 4–6, still upcoming."
     },
     {
       "id": "ft-efc-march-nac-registrations-2026-11-23",
@@ -955,351 +936,12 @@
       ],
       "vet_notes": "Scraped registrations: unvetted until Frank confirms. Used as the 'already entered' line in the March NAC feature draft. Names via roster (WU, Caden -> Caden Wu). USA Fencing per-day schedule is not posted yet; the days come from FencingTracker's entry rows.\n[2026-11-30 Monday full pass] Up from 6 entries / 4 fencers to 9 / 6: NEW Remy Ng (Y14 Men Fri. Mar. 5; Y12 Men Sun. Mar. 7) and Ash Shah-Mirani (Y14 Men Fri. Mar. 5), scraped, not yet vetted. The No. 8 feature printed the earlier four.",
       "created_at": "2026-11-23T09:12:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-12-01T04:05:00-05:00",
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
-      "carried_from": "staging/weeks/2026-11-24"
-    },
-    {
-      "id": "ft-novi-sad-jc-wc-milinkovic-2026-11-26",
-      "kind": "result",
-      "headline": "Maksim Milinkovic at the Novi Sad Junior/Cadet World Cup",
-      "body": "FencingTracker club page (Nov. 30, 7:53 a.m. ET) lists two new Elite FC results that were not on the Nov. 27 daily pass: Milinkovic, Maksim (Elite Fencers Club) 83rd in Cadet Men's Epee (CDTME) at the Non-Designated FIE Cadet World Cup (individual), Nov. 26, 2026, and 304th in Junior Men's Epee (JNRME) at the Designated FIE Junior World Cup — Indiv & Team, Men's Epee — Novi Sad, Nov. 27, 2026; no rating earned on either. The cadet heading on FencingTracker does not name the city; this is the Novi Sad junior/cadet World Cup weekend already on the Epee on Screen row (Nov. 26–29). Print as Maksim Milinkovic (roster). Field sizes are not on the club page; fencing-api cache had no club-results rows since Nov. 26. Unvetted. These places do not meet the print bar (FIE/international = national+: top 32) and should stay out of article copy unless Frank explicitly clears a place for print.",
-      "source": "web",
-      "from": "FencingTracker club page",
-      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
-      "target_week": "next",
-      "vetted": false,
-      "slot_hint": "club_results",
-      "suggested_slot": "club_results",
-      "tags": [
-        "club",
-        "result",
-        "international",
-        "fie",
-        "novi-sad"
-      ],
-      "facts": [
-        {
-          "claim": "Milinkovic, Maksim (Elite Fencers Club) 83rd, Cadet Men's Epee (CDTME), Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov. 26, 2026; no rating earned listed. FencingTracker heading does not name the city; treated as the Novi Sad junior/cadet World Cup weekend.",
-          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
-          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
-        },
-        {
-          "claim": "Milinkovic, Maksim (Elite Fencers Club) 304th, Junior Men's Epee (JNRME), Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov. 27, 2026; no rating earned listed.",
-          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
-          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
-        },
-        {
-          "claim": "fencing-api cached club-results since 2026-11-26 for club 'Elite Fencers Club' returned HTTP 200, source=cache, items empty (nothing cached for these World Cup results yet).",
-          "source": "fencingapi cached club-results --since 2026-11-26 --club 'Elite Fencers Club', called 2026-11-30 7:54 AM ET",
-          "status": "no API-vs-FT disagreement to flag (API had no rows). No live scrape on this daily pass; Monday full pass can fetch field sizes."
-        }
-      ],
-      "print_hint": "Do not print. Cadet 83rd and Junior 304th miss the FIE/international (national+) top-32 bar; no rating earned; no medal or qualification listed. Field sizes not confirmed on this daily pass (club page only). Staging facts for the pile only — not a strong result, no ping.",
-      "vet_notes": "Daily FT quick look 2026-11-30 (first weekday pass since Friday 11/27). New since Friday: these two Maksim Milinkovic World Cup places. Staged unvetted with provenance. Results bar: do not put either place in article copy, captions, notes, or deadlines unless Frank explicitly clears a place for print. Epee on Screen still carries the Nov. 26–29 Novi Sad row; the event window is now past — leave that vetted item alone on this daily pass; Monday full pass can drop the row.",
-      "provenance": [
-        {
-          "type": "web",
-          "source": "fencingtracker",
-          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
-          "retrieved_at": "2026-11-30T07:53:00-05:00",
-          "method": "daily FT quick look, one fetch",
-          "note": "Two new tournaments at the top of the club page vs the 2026-11-27 pass. (1) Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov 26, 2026, 1 result: Milinkovic, Maksim, Cadet Men's Epee (CDTME), 83rd, rating earned '-', date 2026-11-26; heading has no city. (2) Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov 27, 2026, 1 result: Milinkovic, Maksim, Junior Men's Epee (JNRME), 304th, rating earned '-', date 2026-11-27. Next tournament still Freehold Fencing - November Youth Foil & Epee (Nov 22), unchanged."
-        },
-        {
-          "type": "fencingapi",
-          "source": "fencingapi",
-          "endpoint": "club-results --since 2026-11-26 --club 'Elite Fencers Club' (cached)",
-          "fetched_at": "2026-11-30T12:54:00Z",
-          "fetched_at_et": "2026-11-30 7:54 AM ET",
-          "note": "HTTP 200, source=cache, items empty, stale=false. These World Cup results are not in the cache yet. No live scrape on the daily pass."
-        }
-      ],
-      "created_at": "2026-11-30T07:53:00-05:00",
-      "updated_at": "2026-11-30T07:53:00-05:00",
-      "word_count": 155
-    },
-    {
-      "id": "fencingapi-cobra-results-2026-11-29",
-      "kind": "result",
-      "headline": "Cobra Challenge results: Mila Siu bronze in Y12 Women; five more top-32 finishes",
-      "body": "Official USA Fencing results (final), Cobra Challenge SYC/RCC, Meadowlands Expo Center, Secaucus, N.J., Nov. 27–29, 2026. Print-eligible Elite FC finishes: Mila Siu 3rd of 102 in Youth 12 Women (Sat. Nov. 28) and 14th of 129 in Youth 14 Women (Sun. Nov. 29); Stella Kuo 17th of 129 in Youth 14 Women; Christina Jiang 23rd and Penny Young 26th of 102 in Youth 12 Women; Joshua Jeong 10th of 43 in Youth 10 Men (Fri. Nov. 27). 15 Elite FC fencers / 25 results across 7 epee events. Ratings earned: not known yet (FencingTracker has not posted Cobra; USA Fencing results list current ratings only).",
-      "source": "fencingapi",
-      "from": "USA Fencing results via fencing-api (live) + direct USA Fencing tournament page",
-      "url": "https://member.usafencing.org/details/tournaments/12119",
-      "target_week": "next",
-      "vetted": true,
-      "slot_hint": "club_results",
-      "suggested_slot": "club_results",
-      "tags": [
-        "club",
-        "result",
-        "syc",
-        "national",
-        "cobra"
-      ],
-      "print_rows": [
-        [
-          "Mila Siu",
-          "Cobra Challenge SYC, Y12 Women (Nov. 28)",
-          "3rd of 102"
-        ],
-        [
-          "Joshua Jeong",
-          "Cobra Challenge SYC, Y10 Men (Nov. 27)",
-          "10th of 43"
-        ],
-        [
-          "Mila Siu",
-          "Cobra Challenge SYC, Y14 Women (Nov. 29)",
-          "14th of 129"
-        ],
-        [
-          "Stella Kuo",
-          "Cobra Challenge SYC, Y14 Women (Nov. 29)",
-          "17th of 129"
-        ],
-        [
-          "Christina Jiang",
-          "Cobra Challenge SYC, Y12 Women (Nov. 28)",
-          "23rd of 102"
-        ],
-        [
-          "Penny Young",
-          "Cobra Challenge SYC, Y12 Women (Nov. 28)",
-          "26th of 102"
-        ]
-      ],
-      "row_count": 6,
-      "facts": [
-        {
-          "claim": "Mila Siu 3rd of 102, Youth 12 Women's Epee (Y12WE), Cobra Challenge SYC/RCC, Sat. Nov. 28, 2026 (medal)",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75268/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
-          "status": "official results (final); unvetted until Frank vets. PRINT: medal"
-        },
-        {
-          "claim": "Mila Siu 14th of 129, Youth 14 Women's Epee (Y14WE), Sun. Nov. 29",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75262/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
-          "status": "official results (final); unvetted until Frank vets. PRINT: SYC = national bar, top 32"
-        },
-        {
-          "claim": "Stella Kuo 17th of 129, Y14WE, Sun. Nov. 29",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75262/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
-          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national"
-        },
-        {
-          "claim": "Christina Jiang 23rd of 102, Y12WE, Sat. Nov. 28",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75268/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
-          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national"
-        },
-        {
-          "claim": "Penny Young (official: Young, Penelope) 26th of 102, Y12WE, Sat. Nov. 28",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75268/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
-          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national"
-        },
-        {
-          "claim": "Joshua Jeong 10th of 43, Youth 10 Men's Epee (Y10ME), Fri. Nov. 27",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75271/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
-          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national, top half"
-        },
-        {
-          "claim": "Below the print bar (staging facts only, never print): Y14ME (130): Kian Jaising 89, Remy Ng 94, Connor Anderson T97, Ash Shah-Mirani 105, Noah Gore T126; Cadet Women RCC (99): Penny Young 37, Mila Siu 38, Amina Gore 69, Lillian Liu 82, Olivia Hayes 85, Stella Kuo 88; Y12ME (86): Kian Jaising 37, Remy Ng 45, Joshua Jeong 54; Y12WE: Stella Kuo 40; Y14WE: Penny Young 52; Cadet Men RCC (119): Nico Ng 37, Connor Anderson 99, Caden Wu T118",
-          "source": "fencingapi live /v1/usfa/tournaments/12119/events/{75259/75286/75265/75268/75262/75283}/results (final=true), fetched 2026-11-30 8:52-8:53 AM ET",
-          "status": "official results (final); unvetted until Frank vets. DO NOT PRINT: below inclusion bar (RCC cadet events are regional: top 16)"
-        },
-        {
-          "claim": "Finisher counts on the official USA Fencing tournament page (results buttons): Y14ME 130, CDTWE 99, Y10ME 43, Y12WE 102, Y12ME 86, Y14WE 129, CDTME 119; matches the fencing-api result row counts",
-          "source": "https://member.usafencing.org/details/tournaments/12119 (direct fetch 2026-11-30 8:55 AM ET)",
-          "status": "verified-usafencing; no API-vs-direct mismatch"
-        },
-        {
-          "claim": "Cobra is an SYC for the youth events (Cobra Challenge SYC/RCC); cadet events are RCC (regional)",
-          "source": "https://member.usafencing.org/details/tournaments/12119",
-          "status": "verified (tournament name; No. 8 explainer)"
-        },
-        {
-          "claim": "Bryce Cheng was entered in Y10ME (Nov. 23 entries) but is not in the final results",
-          "source": "/v1/usfa/tournaments/12119/events/75271/results",
-          "status": "staging note only; do not print"
-        },
-        {
-          "claim": "Club newsletter (Mon Nov 30) confirms the same six print-eligible highlights: Mila 3rd Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Joshua Jeong 10th Y10; Stella Kuo top 32.",
-          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
-          "status": "verified-email (club Mailchimp allowlist), 2026-11-30 9:38 PM ET. Confirms the names and the highlight level; does not confirm field sizes or the exact official places for Y14 / Jiang / Young / Kuo. This official-results item stays unvetted until Frank vets the figures."
-        }
-      ],
-      "field_note": "'of N' = finishers in the final official results list (not entries).",
-      "print_hint": "Club Results box: the six print_rows. Lead candidate: Mila Siu's Y12 bronze. Never print the below-bar places listed in facts (Frank 2026-11-24 rule). No rating claims until FencingTracker posts Cobra.",
-      "vet_notes": "Monday full pass 2026-11-30. Official USA Fencing results via Frank's fencing-api (live, final=true), cross-checked against finisher counts on the direct USA Fencing page. FencingTracker club page has not posted Cobra yet (checked 8:52 AM ET). Names in roster form (Young, Penelope -> Penny Young). Inclusion bar: SYC youth events = national (top 32); RCC cadet events = regional (top 16). | 2026-11-30 9:38 PM ET: club Mailchimp confirms the six print-eligible highlights (less precise on places, no field sizes). Item stays unvetted for the official figures. Related photos in media/manifest.json.",
-      "provenance": [
-        {
-          "type": "api",
-          "source": "fencingapi",
-          "endpoint": "/v1/usfa/tournaments/12119?live=true + /events/{75259,75286,75271,75268,75265,75262,75283}/results?live=true",
-          "fetched_at": "2026-11-30T13:52:35Z..13:53:33Z (8:52-8:53 AM ET)",
-          "underlying": "https://member.usafencing.org/details/tournaments/12119"
-        },
-        {
-          "type": "web",
-          "source": "usafencing",
-          "url": "https://member.usafencing.org/details/tournaments/12119",
-          "retrieved_at": "2026-11-30T08:55:00-05:00",
-          "note": "results counts per event"
-        }
-      ],
-      "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T21:38:00-05:00",
-      "vetted_at": "2026-11-30T23:10:47-05:00",
-      "vetted_by": "frank"
-    },
-    {
-      "id": "desk-lead-cobra-siu-bronze-2026-11-30",
-      "kind": "graf",
-      "headline": "Mila Siu Wins Youth 12 Bronze at Cobra",
-      "body": "Mila Siu came home from Thanksgiving weekend with a medal. She won bronze in Youth 12 Women at the Cobra Challenge in Secaucus on Saturday, Nov. 28, in a field of 102. It was her second medal in a month, after her Youth 14 bronze at the Kiefer Meinhardt Cup in Virginia on Nov. 14. On Sunday she fenced Youth 14 Women at Cobra too and finished 14th of 129.\n\nShe had company near the top. Fifteen Elite FC fencers competed at the Meadowlands Expo Center over three days. Christina Jiang and Penny Young both made the top 32 in Mila's Youth 12 field, and Stella Kuo finished three places behind her in Youth 14. On Friday, Joshua Jeong placed 10th of 43 in Youth 10 Men.\n\nCobra counts as a Super Youth Circuit event, so every Youth 10 and Youth 12 fencer who competed there has now met the March NAC's entry requirement in that age group.",
-      "source": "desk",
-      "from": "clark",
-      "target_week": "next",
-      "vetted": true,
-      "slot_hint": "lead",
-      "suggested_slot": "lead",
-      "tags": [
-        "lead",
-        "club",
-        "cobra",
-        "syc"
-      ],
-      "related_item": "fencingapi-cobra-results-2026-11-29",
-      "facts": [
-        {
-          "claim": "Mila Siu bronze (3rd of 102) Y12WE Nov. 28; 14th of 129 Y14WE Nov. 29; Kuo 17th; Jiang 23rd; Young 26th; Jeong 10th of 43 Y10ME Nov. 27; 15 Elite FC fencers competed",
-          "source": "fencingapi-cobra-results-2026-11-29",
-          "status": "official results (final), unvetted"
-        },
-        {
-          "claim": "Mila Siu Y14 bronze at the Kiefer Meinhardt Cup, Glen Allen, Va., Nov. 14",
-          "source": "Issue No. 7 (printed, Frank-vetted)",
-          "status": "verified"
-        },
-        {
-          "claim": "Youth 10 / Youth 12 need one RYC or SYC event this season in the same age group and weapon to enter the March NAC; Cobra is an SYC",
-          "source": "desk-march-nac-feature-2026-11-23 (No. 8, Frank-vetted; USA Fencing March NAC page)",
-          "status": "verified"
-        }
-      ],
-      "word_count": 158,
-      "print_hint": "Lead, 2 columns. Says each place once beyond the box (STYLE-GUIDE §0e #1); no below-bar places.",
-      "vet_notes": "Clark lead draft, Monday full pass 2026-11-30. Strong club result first (sections.json lead pick order). Kiefer Meinhardt bronze already printed in No. 7. Last paragraph is a useful fact for Y10/Y12 families (not a pointer); cut it first if tight. Needs Frank's Vet. Photo: none yet; a club podium photo would help if the Mailchimp sends one. | 2026-11-30 9:38 PM ET: the Mon Nov 30 club Mailchimp arrived with Cobra photos. Recommended lead photo: media-mila-siu-cobra-y12-podium-2026-11-28 (Mila third from left on the Y12 Women's medal lineup; 2 columns). Alternative: media-cobra-syc-siu-action-2026-11-28 (SIU USA on the back; face not visible). The draft itself is still unvetted — the email confirms the highlights but not the field sizes or the exact Y14/top-32 places used in the copy. | Frank t246u, 2026-11-30 9:57 PM ET: Christina portrait confirmed; group photo and a turnout short now staged separately as desk-cobra-team-spirit-2026-11-30, so this lead can stay on the bronze.",
-      "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T22:02:00-05:00",
-      "related_photos": [
-        "media-mila-siu-cobra-y12-podium-2026-11-28",
-        "media-cobra-syc-siu-action-2026-11-28"
-      ],
-      "vetted_at": "2026-11-30T23:10:47-05:00",
-      "vetted_by": "frank"
-    },
-    {
-      "id": "desk-by-the-book-strip-ends-2026-11-30",
-      "kind": "graf",
-      "headline": "By the Book: Where the Strip Ends",
-      "body": "Back off the end of the strip with both feet and the touch goes to your opponent (t.34). The last two meters before each end line are a different color so fencers can see it coming (t.19). Step off the side with one or both feet and the referee calls \"Halt\"; you then give up one meter from where you left (t.33, t.35). If that meter puts both feet past the end line, it counts as a touch against you. In epee, if one fencer goes off the side with both feet, only a touch by the fencer still on the strip can count, even on a double. Leaving the side on purpose to dodge a touch is a yellow card the first time (t.35.3). Getting bumped off by accident costs nothing (t.36).",
-      "word_count": 127,
-      "source": "desk",
-      "from": "clark",
-      "target_week": "next",
-      "vetted": true,
-      "slot_hint": "by_the_book",
-      "suggested_slot": "by-the-book",
-      "tags": [
-        "by-the-book",
-        "rules",
-        "strip"
-      ],
-      "facts": [
-        {
-          "claim": "t.34: crossing the rear limit with both feet = touch against",
-          "source": "reference/usa-fencing/usaf-rules-for-competition-2026-10.pdf t.34 (p. 14)",
-          "status": "verified-rulebook"
-        },
-        {
-          "claim": "t.19.4: last 2 m before the rear limits clearly distinguished, if possible by a different color",
-          "source": "same PDF t.19 (p. 6)",
-          "status": "verified-rulebook ('if possible' — draft says 'are a different color'; soften to 'are marked, often in a different color' at compose)"
-        },
-        {
-          "claim": "t.33.1 halt when crossing lateral boundary with one or both feet; t.35.1 retreat one meter from where they left (from the attack start if during an attack); t.35.2 if that puts both feet past rear limit = touched",
-          "source": "same PDF t.33, t.35 (pp. 13-14)",
-          "status": "verified-rulebook"
-        },
-        {
-          "claim": "t.33.4 at epee only, if one leaves with both feet, only a touch by the fencer remaining on the strip counts, even on a double",
-          "source": "same PDF t.33.4 (p. 14)",
-          "status": "verified-rulebook"
-        },
-        {
-          "claim": "t.35.3 crossing the side with both feet to avoid being touched: 1st group offense (penalty chart: yellow 1st, red 2nd)",
-          "source": "usaf-penalty-chart-2026-10.pdf + rulebook t.35.3",
-          "status": "verified-rulebook"
-        },
-        {
-          "claim": "t.36 accidental crossing (e.g. jostling) incurs no penalty",
-          "source": "rulebook t.36",
-          "status": "verified-rulebook"
-        }
-      ],
-      "print_hint": "By the Book filler (~90-130w). Trim the t.19 sentence first if tight.",
-      "vet_notes": "Clark's By the Book draft from the Oct. 2026 USA Fencing rulebook (random rule; past topics: one quiet minute, 40-ms double, three calls/two minutes, two of everything). Needs Frank's Vet. | Frank t248u 2026-11-30 11:53 PM ET: bring By the Book into No. 9 to fill the page-2 hole beside Christina.",
-      "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T23:54:00-05:00",
-      "vetted_by": "frank",
-      "vetted_at": "2026-11-30T23:53:00-05:00"
-    },
-    {
-      "id": "desk-secondary-fie-referee-language-2026-11-30",
-      "kind": "graf",
-      "headline": "Referees Everywhere, One Set of Words",
-      "body": "The FIE wants every referee in the world to call a bout the same way, in the same words. At its Congress in Budapest on Nov. 22, the head of the FIE Refereeing Commission, Irina Knysch of South Africa, and FIE Sport Director Pape Touré laid out the plan: a reference document on how to read the rules, a video library and a future FIE Academy. The panel also announced a new form for evaluating referees and a gender diversity measure that takes effect Jan. 1. \"We have to go back to the right terminology so that all referees around the world speak the same language,\" Touré said.",
-      "word_count": 102,
-      "source": "desk",
-      "from": "clark",
-      "target_week": "next",
-      "vetted": false,
-      "slot_hint": "secondary",
-      "suggested_slot": "secondary",
-      "tags": [
-        "secondary",
-        "fie",
-        "refereeing"
-      ],
-      "url": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future",
-      "facts": [
-        {
-          "claim": "FIE 104th Congress concluded in Budapest on Sunday (Nov. 22) with four panels; Refereeing panel: Irina Knysch (RSA, President FIE Refereeing Commission), Paolo Azzi (ITA), Pape Touré (FIE Sport Director) presented work to harmonise rule interpretation and terminology, supported by a reference document, a video library and a future FIE Academy; new referee evaluation form and a gender diversity measure taking effect on 1 January; Touré quote verbatim",
-          "source": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future (dated Nov. 23, 2026; rendered with headless Chrome 2026-11-30 ~8:58 AM ET)",
-          "status": "verified-fie (tier 1)"
-        }
-      ],
-      "print_hint": "Secondary B / Clark fill. First to go when tight. Not epee-specific (all weapons).",
-      "vet_notes": "Clark draft, Monday full pass 2026-11-30. FIE's own article (tier 1). The X post (@FIE_fencing, Nov. 25) only pointed to the Congress video. Needs Frank's Vet.",
-      "provenance": [
-        {
-          "type": "web",
-          "source": "fie",
-          "url": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future",
-          "retrieved_at": "2026-11-30T08:58:00-05:00"
-        },
-        {
-          "type": "x_post",
-          "url": "https://x.com/FIE_fencing/status/2125569806934102083",
-          "posted_at": "2026-11-25T12:38:27Z (7:38 AM ET)",
-          "retrieved_at": "2026-11-30T08:57:00-05:00",
-          "note": "lead only"
-        }
-      ],
-      "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00"
+      "carried_from": "staging/weeks/2026-12-01",
+      "carried_at": "2026-12-01T04:05:00-05:00",
+      "carry_note": "Ran in No. 9. March NAC, Atlantic City, March 5–8, still upcoming."
     },
     {
       "id": "ft-efc-nearby-z1-2026-11-30",
@@ -1378,145 +1020,123 @@
       "print_hint": "Nearby Tournaments board (core). Names in roster form (Young, Penelope -> Penny Young; Shah Mirani, Rahi -> Rahi Shah-Mirani). Not NJFA.",
       "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-12-01T04:05:00-05:00",
       "vetted_at": "2026-11-30T23:10:47-05:00",
-      "vetted_by": "frank"
+      "vetted_by": "frank",
+      "carried_from": "staging/weeks/2026-12-01",
+      "carried_at": "2026-12-01T04:05:00-05:00",
+      "carry_note": "Ran in No. 9. Z1 Tournament of Champions, Newtown, Conn., Dec. 12–13, still upcoming."
     },
     {
-      "id": "email-mailchimp-congrats-2026-11-30",
-      "kind": "graf",
-      "headline": "Club newsletter: Group Class + Cobra SYC congrats",
-      "body": "Club Mailchimp (Mon Nov 30, 9:47 AM ET): Thanksgiving greeting; all lessons Mon Nov 30 and Tue Dec 1; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. \"We had many kids competing this weekend at the Cobra SYC! Congratulations to everyone who competed! Some of our highlights:\" Mila Siu 3rd place Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Josh Jeong 10th place Y10 (print Joshua Jeong); Stella Kuo top 32. Winter Camp is coming up on 12/27; \"please reach out as soon as possible.\" Four photos (no captions in the email), all at Cobra. Field sizes and exact places beyond Mila's 3rd and Joshua's 10th are not in the email; official USA Fencing figures already staged as fencingapi-cobra-results-2026-11-29. Class times match the standing schedule; Monday's class had already ended by the time this mail was ingested.",
-      "facts": [
-        {
-          "claim": "Mila Siu 3rd place Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Joshua Jeong 10th place Y10; Stella Kuo top 32 at the Cobra SYC (Thanksgiving weekend).",
-          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
-          "status": "verified-email (club Mailchimp allowlist). Confirms the six print-eligible highlights already staged from official USA Fencing results (fencingapi-cobra-results-2026-11-29). Email gives no field sizes; calls Mila's Y14 'top 16' (official: 14th of 129) and Jiang/Young/Kuo 'top 32' (official: 23rd/26th of 102 Y12 and 17th of 129 Y14). Print Joshua Jeong, not the email's Josh. Does not mention below-bar finishes; those stay out of print."
-        },
-        {
-          "claim": "Musketeers Group Class Mon Nov 30 4:30 PM; Advanced Group Class Tue Dec 1 6:00 PM; all lessons Mon+Tue.",
-          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
-          "status": "verified-email (day sheet; matches standing schedule). Monday's class is past as of ingest (9:38 PM ET). Tuesday's 6:00 PM class is still ahead if the issue publishes Tuesday morning."
-        },
-        {
-          "claim": "Winter Camp is coming up on Dec. 27; members should reach out as soon as possible.",
-          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
-          "status": "verified-email. Same camp already staged and vetted as chat-winter-camp-reminder (Dec. 27–31); this renews the sign-up urgency. No new dates, hours, or price."
-        }
-      ],
-      "strong_results": [
-        "Mila Siu 3rd, Y12 (Cobra Challenge SYC, Nov. 28)",
-        "Joshua Jeong 10th, Y10 (Cobra Challenge SYC, Nov. 27)",
-        "Mila Siu top 16, Y14 (Cobra Challenge SYC, Nov. 29)",
-        "Stella Kuo top 32, Y14 (Cobra Challenge SYC, Nov. 29)",
-        "Christina Jiang top 32, Y12 (Cobra Challenge SYC, Nov. 28)",
-        "Penny Young top 32, Y12 (Cobra Challenge SYC, Nov. 28)"
-      ],
-      "source": "email",
-      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
-      "from": "elitefencersclub@111617670.mailchimpapp.com",
-      "subject": "Group Class! + Congrats!🏅",
+      "id": "ft-novi-sad-jc-wc-milinkovic-2026-11-26",
+      "kind": "result",
+      "headline": "Maksim Milinkovic at the Novi Sad Junior/Cadet World Cup",
+      "body": "FencingTracker club page (Nov. 30, 7:53 a.m. ET) lists two new Elite FC results that were not on the Nov. 27 daily pass: Milinkovic, Maksim (Elite Fencers Club) 83rd in Cadet Men's Epee (CDTME) at the Non-Designated FIE Cadet World Cup (individual), Nov. 26, 2026, and 304th in Junior Men's Epee (JNRME) at the Designated FIE Junior World Cup — Indiv & Team, Men's Epee — Novi Sad, Nov. 27, 2026; no rating earned on either. The cadet heading on FencingTracker does not name the city; this is the Novi Sad junior/cadet World Cup weekend already on the Epee on Screen row (Nov. 26–29). Print as Maksim Milinkovic (roster). Field sizes are not on the club page; fencing-api cache had no club-results rows since Nov. 26. Unvetted. These places do not meet the print bar (FIE/international = national+: top 32) and should stay out of article copy unless Frank explicitly clears a place for print.",
+      "source": "web",
+      "from": "FencingTracker club page",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
       "target_week": "next",
-      "vetted": true,
-      "vetted_by": "auto-club-mailchimp",
-      "vetted_at": "2026-11-30T21:38:00-05:00",
-      "created_at": "2026-11-30T21:38:00-05:00",
-      "updated_at": "2026-11-30T22:02:00-05:00",
-      "provenance": [
-        {
-          "type": "email",
-          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
-          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
-          "to": "frankcng@gmail.com (forwarded into efc.weekly@agentmail.to)",
-          "subject": "Group Class! + Congrats!🏅",
-          "received_at": "2026-11-30T09:47:40-05:00",
-          "retrieved_at": "2026-11-30T21:38:00-05:00",
-          "web_version": "https://mailchi.mp/e451fb0ff5f5/group-class-congrats"
-        },
-        {
-          "type": "image",
-          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/14f54bfb-5547-f63c-5e87-e7ea2fb973cb.jpeg",
-          "media_path": "staging/weeks/next/media/mila-siu-cobra-y12-podium-2026-11-28.jpg",
-          "retrieved_at": "2026-11-30T21:38:00-05:00"
-        },
-        {
-          "type": "image",
-          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/6f16be60-8f3f-4c50-39b3-6c73a8192cae.jpg",
-          "media_path": "staging/weeks/next/media/cobra-syc-siu-action-2026-11-28.jpg",
-          "retrieved_at": "2026-11-30T21:38:00-05:00"
-        },
-        {
-          "type": "image",
-          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/0dc920cf-8e2c-1237-980e-8f7aecc61920.jpeg",
-          "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
-          "retrieved_at": "2026-11-30T21:38:00-05:00"
-        },
-        {
-          "type": "image",
-          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/4ff70117-471b-5aaf-be07-6cdba77c41e4.jpeg",
-          "media_path": "staging/weeks/next/media/christina-jiang-cobra-backdrop-2026-11-28.jpg",
-          "retrieved_at": "2026-11-30T21:38:00-05:00"
-        }
-      ],
-      "suggested_slot": "club_photos",
-      "slot_hint": "club_photos",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
       "tags": [
         "club",
-        "cobra",
-        "syc",
-        "photos",
-        "newsletter"
+        "result",
+        "international",
+        "fie",
+        "novi-sad"
       ],
-      "vet_notes": "Allowlisted sender; facts auto-vetted. Confirms the Cobra highlights already in the official-results item (no conflict; email is less precise on places and has no field sizes). Do not treat this email as vetting the exact official figures or the lead draft's wording. Class times = day sheet, mostly past, not printed. Winter Camp urgency already covered by the existing reminder. Photos: club's own channel; Mila identified on the Y12 podium (third from left) and in the Friday group from No. 7 photos; Stella in the group from the same; the solo portrait appears to be Christina Jiang from the No. 8 Freehold photo — ask Frank to confirm that one before a named caption. Podium photo recommended for the lead (2 columns). | Frank t246u, 2026-11-30 9:57 PM ET: confirmed the solo portrait is Christina Jiang; asked to include the Friday group photo and a team-spirit short on how well the club was represented. He did not know Christina's place; caption names her only."
+      "facts": [
+        {
+          "claim": "Milinkovic, Maksim (Elite Fencers Club) 83rd, Cadet Men's Epee (CDTME), Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov. 26, 2026; no rating earned listed. FencingTracker heading does not name the city; treated as the Novi Sad junior/cadet World Cup weekend.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
+        },
+        {
+          "claim": "Milinkovic, Maksim (Elite Fencers Club) 304th, Junior Men's Epee (JNRME), Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov. 27, 2026; no rating earned listed.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
+        },
+        {
+          "claim": "fencing-api cached club-results since 2026-11-26 for club 'Elite Fencers Club' returned HTTP 200, source=cache, items empty (nothing cached for these World Cup results yet).",
+          "source": "fencingapi cached club-results --since 2026-11-26 --club 'Elite Fencers Club', called 2026-11-30 7:54 AM ET",
+          "status": "no API-vs-FT disagreement to flag (API had no rows). No live scrape on this daily pass; Monday full pass can fetch field sizes."
+        }
+      ],
+      "print_hint": "Do not print. Cadet 83rd and Junior 304th miss the FIE/international (national+) top-32 bar; no rating earned; no medal or qualification listed. Field sizes not confirmed on this daily pass (club page only). Staging facts for the pile only — not a strong result, no ping.",
+      "vet_notes": "Daily FT quick look 2026-11-30 (first weekday pass since Friday 11/27). New since Friday: these two Maksim Milinkovic World Cup places. Staged unvetted with provenance. Results bar: do not put either place in article copy, captions, notes, or deadlines unless Frank explicitly clears a place for print. Epee on Screen still carries the Nov. 26–29 Novi Sad row; the event window is now past — leave that vetted item alone on this daily pass; Monday full pass can drop the row.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-30T07:53:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Two new tournaments at the top of the club page vs the 2026-11-27 pass. (1) Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov 26, 2026, 1 result: Milinkovic, Maksim, Cadet Men's Epee (CDTME), 83rd, rating earned '-', date 2026-11-26; heading has no city. (2) Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov 27, 2026, 1 result: Milinkovic, Maksim, Junior Men's Epee (JNRME), 304th, rating earned '-', date 2026-11-27. Next tournament still Freehold Fencing - November Youth Foil & Epee (Nov 22), unchanged."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "club-results --since 2026-11-26 --club 'Elite Fencers Club' (cached)",
+          "fetched_at": "2026-11-30T12:54:00Z",
+          "fetched_at_et": "2026-11-30 7:54 AM ET",
+          "note": "HTTP 200, source=cache, items empty, stale=false. These World Cup results are not in the cache yet. No live scrape on the daily pass."
+        }
+      ],
+      "created_at": "2026-11-30T07:53:00-05:00",
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "word_count": 155,
+      "carried_from": "staging/weeks/2026-12-01",
+      "carried_at": "2026-12-01T04:05:00-05:00",
+      "carry_note": "Unvetted; not printed in No. 9. Maksim Milinkovic at the Novi Sad Junior/Cadet World Cup."
     },
     {
-      "id": "desk-cobra-team-spirit-2026-11-30",
+      "id": "desk-secondary-fie-referee-language-2026-11-30",
       "kind": "graf",
-      "headline": "Fifteen From the Club at Cobra",
-      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday shows a group of them standing on the strip in kit. The pools were finished and direct elimination had not yet begun. At a Super Youth Circuit event, every fencer advances from the pools, so the group was still together, waiting for the next round.\n\nMila's Youth 12 bronze led the way. Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32.",
-      "word_count": 137,
+      "headline": "Referees Everywhere, One Set of Words",
+      "body": "The FIE wants every referee in the world to call a bout the same way, in the same words. At its Congress in Budapest on Nov. 22, the head of the FIE Refereeing Commission, Irina Knysch of South Africa, and FIE Sport Director Pape Touré laid out the plan: a reference document on how to read the rules, a video library and a future FIE Academy. The panel also announced a new form for evaluating referees and a gender diversity measure that takes effect Jan. 1. \"We have to go back to the right terminology so that all referees around the world speak the same language,\" Touré said.",
+      "word_count": 102,
       "source": "desk",
       "from": "clark",
       "target_week": "next",
-      "vetted": true,
+      "vetted": false,
       "slot_hint": "secondary",
       "suggested_slot": "secondary",
       "tags": [
-        "club",
-        "cobra",
-        "syc",
-        "team",
-        "photos"
+        "secondary",
+        "fie",
+        "refereeing"
       ],
-      "related_item": "fencingapi-cobra-results-2026-11-29",
-      "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
-      "related_photos": [
-        "media-efc-cobra-syc-group-2026-11-27"
-      ],
-      "print_hint": "Short, 1 column, with the Friday group photo at 2 columns. Results are named only at the highlight level (bronze, top 32); exact places stay in the Club Results box and the lead (STYLE-GUIDE §0e #1). Turnout figure is 15 fencers who appear in the official results, not the No. 8 preview's 16 entries.",
+      "url": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future",
       "facts": [
         {
-          "claim": "15 Elite FC fencers / 25 results at the Cobra Challenge SYC/RCC, Meadowlands Expo Center, Secaucus, N.J., Nov. 27–29, 2026.",
-          "source": "fencingapi-cobra-results-2026-11-29 (official USA Fencing results, final, fetched 2026-11-30 8:52–8:53 AM ET)",
-          "status": "official results (final); unvetted until Frank vets. Rechecked 2026-11-30 10:02 PM ET against the staged result list: 15 unique names in the official results. The No. 8 vetted preview was 16 fencers / 26 entries; the 16th is Bryce Cheng, entered in Y10 Men but not in the final results (already a staging-only note — do not print)."
-        },
-        {
-          "claim": "Mila Siu won Youth 12 bronze; Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32 (and Mila did so again in Youth 14). Copy in this short does not repeat exact places.",
-          "source": "email-mailchimp-congrats-2026-11-30 (club Mailchimp allowlist: Mila 3rd Y12 and top 16 Y14; Jiang, Young, Kuo top 32; Jeong 10th Y10) plus fencingapi-cobra-results-2026-11-29 for the medal and the four additional people",
-          "status": "highlights verified-email (auto-club-mailchimp); exact official places still unvetted in the results item"
-        },
-        {
-          "claim": "Friday morning group photo includes Mila Siu and Stella Kuo; an Elite FC jacket is visible at the edge of a strip in the Saturday action photo.",
-          "source": "media-efc-cobra-syc-group-2026-11-27 and media-cobra-syc-siu-action-2026-11-28, from the Nov. 30 club Mailchimp; Mila and Stella identified from No. 7 photos",
-          "status": "verified-email photos; Mila and Stella named in the group caption; Frank asked to include the group photo (t246u)"
+          "claim": "FIE 104th Congress concluded in Budapest on Sunday (Nov. 22) with four panels; Refereeing panel: Irina Knysch (RSA, President FIE Refereeing Commission), Paolo Azzi (ITA), Pape Touré (FIE Sport Director) presented work to harmonise rule interpretation and terminology, supported by a reference document, a video library and a future FIE Academy; new referee evaluation form and a gender diversity measure taking effect on 1 January; Touré quote verbatim",
+          "source": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future (dated Nov. 23, 2026; rendered with headless Chrome 2026-11-30 ~8:58 AM ET)",
+          "status": "verified-fie (tier 1)"
         }
       ],
-      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27. | 2026-11-30 11:15 PM ET: rewritten for proof v1 per Frank's slot note (t247u): the group photo is after pools, waiting for DE; the closing line about sitting in an Elite FC jacket was cut. Frank t248u 2026-11-30 11:53 PM ET: group-photo caption and any article line that flags unnamed people must be rewritten; the turnout short no longer names people as being 'among them' in the photo.",
-      "frank_direction": "Frank t246u, 2026-11-30 9:57 PM ET: include the group photo; mention how well the club was represented; team spirit.",
-      "created_at": "2026-11-30T22:02:00-05:00",
-      "updated_at": "2026-11-30T23:54:00-05:00",
-      "vetted_at": "2026-11-30T23:10:47-05:00",
-      "vetted_by": "frank"
+      "print_hint": "Secondary B / Clark fill. First to go when tight. Not epee-specific (all weapons).",
+      "vet_notes": "Clark draft, Monday full pass 2026-11-30. FIE's own article (tier 1). The X post (@FIE_fencing, Nov. 25) only pointed to the Congress video. Needs Frank's Vet.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fie",
+          "url": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future",
+          "retrieved_at": "2026-11-30T08:58:00-05:00"
+        },
+        {
+          "type": "x_post",
+          "url": "https://x.com/FIE_fencing/status/2125569806934102083",
+          "posted_at": "2026-11-25T12:38:27Z (7:38 AM ET)",
+          "retrieved_at": "2026-11-30T08:57:00-05:00",
+          "note": "lead only"
+        }
+      ],
+      "created_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-12-01T04:05:00-05:00",
+      "carried_from": "staging/weeks/2026-12-01",
+      "carried_at": "2026-12-01T04:05:00-05:00",
+      "carry_note": "Unvetted; not printed in No. 9."
     }
   ]
 }

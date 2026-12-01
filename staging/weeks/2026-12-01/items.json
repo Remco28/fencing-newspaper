@@ -1,0 +1,1533 @@
+{
+  "target_week": "next",
+  "updated_at": "2026-12-01T04:05:00-05:00",
+  "note": "Hold pile for Issue No. 9. Started at the No. 8 roll-forward 2026-11-24 6:05 PM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-11-24 with carried_from. Carried: Winter Camp, Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Bernards HS (unvetted), NJFA Dec. 1 (on hold per Frank), and unvetted Joshua Jeong and Xinxuewei Chen results (kept unvetted). Not carried: the Cobra preview and entries, the Thanksgiving closure, and other items printed in No. 8 that are now past. 2026-11-30 Monday full pass: Cobra Challenge official results staged (Mila Siu Y12 bronze + 5 top-32 rows), lead/By the Book/FIE referee drafts, Z1 Nearby board; SJCC and March NAC registrations refreshed; Deadlines and Epee on Screen rebuilt (Dec. 3-6 World Cup is Tashkent, not Vancouver); 3 stale items moved to dropped-2026-11-30.json. 2026-11-30 9:38 PM ET: ingested the Mon Nov 30 club Mailchimp 'Group Class! + Congrats!' (arrived 9:47 AM ET, after the morning passes). Four Cobra photos staged (Mila Siu on the Y12 Women's podium, a SIU action shot, a club group, and a portrait that appears to be Christina Jiang). Club email confirms the six print-eligible Cobra highlights already in the pile (no field sizes; Y14 called top 16). Day-sheet class times are mostly past by this hour. Winter Camp reminder renewed. Budget v2 built to add the photos. 2026-11-30 10:02 PM ET: Frank confirmed the solo Cobra portrait is Christina Jiang (he did not have her place at hand; official results, still unvetted, are 23rd of 102 Y12 Women). He wants the Friday group photo included, with a short on how well the club was represented that weekend. Team-spirit draft staged as desk-cobra-team-spirit-2026-11-30 (15 fencers competed / 25 results; the No. 8 preview's 16/26 included Bryce Cheng, entered in Y10 Men but not in the final results — not for print). Budget v3 built. Frozen as the Issue No. 9 history pile at the 2026-12-01 roll-forward. 11 printed items marked printed_in: 9.",
+  "rolled_forward": {
+    "from": [
+      "staging/weeks/2026-11-24",
+      "staging/weeks/after-next"
+    ],
+    "at": "2026-11-24T18:05:00-05:00",
+    "why": "Issue No. 8 (2026-11-24) approved by Frank 5:59 PM ET and published; still-relevant items carried into next (Issue No. 9)."
+  },
+  "not_carried_2026_11_24": [
+    {
+      "id": "email-thanksgiving-schedule-2026-11-20",
+      "why": "past: Thanksgiving closure printed in No. 8; the closure will have ended"
+    },
+    {
+      "id": "x-college-season-opens-2026-11-09",
+      "why": "printed in No. 8; season-open short is stale"
+    },
+    {
+      "id": "fencingapi-cobra-efc-entries-2026-10-19",
+      "why": "past: Cobra entries board printed in No. 8"
+    },
+    {
+      "id": "ft-efc-travel-registrations-nov-dec-2026-10-28",
+      "why": "past: November NAC travel; results already printed"
+    },
+    {
+      "id": "ft-november-nac-results-2026-11-24",
+      "why": "printed in No. 8; event is over"
+    },
+    {
+      "id": "usaf-march-nac-feature-no8",
+      "why": "used: No. 8 printed the March NAC feature as desk-march-nac-feature-2026-11-23"
+    },
+    {
+      "id": "ft-freehold-nov-youth-results-2026-11-22",
+      "why": "printed in No. 8 (Christina Jiang 1st of 4)"
+    },
+    {
+      "id": "desk-march-nac-feature-2026-11-23",
+      "why": "printed in No. 8"
+    },
+    {
+      "id": "desk-secondary-fair-play-schembri-2026-11-23",
+      "why": "printed in No. 8"
+    },
+    {
+      "id": "desk-by-the-book-two-of-everything-2026-11-23",
+      "why": "printed in No. 8"
+    },
+    {
+      "id": "desk-cobra-syc-ryc-explainer-2026-11-24",
+      "why": "past: Cobra preview printed in No. 8 (event Nov. 27–29)"
+    }
+  ],
+  "items": [
+    {
+      "id": "chat-winter-camp-reminder",
+      "kind": "graf",
+      "headline": "Winter Camp: Sign Up Now",
+      "body": "Elite FC Winter Camp runs Dec. 27–31, 9:30 a.m. to 2 p.m., and it's open to all levels: footwork, technical and tactical drills, and games. Dec. 27 starts with a swag giveaway. K2 Fitness runs strength and conditioning on Dec. 28 and 30. On Dec. 29, a professional instructor leads yoga and breath control for competition, and lunch is served. Crepes on Dec. 31 celebrate the end of camp and 2026. Call it a tune-up for the second half of the season, or a good excuse to escape visiting relatives for a few hours. If you're going, let the club know as soon as possible for a headcount; contact the club for price and sign-up.",
+      "source": "chat",
+      "from": "frank",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_at": "2026-10-07T18:53:00-04:00",
+      "vetted_by": "frank",
+      "vet_scope": "angle_tone_only",
+      "facts_status": "verified (price omitted)",
+      "vet_notes": "Frank chat 2026-10-07 18:53 ET: short reminder to sign up for Elite FC Winter Camp; pitch = tune-up for the second half of the competitive season; light joke = excuse to get away from visiting family for a few hours. Vetted for ANGLE AND TONE only (Frank's own idea). Facts pending: price, ages, sign-up method/deadline, and Sunday Dec 27 (club standing schedule lists Sunday closed). Do not print [NEED] placeholders. | 2026-10-07 19:20 ET: facts updated from Frank's forward of the club's Sep 30 Mailchimp email (source of truth per Frank). Still pending: price, sign-up method. | Clark 2026-10-18: price still unpublished; sign-up method = contact the club (website). Draft prints only verified facts; [NEED] placeholders removed. | Frank 2026-10-18 09:13 ET: leave at 'contact the club' (no email printed). | Clark 2026-10-23: club published the day-by-day schedule (see item email-mailchimp-winter-camp-schedule-2026-10-22). Body NOT rewritten; Frank to say whether to fold highlights (swag, yoga, crepes, headcount ask) into the reminder. | Frank 2026-10-23 (chat): yes, fold the Winter Camp highlights into the reminder. Clark 2026-10-23: v4 body adds the Oct 22 day-by-day schedule (swag, K2 Fitness S&C, yoga/breath control + lunch, crepes) and the headcount ask ('let the club know'). No price, no email printed. PENDING FRANK REVIEW; prior v3 kept in body_prior and drafts/winter-camp.md. | Frank chat 2026-11-02 20:56 ET: 'the winter camp can get a full write up since we have space.' Runs in full (~115w, v4 body) in No. 5. | Clark 2026-11-11: club Mailchimp ‘Winter Camp!’ (Tue Nov 10 11:01 AM ET) ingested. No new print facts; new photo flyer staged as media-winter-camp-flyer-photos-2026-11-10. | Clark 2026-11-19: club Mailchimp ‘Group Class + Winter Camp!’ (Wed Nov 18 10:19 AM ET) ingested. No new print facts; same schedule graphic already on file.\n[2026-11-23] Camps page re-checked (~9:09 AM ET): still Dec. 27–31, no price. About 5 weeks out; camp priority now medium-high. No new club email since Nov. 20.",
+      "facts": [
+        {
+          "claim": "Winter Camp runs Dec 27–31 (12/27 - 31st)",
+          "source": "<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>",
+          "where": "email body + embedded flyer",
+          "status": "verified-email"
+        },
+        {
+          "claim": "Daily hours 9:30 AM – 2:00 PM",
+          "source": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/f149792d-af91-4a69-fb14-0ac57fd92243.png",
+          "where": "flyer embedded in email",
+          "status": "verified-email; body says day-to-day schedule still to be announced"
+        },
+        {
+          "claim": "Open to all levels; train with high-level fencers",
+          "source": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/f149792d-af91-4a69-fb14-0ac57fd92243.png",
+          "where": "flyer embedded in email",
+          "status": "verified-email"
+        },
+        {
+          "claim": "Activities: footwork, technical/tactical drills, professional strength/conditioning, creative games",
+          "source": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/f149792d-af91-4a69-fb14-0ac57fd92243.png",
+          "where": "flyer embedded in email",
+          "status": "verified-email"
+        },
+        {
+          "claim": "Register as soon as possible",
+          "source": "<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>",
+          "where": "email body",
+          "status": "verified-email"
+        },
+        {
+          "claim": "Day-to-day schedule to be announced once a few things are finalized",
+          "source": "<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>",
+          "where": "email body",
+          "status": "verified-email (not printed)"
+        },
+        {
+          "claim": "Website (elitefencersclub.com/camps + flyer jpg): Dec 27–31, 9:30–2:00, contact club for pricing/registration",
+          "source": "https://www.elitefencersclub.com/camps",
+          "status": "consistent with email; secondary"
+        },
+        {
+          "claim": "Sign-up = contact the club: camps page 'Register' button links to /contact; page says 'For current camp dates, pricing, and registration details, please contact Elite Fencers Club directly.'",
+          "source": "https://www.elitefencersclub.com/camps",
+          "status": "verified-web 2026-10-18"
+        },
+        {
+          "claim": "Day-by-day schedule published: Dec 27 swag giveaway; Dec 28 strength & conditioning; Dec 29 yoga and lunch served; Dec 30 strength & conditioning; Dec 31 crepes catering to celebrate the end of camp and 2026. Email adds: yoga/breathing session led by a professional yoga instructor (breath control in competition); K2 Fitness back for 2 more S&C sessions; club asks attendees to tell them ASAP for an accurate headcount.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261022161941.d06cea8344.71242e8f@mail150.atl241.mcsv.net>",
+          "where": "Mailchimp 'Winter Camp Schedule!' Oct 22 email body + schedule graphic https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/39390b91-c882-078d-7d6a-9b3a39e77765.png",
+          "status": "verified-email (allowlisted sender)"
+        },
+        {
+          "claim": "Nov 10 Mailchimp reminder restates Winter Camp Dec 27–31, 9:30am–2:00pm, asks for a headcount ASAP, and includes the Oct 22 day-by-day schedule graphic plus a new photo flyer (activities and dates match; flyer also shows phone (631) 742-3307, website, and 17 Watchung Ave, Chatham). No price.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261110160053.3d65440681.578871c8@mail150.atl241.mcsv.net>",
+          "where": "email body + embedded schedule graphic + new photo flyer",
+          "status": "verified-email (allowlisted club Mailchimp). Print body unchanged (already covers dates, hours, schedule highlights, headcount). Phone/email still omitted per Frank 2026-10-18 (‘contact the club’)."
+        },
+        {
+          "claim": "Nov 18 Mailchimp reminder restates Winter Camp Dec 27–31 and asks anyone who wants to attend to reach out as soon as possible. No hours or price in this email. Same Oct 22 day-by-day schedule graphic (identical bytes).",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261118151855.efb75cc150.fcc8d4bf@mail150.atl241.mcsv.net>",
+          "where": "email body + embedded schedule graphic",
+          "status": "verified-email (allowlisted club Mailchimp). Print body unchanged (already covers dates, schedule highlights, headcount). Phone/email still omitted per Frank 2026-10-18 (‘contact the club’)."
+        }
+      ],
+      "need": [
+        "price (not published anywhere we can see; prints as 'contact the club')",
+        "optional: print the club email elitefencersclub@gmail.com? (public on the club website)"
+      ],
+      "email_search": "Read-only 2026-10-07: AgentMail efc.weekly (4 messages incl. club Mailchimp 'Group Class! + Footwork Class' Oct 7 and Frank fwd of Oct 5 'Group Class! + Congrats!') — no Winter Camp mention. Connected Gmail is seventyfourwaldo@gmail.com (not Frank's frankcng@gmail.com) — 0 hits. | Re-check 2026-10-07 ~19:14 ET: found Frank's fwd in AgentMail efc.weekly (5 messages listed). Gmail seventyfourwaldo: 'newer_than:2d (camp OR winter OR elitefencersclub OR Fwd)' and 'in:anywhere (camp OR winter OR \"Elite Fencers\")' — 0 hits.",
+      "provenance": [
+        {
+          "type": "chat",
+          "note": "chat: Frank 2026-10-07 — Winter Camp reminder angle + family joke",
+          "retrieved_at": "2026-10-07T18:53:00-04:00"
+        },
+        {
+          "type": "web",
+          "url": "https://www.elitefencersclub.com/camps",
+          "retrieved_at": "2026-10-07T18:55:00-04:00"
+        },
+        {
+          "type": "web",
+          "url": "https://www.elitefencersclub.com/camps/winter-camp-2026.jpg",
+          "local_copy": "staging/weeks/next/media/efc-winter-camp-2026-flyer.jpg",
+          "retrieved_at": "2026-10-07T18:55:00-04:00"
+        },
+        {
+          "type": "email",
+          "from": "Frank Ng <frankcng@gmail.com> (fwd of Elite Fencers Club Mailchimp, Sep 30 2026 10:04 AM)",
+          "subject": "Fwd: Group Class! + Winter Camp❄️",
+          "message_id": "<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>",
+          "original_message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20260930140307.ef8c3004dd.9c8898df@mail67.atl91.mcsv.net>",
+          "retrieved_at": "2026-10-07T19:15:00-04:00",
+          "note": "source of truth for camp facts (Frank, 2026-10-07)"
+        },
+        {
+          "type": "email-image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/f149792d-af91-4a69-fb14-0ac57fd92243.png",
+          "local_copy": "staging/weeks/next/media/efc-winter-camp-2026-flyer-email.png",
+          "retrieved_at": "2026-10-07T19:16:00-04:00"
+        },
+        {
+          "type": "chat",
+          "note": "chat: Frank 2026-10-12 — skip Winter Camp this week; hold for No. 3",
+          "retrieved_at": "2026-10-12T09:45:00-04:00"
+        },
+        {
+          "type": "web",
+          "url": "https://www.elitefencersclub.com/camps",
+          "retrieved_at": "2026-10-18T08:37:00-04:00",
+          "note": "Re-check: no price; Register → Contact page"
+        },
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261022161941.d06cea8344.71242e8f@mail150.atl241.mcsv.net>",
+          "note": "Oct 22 Mailchimp 'Winter Camp Schedule!' — source of v4 schedule facts (see item email-mailchimp-winter-camp-schedule-2026-10-22)",
+          "retrieved_at": "2026-10-23T07:58:00-04:00"
+        },
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261110160053.3d65440681.578871c8@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Winter Camp!❄️",
+          "received_at": "2026-11-10T11:01:28-05:00",
+          "retrieved_at": "2026-11-11T08:00:00-05:00",
+          "url": "https://mailchi.mp/87b743a9be9b/winter-camp?e=f656c71db1",
+          "note": "Club Mailchimp reminder (arrived Tue Nov 10 11:01 AM ET, after that morning’s daily pass). Restates Dec 27–31, 9:30 a.m.–2 p.m., headcount ask, and ‘new and fun activities’ pointing at the same Oct 22 schedule graphic. New photo-collage flyer extracted; no price."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261118151855.efb75cc150.fcc8d4bf@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class + Winter Camp!",
+          "received_at": "2026-11-18T10:18:58-05:00",
+          "retrieved_at": "2026-11-19T07:58:00-05:00",
+          "url": "https://mailchi.mp/958a3f687c4f/group-class-winter-camp?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Wed Nov 18 Mailchimp (10:19 AM ET, after Wednesday's morning pass). Restates 2026 Winter Camp Dec 27–31 and asks anyone who wants to attend to reach out as soon as possible. No hours, no price, no new activities in the body. Same Oct 22 schedule graphic (identical bytes to staging/weeks/next/media/winter-camp-schedule-2026-10-22.png). Club logo only otherwise (500x500 JPEG) — no new media extract. Same email also listed a Local Competition link (Freehold Fencing - November Youth Foil & Epee); staged separately as askfred-freehold-nov-youth-epee-2026-11-22."
+        }
+      ],
+      "media_path": "staging/weeks/next/media/efc-winter-camp-2026-flyer-email.png",
+      "slot_hint": "club_events",
+      "suggested_slot": "club_events",
+      "tags": [
+        "winter-camp",
+        "club-event",
+        "reminder",
+        "facts-pending",
+        "frank-idea"
+      ],
+      "draft_path": "staging/weeks/next/drafts/winter-camp.md",
+      "word_count": 115,
+      "created_at": "2026-10-07T19:05:00-04:00",
+      "facts_source_of_truth": "email (Frank, chat via parent 2026-10-07 ~19:12 ET): club Mailchimp email overrides website on conflict",
+      "conflicts_with_website": "None on dates, hours, levels or activities (email embeds the same flyer). Email body: day-to-day schedule not final yet. Email doesn't address the Sunday Dec 27 start vs. club closed Sundays; it does confirm 12/27 as the start.",
+      "message_id": "<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>",
+      "email": {
+        "subject": "Fwd: Group Class! + Winter Camp❄️",
+        "from": "Frank Ng <frankcng@gmail.com>",
+        "to": "efc.weekly@agentmail.to",
+        "received_at": "2026-10-07T19:11:40-04:00",
+        "agentmail_thread_id": "62bf7319-bc62-4c0c-8143-866e04cfe0e3",
+        "forward_chain": [
+          {
+            "step": 1,
+            "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+            "to": "frankcng@gmail.com",
+            "date": "2026-09-30T10:04:00-04:00",
+            "subject": "Group Class! + Winter Camp❄️",
+            "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20260930140307.ef8c3004dd.9c8898df@mail67.atl91.mcsv.net>",
+            "web_version": "https://mailchi.mp/966e788d812f/group-class-winter-camp?e=f656c71db1"
+          },
+          {
+            "step": 2,
+            "from": "Frank Ng <frankcng@gmail.com>",
+            "to": "efc.weekly@agentmail.to",
+            "date": "2026-10-07T19:11:40-04:00",
+            "subject": "Fwd: Group Class! + Winter Camp❄️",
+            "message_id": "<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>"
+          }
+        ],
+        "text_copy": "staging/weeks/next/sources/email-fwd-winter-camp-2026-10-07.txt"
+      },
+      "updated_at": "2026-11-30T21:38:00-05:00",
+      "ingest_notes": [
+        "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending).",
+        "2026-11-30 9:38 PM ET: Mon Nov 30 club Mailchimp ('Group Class! + Congrats!') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. No new camp graphic in this mail."
+      ],
+      "held_for": "Issue No. 3",
+      "hold_note": "chat: Frank 2026-10-12: skip Winter Camp this week; hold for No. 3.",
+      "moved_from": "staging/weeks/next",
+      "moved_at": "2026-10-12T09:45:00-04:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Ran in No. 7 (bottom of page 1). Camp Dec. 27–31 still upcoming; recurring reminder until camp.",
+      "body_prior": "Elite FC Winter Camp runs Dec. 27–31, 9:30 a.m. to 2 p.m., and it's open to all levels: footwork, technical and tactical drills, strength and conditioning, and games. Call it a tune-up for the second half of the season, or a good excuse to escape visiting relatives for a few hours. The club asks campers to register as soon as possible; contact the club for price and sign-up.",
+      "body_prior_note": "v3 as printed in No. 3 (Oct 19), 68 words. Kept for reference/rollback.",
+      "revision": "v4",
+      "revision_status": "approved for No. 5 at full length (Frank chat 2026-11-02 20:56 ET)",
+      "carried_at": "2026-11-03T15:20:00-05:00",
+      "frank_direction": "full write-up (chat 2026-11-02 20:56 ET)",
+      "short_version": "Winter Camp runs Dec. 27–31, 9:30 a.m. to 2 p.m., open to all levels. Tell the club soon if you're going so they can get a headcount; contact the club for price and sign-up.",
+      "printed_in": 9
+    },
+    {
+      "id": "email-holiday-party-2026-12-11",
+      "kind": "graf",
+      "headline": "Holiday Party: Friday, Dec. 11",
+      "slot_hint": "camp",
+      "suggested_slot": "camp",
+      "body": "This year's Elite FC holiday party will be Friday, Dec. 11. There will be food, drinks and snacks, and everyone is welcome. Please mark your calendars; the club hopes you can join to celebrate everything we have accomplished.",
+      "word_count": 38,
+      "source": "email",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261116151823.8f59fffb3b.49d225ef@mail67.atl91.mcsv.net>",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-16T21:51:00-05:00",
+      "tags": [
+        "club",
+        "event",
+        "holiday-party"
+      ],
+      "vet_notes": "Frank chat t226u 2026-11-16 9:51 PM ET: add the holiday party announcement from the club email. Facts taken only as written: Friday, December 11th; food, drinks and snacks; everyone welcome; mark your calendars; hope you can join to celebrate everything we have accomplished. The email does not give a time, a specific venue, a cost, or an RSVP instruction; those were not invented. The 17 Watchung Ave, Chatham, N.J. line is the newsletter sign-off, not clearly stated as the party location. Same-email class reminders (lessons today/tomorrow, Musketeers 4:30 p.m., Advanced 6:00 p.m.) are for Nov. 16–17 and were not staged as a classes item (classes stay excluded).\n[2026-11-23] No new details (time/venue/RSVP) in any email since Nov. 16. Runs as the same short note if Frank wants it; 2.5 weeks out.",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261116151823.8f59fffb3b.49d225ef@mail67.atl91.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class + HOLIDAY PARTY!",
+          "sent_at": "2026-11-16T15:18:28Z",
+          "sent_at_et": "2026-11-16 10:18 AM ET",
+          "retrieved_at": "2026-11-16T21:53:00-05:00",
+          "note": "Club Mailchimp newsletter, DKIM/DMARC pass, auto-vet allowlist plus Frank t226u."
+        },
+        {
+          "type": "chat",
+          "from": "frank",
+          "at": "2026-11-16T21:51:00-05:00",
+          "note": "t226u: remaining No. 7 content includes the holiday party announcement."
+        }
+      ],
+      "created_at": "2026-11-16T21:56:35-05:00",
+      "updated_at": "2026-11-24T18:05:00-05:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Ran in No. 7 (page 2). Party Fri. Dec. 11 still upcoming; reminder candidate for No. 8. Time, place and RSVP are still not in any vetted source; do not print them until the club or Frank says.",
+      "printed_in": 9
+    },
+    {
+      "id": "web-efc-standing-schedule",
+      "kind": "fact",
+      "headline": "Elite FC weekly class schedule (club website)",
+      "body": "Club website 'Class times and activities' (regular weekly schedule): Mon 4:30–6:00 PM Group Class (Little Musketeers); Tue 6:00–7:30 PM Group Class; Wed 5:00–6:30 PM Group Class (Little Musketeers), 6:30–7:15 PM Footwork Class; Thu 6:00–7:30 PM Group Class; Fri 4:15 PM Mini Musketeers (Ages 5–7), 6:00–10:00 PM Open Bouting; Sat 11:00 AM–12:30 PM Group Class (Little Musketeers), 1:00–2:30 PM Group Class; Sun closed. Private lessons fill the other weekday/Sat. windows.",
+      "schedule_rows": [
+        [
+          "Monday",
+          "3:00 PM–10:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Monday",
+          "4:30 PM–6:00 PM",
+          "Group Class (Little Musketeers)"
+        ],
+        [
+          "Tuesday",
+          "3:00 PM–6:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Tuesday",
+          "6:00 PM–7:30 PM",
+          "Group Class"
+        ],
+        [
+          "Tuesday",
+          "7:30 PM–10:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Wednesday",
+          "3:00 PM–10:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Wednesday",
+          "5:00 PM–6:30 PM",
+          "Group Class (Little Musketeers)"
+        ],
+        [
+          "Wednesday",
+          "6:30 PM–7:15 PM",
+          "Footwork Class"
+        ],
+        [
+          "Thursday",
+          "3:00 PM–6:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Thursday",
+          "6:00 PM–7:30 PM",
+          "Group Class"
+        ],
+        [
+          "Thursday",
+          "7:30 PM–10:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Friday",
+          "3:00 PM–10:00 PM",
+          "Private Lessons"
+        ],
+        [
+          "Friday",
+          "4:15 PM",
+          "Mini Musketeers (Ages 5–7)"
+        ],
+        [
+          "Friday",
+          "6:00 PM–10:00 PM",
+          "Open Bouting"
+        ],
+        [
+          "Saturday",
+          "9:00 AM–11:00 AM",
+          "Private Lessons"
+        ],
+        [
+          "Saturday",
+          "11:00 AM–12:30 PM",
+          "Group Class (Little Musketeers)"
+        ],
+        [
+          "Saturday",
+          "1:00 PM–2:30 PM",
+          "Group Class"
+        ],
+        [
+          "Sunday",
+          "CLOSED",
+          ""
+        ]
+      ],
+      "row_count": 9,
+      "source": "club-website",
+      "from": null,
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "frank",
+      "vetted_at": "2026-10-07T17:18:05-04:00",
+      "vet_notes": "Clark's gather 2026-10-07 17:10 ET at Frank's request (he isn't sure how current the site is). FRESHNESS UNKNOWN: no 'last updated' date on the page; footer '© 2026' only; the served copy's Vercel cache age was ~25 days (since ~Sep 12, 2026) — a cache signal, not a content date. Matches every class time in the Oct 5 + Oct 7 club emails (Mon 4:30, Tue 6:00, Wed 5:00, Wed 6:30 footwork, Thu 6:00). Naming differs: emails say 'Musketeers' / 'Advanced Group Class'; site says 'Group Class (Little Musketeers)' / 'Group Class'. Site conflict: Location & Hours page lists Mon–Fri 3:00–9:00 PM and Sat 8:30 AM–3:00 PM, but this schedule runs private lessons to 10:00 PM weekdays and starts Sat at 9:00 AM. Location page also says 'Contact us for the most up-to-date class times.' | Frank chat 2026-10-07T17:32: Friday Mini Musketeers moved to 4:15 PM (likely permanent; website not updated). End time not confirmed — print start time only unless Frank confirms.\n[2026-11-23] Website re-checked; no schedule change vs the club emails. Not proposed (Thanksgiving closure is the only change this week).\n[2026-11-24] Mon Nov 23 club Mailchimp: all lessons Mon+Tue; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. Matches standing schedule; no change.",
+      "provenance": [
+        {
+          "type": "url",
+          "url": "https://www.elitefencersclub.com/programs",
+          "retrieved_at": "2026-10-07T17:15:00-04:00",
+          "note": "'Class times and activities' table — regular weekly schedule"
+        },
+        {
+          "type": "url",
+          "url": "https://www.elitefencersclub.com/location-hours",
+          "retrieved_at": "2026-10-07T17:15:00-04:00",
+          "note": "Operating hours Mon–Fri 3–9 PM, Sat 8:30–3, Sun closed; 'contact us for the most up-to-date class times'"
+        },
+        {
+          "type": "url",
+          "url": "https://www.elitefencersclub.com/",
+          "retrieved_at": "2026-10-07T17:15:00-04:00",
+          "note": "Homepage — no schedule"
+        },
+        {
+          "type": "chat",
+          "note": "Frank: Mini Musketeers Fridays moved to 4:15 PM; website outdated",
+          "retrieved_at": "2026-10-07T17:32:59-04:00"
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261019164521.c57d267f1a.f5dcd7cc@mail150.atl241.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class!",
+          "received_at": "2026-10-19T12:45:27-04:00",
+          "retrieved_at": "2026-10-20T07:53:00-04:00",
+          "vetted_by": "auto-mailchimp",
+          "note": "Club Mailchimp (Mon Oct 19): all lessons Mon+Tue; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. Matches standing schedule; no change."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261106163453.e6c2663881.4c4d9edd@mail150.atl241.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class! + Intermediate Class",
+          "received_at": "2026-11-06T11:34:57-05:00",
+          "retrieved_at": "2026-11-09T08:00:28-05:00",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Fri Nov 6 Mailchimp: Mini-Musketeers 4:15 PM; first Intermediate Group Class 5:00–6:30 PM; Open Bouting 6:30 PM (confirms Frank's start time, not the website's 6:00). Sat: Musketeers 11:00 AM, Advanced Group Class 1:00 PM. Link to Medeo YC #5 registrations. Intermediate class already printed in No. 5; no new item staged. Logo-only image, no media extract."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261109154432.3a5cf54b51.9ab47f98@mail150.atl241.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class + Congrats!🏆",
+          "received_at": "2026-11-09T10:44:37-05:00",
+          "retrieved_at": "2026-11-10T07:56:00-05:00",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Mon Nov 9 Mailchimp: all lessons Mon+Tue; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. Matches standing schedule; no change. Same email carried NYFA + FC Open congrats (see email-mailchimp-congrats-2026-11-09)."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261111152811.ff4407af0c.d362666d@mail150.atl241.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class + Footwork Class",
+          "received_at": "2026-11-11T10:28:15-05:00",
+          "retrieved_at": "2026-11-12T07:58:00-05:00",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Wed Nov 11 Mailchimp (10:28 AM ET, after Wednesday's morning pass): all lessons Wed+Thu; Musketeers Group Class Wed 5:00 PM; Footwork Class Wed 6:30 PM; Advanced Group Class Thu 6:00 PM. Matches standing schedule; no change. Club logo only (500x500 Elite FC shield, June 2025 asset) — no media extract. Wed class times are past by this Thu morning ingest; Thu Advanced Group Class is same-day."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261113152341.3134d0ce47.6a4f6249@mail67.atl91.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class + Intermediate Class!",
+          "received_at": "2026-11-13T10:23:45-05:00",
+          "retrieved_at": "2026-11-16T08:25:00-05:00",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Fri Nov 13 Mailchimp (10:23 AM ET, after Friday's morning pass): all lessons Friday and Saturday; Mini-Musketeers Group Class Fri 4:15 PM; Intermediate Group Class Fri 5:00 PM (end time not restated; Nov 6 email and No. 5 copy had 5:00–6:30 PM); Sat Musketeers Group Class 11:00 AM; Advanced Group Class 1:00 PM. Matches standing schedule / known Intermediate class; no change. Club logo only (mcusercontent Elite FC shield) — no media extract. The Friday/Saturday classes named in the email were already past by this Monday ingest."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261118151855.efb75cc150.fcc8d4bf@mail150.atl241.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class + Winter Camp!",
+          "received_at": "2026-11-18T10:18:58-05:00",
+          "retrieved_at": "2026-11-19T07:58:00-05:00",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Wed Nov 18 Mailchimp (10:19 AM ET, after Wednesday's morning pass): all lessons Wed+Thu; Musketeers Group Class Wed 5:00 PM; Footwork Class Wed 6:30 PM; Advanced Group Class Thu 6:00 PM. Matches standing schedule; no change. Club logo only (500x500 JPEG) plus the already-staged Winter Camp schedule graphic — no new media extract. Wed class times are past by this Thu morning ingest; Thu Advanced Group Class is same-day."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261120144523.e61dc5891b.1df7525f@mail67.atl91.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class! + Thanksgiving Schedule",
+          "received_at": "2026-11-20T09:45:32-05:00",
+          "retrieved_at": "2026-11-23T07:56:00-05:00",
+          "url": "https://mailchi.mp/f219da2cef90/group-class-thanksgiving-schedule?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Fri Nov 20 Mailchimp (lessons Fri+Sat Nov 20-21): Mini-Musketeers 4:15 PM; Intermediate Group Class 5:00 PM; Sat Musketeers 11:00 AM; Advanced Group Class 1:00 PM. Matches standing schedule and the known Friday Intermediate class (first noted Nov 6). Thanksgiving closure staged separately as email-thanksgiving-schedule-2026-11-20. Logo only, no media extract."
+        },
+        {
+          "type": "url",
+          "url": "https://www.elitefencersclub.com/programs",
+          "retrieved_at": "2026-11-23T09:09:00-05:00",
+          "note": "Monday full pass: table unchanged vs Oct. 7 except it now lists Friday Mini Musketeers (Ages 5–7) 4:00–4:45 PM; Frank (Oct. 7) and the Nov. 20 club email say 4:15 PM. Website stays secondary; print 4:15 if a classes line ever runs."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261123145655.18853f37af.71934335@mail67.atl91.mcsv.net>",
+          "from": "elitefencersclub@111617670.mailchimpapp.com",
+          "subject": "Group Class! + Thanksgiving",
+          "received_at": "2026-11-23T09:56:58-05:00",
+          "retrieved_at": "2026-11-24T08:01:14-05:00",
+          "url": "https://mailchi.mp/be0b7ca989d6/group-class-thanksgiving?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Club Mailchimp (Mon Nov 23): all lessons Mon+Tue; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. Matches standing schedule; no change."
+        }
+      ],
+      "suggested_slot": "club-events",
+      "slot_hint": "club-events",
+      "tags": [
+        "club",
+        "schedule",
+        "standing",
+        "website",
+        "freshness-unknown"
+      ],
+      "created_at": "2026-10-07T17:15:00-04:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carried_at": "2026-11-03T15:20:00-05:00",
+      "carry_note": "Standing club schedule reference; still held (classes table out).",
+      "budget_note": "Excluded from No. 3 by Frank's budget submission 2026-10-18 09:13 ET.",
+      "updated_at": "2026-11-24T18:05:00-05:00"
+    },
+    {
+      "id": "history-photo-10-timea-nagy",
+      "kind": "photo_feature",
+      "section": "Photo from History",
+      "headline": "Photo from History: 2000–2004 — Back-to-back in Sydney and Athens",
+      "body": "Tímea Nagy met Laura Flessel at two decisive stages of her Olympic career. In Sydney in 2000, she edged the reigning champion 15–14 in the semifinal before beating Switzerland’s Gianna Hablützel-Bürki 15–11 for gold. Four years later, Nagy and Flessel faced each other in the Athens final; Nagy won 15–10 to retain the individual epee title. The Hungarian announced her retirement after Athens, then changed her mind and won the 2006 individual world championship. Her eventual retirement came in 2010. The photograph is a later portrait, taken at the women’s team epee award ceremony at the 2013 World Championships in Budapest.",
+      "caption": "Hungary’s Tímea Nagy won Olympic individual epee gold in Sydney in 2000 and defended her title in Athens in 2004. After reversing a retirement announcement, she became individual world champion in 2006. This portrait comes from a 2013 ceremony in Budapest.",
+      "credit": "Photo: © Marie-Lan Nguyen / Wikimedia Commons, “Award ceremony EFS-EQ 2013 Fencing WCH t215801.jpg”, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Source: https://commons.wikimedia.org/wiki/File:Award_ceremony_EFS-EQ_2013_Fencing_WCH_t215801.jpg. No changes.",
+      "alt_text": "Tímea Nagy in a pale yellow dress and long dark necklace, shown in three-quarter profile against a black background.",
+      "source": "history-photos",
+      "pile_entry": "staging/history-photos/10-timea-nagy.md",
+      "target_week": "next",
+      "vetted": false,
+      "vet_notes": "Cross-issue history pile, unvetted. Follows No. 5's Flessel (she lost to Nagy in 2000 semi and 2004 final). Cautions: non-action 2013 portrait; 2006 = individual world title; if cropped/grayscaled, change credit closing clause per CC BY 3.0. Women's epee at Dakar YOG is Nov 10.",
+      "slot_hint": "photo_history",
+      "word_count": 142,
+      "created_at": "2026-11-09T09:20:00-05:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Still held (Photo from History 10, Tímea Nagy).",
+      "updated_at": "2026-11-24T18:05:00-05:00"
+    },
+    {
+      "id": "desk-deadlines-2026-10-18",
+      "kind": "fact",
+      "headline": "Deadlines box: No. 9",
+      "body": "Deadlines for No. 9 (week of Nov. 30). USA Fencing fee deadlines are 11:59 p.m. Pacific. Fairfax regular fees ended Nov. 30 (past by publish day; dropped).",
+      "rows": [
+        [
+          "Dec. 10",
+          "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): late registration closes"
+        ],
+        [
+          "Jan. 6",
+          "March NAC (Atlantic City, Mar. 5–8): last day of regular fees; late fees triple"
+        ],
+        [
+          "Jan. 7",
+          "Junior Olympics: online (late-fee) registration ends"
+        ],
+        [
+          "Jan. 8",
+          "N.J. high school: independent fencers' entries close"
+        ]
+      ],
+      "row_count": 4,
+      "source": "usafencing+njsiaa",
+      "target_week": "next",
+      "slot_hint": "deadlines",
+      "facts": [
+        {
+          "claim": "Morris Cup late fees Oct 6–22, 11:59 PM PT; no online registration from Oct 23",
+          "source": "USA Fencing tournament 12095 via fencing-api cache (fetched 2026-10-18 6:01 AM ET)",
+          "status": "verified (USA Fencing page text)"
+        },
+        {
+          "claim": "Ultimate Cup late registration Oct 20–29; no online registration from Oct 30",
+          "source": "USA Fencing tournament 12158 via fencing-api live 2026-10-18 8:33 AM ET",
+          "status": "verified (structured fee periods; page fee text garbled)"
+        },
+        {
+          "claim": "Ultimate Cup regular fee through Oct 19",
+          "source": "same",
+          "status": "DROPPED: expires on issue day; page fee text contradicts (says Oct 12)"
+        },
+        {
+          "claim": "Cobra Challenge SYC/RCC, Meadowlands Expo Center, Secaucus NJ, Nov 27–29; Entry Deadline Nov 1 11:59pm PT; Late Entry Deadline Nov 7 11:59pm PT; waitlists in use",
+          "source": "https://member.usafencing.org/details/tournaments/12119 (retrieved 2026-10-18 08:42 ET)",
+          "status": "verified-usafencing; AskFRED shows prereg_close Nov 2 (minor mismatch, USA Fencing wins)"
+        },
+        {
+          "claim": "2027 Junior Olympics & January NAC, Jan 8–11, 2027, Oklahoma City; regular fee deadline Nov 11, 2026",
+          "source": "https://www.usafencing.org/2027-junior-olympics-january-nac (retrieved 2026-10-18 08:40 ET)",
+          "status": "verified-usafencing"
+        },
+        {
+          "claim": "NJSIAA independent entries close 01/08/2027",
+          "source": "https://www.njsiaa.org/sports/fencing (retrieved 2026-10-18 08:38 ET)",
+          "status": "verified-njsiaa"
+        },
+        {
+          "claim": "Ultimate Cup late registration Oct 20-29; no online registration from Oct 30",
+          "source": "USA Fencing tournament 12158 via fencing-api live 2026-10-19 9:05 AM ET (fee_periods + fees_text)",
+          "status": "re-verified"
+        },
+        {
+          "claim": "Cobra Challenge open registration Jun 10-Nov 1; late Nov 2-7",
+          "source": "USA Fencing tournament 12119 via fencing-api cache fetched 2026-10-19 9:06 AM ET (fee_periods)",
+          "status": "re-verified"
+        },
+        {
+          "claim": "Medeo YC #5 AskFRED prereg closes 2026-11-07",
+          "source": "scripts/askfred.py tournaments --start-date-gteq 2026-10-26 (2026-10-19 9:04 AM ET)",
+          "status": "verified-askfred"
+        },
+        {
+          "claim": "Z1 RYC/RJCC Dec 12–13 Newtown CT: regular fees until Mon Nov 23 11:59 PM PT; triple late fees Nov 24–Dec 10; no online registration from Dec 11",
+          "source": "fencingapi live /v1/usfa/tournaments/12141 (fees_text + fee_periods) 2026-11-16 8:57 AM ET",
+          "status": "verified-usafencing"
+        },
+        {
+          "claim": "Fairfax Challenge ROC/RJCC/RYC Dec 18–20 Fredericksburg VA: regular fees until Mon Nov 30 11:59 PM PT; triple late fees Dec 1–16; no online registration from Dec 17",
+          "source": "fencingapi live /v1/usfa/tournaments/12154 2026-11-16 8:57 AM ET",
+          "status": "verified-usafencing"
+        },
+        {
+          "claim": "Junior Olympics + January NAC (12330): Late Registration period Nov 12, 2026–Jan 7, 2027",
+          "source": "fencingapi live /v1/usfa/tournaments/12330 fee_periods 2026-11-16 8:57 AM ET (fees_text empty)",
+          "status": "verified-usafencing (structured fee periods)"
+        },
+        {
+          "claim": "NJFA Div 3 & Y8-Y14 Epee Dec 1 prereg_close 2026-11-30",
+          "source": "AskFRED API tournament 18470ab3 (2026-11-16 8:56 AM ET)",
+          "status": "verified-askfred"
+        },
+        {
+          "claim": "Z1 RYC/RJCC fee periods: Open Jun 30–Nov 23, 2026; Late Nov 24–Dec 10, 2026",
+          "source": "USA Fencing tournament 12141 via fencing-api cache (fetched 2026-11-16 8:57 AM ET), re-read 2026-11-23 9:05 AM ET",
+          "status": "verified (structured fee periods)"
+        },
+        {
+          "claim": "Fairfax Challenge fee periods: Open Jul 27–Nov 30, 2026; Late Dec 1–16, 2026. Elite FC: 14 entries / 6 club members on FencingTracker registrations (Nov 23, 9:01 AM ET; was 7/4 on Nov 16)",
+          "source": "USA Fencing tournament 12154 via fencing-api cache (fetched 2026-11-16) + https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "status": "verified (fee periods); counts scraped"
+        },
+        {
+          "claim": "March NAC regular fee deadline Jan. 6, 2027; late fees $675/$960/$1,245 vs regular $225/$320/$415",
+          "source": "https://www.usafencing.org/2027-march-nac (retrieved 2026-11-23 ~9:05 AM ET)",
+          "status": "verified-usafencing"
+        },
+        {
+          "claim": "Junior Olympics + January NAC fee periods: Open Oct 15–Nov 11, 2026; Late Nov 12, 2026–Jan 7, 2027",
+          "source": "USA Fencing tournament 12330 via fencing-api cache, re-read 2026-11-23",
+          "status": "verified"
+        },
+        {
+          "claim": "Z1 late fees (triple) Nov 24-Dec 10, 2026 11:59 PM PT; Late Entry Deadline Dec 10",
+          "source": "https://member.usafencing.org/details/tournaments/12141 (direct fetch 2026-11-30 9:00 AM ET)",
+          "status": "re-verified-usafencing"
+        }
+      ],
+      "provenance": [
+        {
+          "type": "url",
+          "url": "https://member.usafencing.org/details/tournaments/12119",
+          "retrieved_at": "2026-10-18T08:42:00-04:00"
+        },
+        {
+          "type": "url",
+          "url": "https://www.usafencing.org/2027-junior-olympics-january-nac",
+          "retrieved_at": "2026-10-18T08:40:00-04:00"
+        },
+        {
+          "type": "url",
+          "url": "https://www.njsiaa.org/sports/fencing",
+          "retrieved_at": "2026-10-18T08:38:00-04:00"
+        },
+        {
+          "type": "api",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12095/entries (cached) + /v1/usfa/tournaments/12158/entries?live=true",
+          "fetched_at": "2026-10-18T12:33:15Z"
+        },
+        {
+          "type": "api",
+          "source": "askfred",
+          "endpoint": "scripts/askfred.py tournaments --start-date-gteq 2026-10-16",
+          "retrieved_at": "2026-10-18T08:31:00-04:00"
+        },
+        {
+          "type": "api",
+          "source": "askfred",
+          "endpoint": "scripts/askfred.py tournaments (Chatham 75mi epee)",
+          "retrieved_at": "2026-11-09T09:00:00-05:00",
+          "note": "Monday full pass No. 6: Bernards HS Winter Fencing Senior Open Fundraiser Dec 19 (close Dec 18) new; NJFA Div 3/Y8–Y14 Nov 10 (close Nov 9), Dec 1, Dec 8, Dec 29."
+        }
+      ],
+      "vetted": true,
+      "vetted_by": "frank (voice 2026-10-18: refresh Deadlines box from USA Fencing/AskFRED)",
+      "vetted_at": "2026-10-18T08:45:00-04:00",
+      "vet_notes": "Clark's build 2026-10-18 from official pages only. Morris/Ultimate late closes carry over from No. 2 (still valid). Medeo prereg closes (Oct 24 / Nov 7) left off: the Medeo line is on the board.\n[2026-11-10 4:21 PM ET] Rows for print: Nov. 11 JO regular-fee (publish day) and Jan. 8 NJSIAA independent entries. Winter Camp ASAP line dropped because Frank excluded the camp slot.\n[2026-11-16 Monday full pass] Rows rebuilt for No. 7: Nov. 11 JO row dropped (past); Z1 (7 Elite FC fencers entered) and Fairfax (4) regular-fee ends added; NJFA Dec. 1 prereg close; JO late registration end; Jan. 8 NJ HS kept. Bernards HS (Dec. 19) still unvetted, left off.\n[2026-11-16 3:25 PM ET] Frank budget submission: standing rule — do not recommend any NJFA tournaments for the time being (unreliable organizers; padded signups; turnout often 1–2; they push their class afterwards). Dropped the Nov. 30 NJFA Dec. 1 preregistration row from this Deadlines box. Provenance: Frank budget submission 2026-11-16.\n[2026-11-23 Monday full pass] Rows rebuilt for No. 8: Z1 Nov. 23 regular-fee row dropped (passes before a Tuesday paper) and replaced by its Dec. 10 late-registration close; March NAC Jan. 6 regular-fee deadline added (ties to the March NAC feature); Fairfax Nov. 30 kept (now 14 entries / 6 Elite FC fencers); JO Jan. 7 and NJ HS Jan. 8 kept. NJFA rows stay out (hold). Artdu Dec. 6 (prereg closes Dec. 4; 0 Elite FC entries) and Bernards HS Dec. 19 (unvetted) left off. Capitol Clash (Jan. 16–18, 13 entries / 8 fencers) fee dates not checked this pass (no USA Fencing id on file).\n[2026-11-30 Monday full pass] Fairfax Nov. 30 row dropped (past by a Tue. Dec. 1 paper). Z1 Dec. 10 re-verified on the USA Fencing page. Capitol Clash (Jan. 16-18) fee dates still unchecked (no USA Fencing id on file; fencing-api has no search). NJFA dates left off (hold).",
+      "tags": [
+        "deadlines",
+        "desk-built"
+      ],
+      "created_at": "2026-10-18T08:45:00-04:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Ran in No. 7. Clark refreshes the Deadlines box each issue; drop passed dates (Nov. 23 Z1 RYC row passes around No. 8's publish day). Add the March NAC regular-fee deadline (Jan. 6) if the feature runs.",
+      "dropped_for_no4": [
+        "Morris Cup late entry (Oct 22) — passes before No. 4 publishes"
+      ],
+      "updated_at": "2026-11-30T09:01:00-05:00",
+      "carried_at": "2026-11-03T15:20:00-05:00",
+      "printed_in": 9
+    },
+    {
+      "id": "desk-epee-on-screen-2026-10-18",
+      "kind": "fact",
+      "headline": "Epee on Screen: No. 9",
+      "body": "Epee on Screen for No. 9, from the FIE competitions calendar (rendered 2026-11-30 ~9:00 AM ET). Novi Sad row dropped (past). The Dec. 3–6 senior epee World Cup is listed in TASHKENT, not Vancouver as carried since the Oct. 18/19 checks (and printed in Nos. 4 and 6); FIE news 1814 (Nov. 27) also places a December World Cup in Tashkent. Watch-on badge (FencingTV) only on Tashkent.",
+      "rows": [
+        [
+          "Dec. 3–6",
+          "Senior World Cup, men and women (Tashkent, Uzbekistan)",
+          "FencingTV"
+        ],
+        [
+          "Dec. 11–13",
+          "Junior/Cadet men's World Cup (Xiongan, China)",
+          "No stream listed"
+        ],
+        [
+          "Dec. 18–20",
+          "Junior/Cadet women's World Cup (Budapest)",
+          "No stream listed"
+        ]
+      ],
+      "row_count": 3,
+      "source": "fie",
+      "target_week": "next",
+      "slot_hint": "tv",
+      "provenance": [
+        {
+          "type": "web",
+          "url": "https://fie.org/calendar",
+          "retrieved_at": "2026-10-18T08:41:00-04:00",
+          "note": "fie.org public JSON /api/fie/tournaments + /tournaments/{117,118,124,125,129}: epee events + isStreamed flag (true = FencingTV). No start times or prices listed, so none print."
+        },
+        {
+          "type": "web",
+          "url": "https://fie.org/calendar",
+          "retrieved_at": "2026-10-19T09:15:00-04:00",
+          "note": "fie.org public JSON /api/fie/tournaments (weapons E) + /tournaments/{118,126}: Manama 118 Nov 5-8 J/C isStreamed false; Novi Sad 126 (SRB) Nov 26-29 J/C epee isStreamed false; Berne 124 / Wuxi 125 / Vancouver 129 isStreamed true. San José (117, Oct 22-25) dropped: over before No. 4."
+        },
+        {
+          "type": "x",
+          "source": "@FIE_fencing",
+          "retrieved_at": "2026-11-02T09:05:00-05:00",
+          "note": "Dakar 2026 YOG: fencing Nov 8–13 at Dakar Expo Centre (FIE's own posts, tier A)."
+        },
+        {
+          "type": "x",
+          "source": "@FIE_fencing",
+          "url": "https://x.com/FIE_fencing/status/2119072078649311441",
+          "posted_at": "2026-11-07T14:18:48Z",
+          "posted_at_et": "2026-11-07 9:18 AM ET",
+          "retrieved_at": "2026-11-09T09:05:00-05:00",
+          "note": "Tier A, own event: Dakar YOG fencing schedule — Nov 8 WF, Nov 9 MF, Nov 10 WE, Nov 11 ME, Nov 12 WS, Nov 13 MS; watch live (FIE). Nov 5 post (2118304391279071535) also names the FIE Fencing Channel on YouTube."
+        },
+        {
+          "type": "web",
+          "url": "https://fie.org/tournaments/2027/129",
+          "retrieved_at": "2026-11-09T09:10:00-05:00",
+          "note": "Vancouver World Cup 2026: Dec 3–6, Vancouver CAN, senior men's and women's individual + team epee, 'Watch on fencingtv.com'."
+        },
+        {
+          "type": "web",
+          "source": "fie",
+          "url": "https://fie.org/competitions",
+          "retrieved_at": "2026-11-30T09:00:00-05:00",
+          "method": "headless Chrome render"
+        }
+      ],
+      "vetted": true,
+      "vetted_by": "frank (voice 2026-10-18: fresh 3–5 rows from FIE calendar/FencingTV)",
+      "vetted_at": "2026-10-18T08:45:00-04:00",
+      "vet_notes": "Rows 1 and 3 also ran in No. 2's box (still upcoming); rows 2 and 4 are new. Drop 1 and 3 if you want only new rows. | No. 4 refresh 2026-10-19: San José dropped (past), Novi Sad added (new). Rows 1, 2 and 4 were in the cut No. 3 box (never printed).\n[2026-11-10 4:21 PM ET] Nov. 10 women’s YOG epee dropped (past by a Wednesday paper). Men’s epee Nov. 11 kept.\n[2026-11-16] Past rows dropped; 2 rows left. FIE calendar re-check failed this pass (non-JSON), so no new rows.\n[2026-11-23] Both rows still upcoming (Nov. 26–29 Novi Sad junior/cadet; Dec. 3–6 Vancouver senior). FIE calendar not re-fetched (endpoint failed last week; fie.org/news only). FIE ComEx (Nov. 20, fie.org/news/1808) moved the 2027 Junior & Cadet World Championships to Erzurum, Türkiye, Apr. 1–9, 2027 — not a screen row yet.\n[2026-11-30 Monday full pass] FIE calendar rendered with headless Chrome: Dec 3-6 Tashkent World Cup (senior, men+women, individual+team, epee; WATCH ON); Dec 11-13 Xiongan World Cup (junior/cadet men's epee); Dec 18-20 Budapest World Cup (junior/cadet women's epee). Vancouver no longer appears. CORRECTION QUESTION for Frank: Nos. 4 and 6 printed Vancouver for Dec. 3-6.",
+      "tags": [
+        "tv",
+        "desk-built"
+      ],
+      "created_at": "2026-10-18T08:45:00-04:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Not printed in No. 7. Clark refreshes rows for No. 8's week.",
+      "updated_at": "2026-11-30T09:01:00-05:00",
+      "carried_at": "2026-11-03T15:20:00-05:00",
+      "printed_in": 9
+    },
+    {
+      "id": "askfred-bernards-hs-senior-open-2026-12-19",
+      "kind": "fact",
+      "headline": "Bernards HS Winter Fencing Senior Open Fundraiser (Dec. 19)",
+      "body": "New on AskFRED: Bernards HS Winter Fencing Senior Open Fundraiser, Sat Dec 19, 2026; registration closes Dec 18. No Elite FC entries known.",
+      "source": "askfred",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "deadlines",
+      "word_count": 20,
+      "vet_notes": "AskFRED listing (unvetted). Candidate for Deadlines / a future Nearby Tournaments board.",
+      "provenance": [
+        {
+          "type": "api",
+          "source": "askfred",
+          "url": "https://www.askfred.net/tournaments/95c6a64d-63e1-4c04-91ae-166907b784ff",
+          "retrieved_at": "2026-11-09T09:00:00-05:00"
+        }
+      ],
+      "created_at": "2026-11-09T09:20:00-05:00",
+      "carried_from": "staging/weeks/2026-11-24",
+      "carry_note": "Unvetted AskFRED listing; Dec. 19 still upcoming.",
+      "updated_at": "2026-11-24T18:05:00-05:00"
+    },
+    {
+      "id": "ft-efc-on-the-road-dec-sjcc-2026-11-23",
+      "kind": "signup",
+      "board": "On the Road",
+      "headline": "On the Road — December SJCC (Milwaukee, Dec. 4–6)",
+      "body": "December SJCC, Baird Center, Milwaukee, Wis., Dec. 4–6 (FencingTracker registrations, Nov. 30, 8:54 a.m. ET; all approved): Nico Ng, Cadet Men, Fri. Dec. 4; Amina Gore and Anayaa Sheth, Junior Women, and Nico Ng, Junior Men, Sat. Dec. 5; Amina Gore and Anayaa Sheth, Cadet Women, Sun. Dec. 6. 6 entries / 3 fencers. Names in roster form (FT 'Sheth, Anayaà' -> Anayaa Sheth).",
+      "rows": [
+        [
+          "Fri. Dec. 4",
+          "Cadet Men",
+          "Nico Ng"
+        ],
+        [
+          "Sat. Dec. 5",
+          "Junior Women",
+          "Amina Gore, Anayaa Sheth"
+        ],
+        [
+          "Sat. Dec. 5",
+          "Junior Men",
+          "Nico Ng"
+        ],
+        [
+          "Sun. Dec. 6",
+          "Cadet Women",
+          "Amina Gore, Anayaa Sheth"
+        ]
+      ],
+      "row_count": 4,
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "signup",
+      "suggested_slot": "on-the-road",
+      "tags": [
+        "club",
+        "travel",
+        "registrations",
+        "national"
+      ],
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "retrieved_at": "2026-11-23T09:01:56-05:00",
+          "note": "December SJCC: 5 active entries from 3 club members, all Approved."
+        },
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "retrieved_at": "2026-11-30T08:54:00-05:00",
+          "note": "6 active entries / 3 club members"
+        }
+      ],
+      "vet_notes": "Monday full pass 2026-11-23. Scraped registrations (unvetted rule). The same three names were listed as 'next travel' in the vetted November NAC item (official USA Fencing entries, Nov. 16); event days are new from FencingTracker. Replaces the November NAC table in On the Road (that event is over).\n[2026-11-30 Monday full pass] FencingTracker registrations now 6 entries / 3 fencers (was 5/3): NEW Anayaa Sheth, Junior Women, Sat. Dec. 5 (scraped; the rest Frank vetted Nov. 24). Flag the new row on the slip.",
+      "created_at": "2026-11-23T09:12:00-05:00",
+      "updated_at": "2026-11-30T09:01:00-05:00",
+      "vetted_at": "2026-11-24T15:39:59-05:00",
+      "vetted_by": "frank",
+      "carried_from": "staging/weeks/2026-11-24",
+      "printed_in": 9
+    },
+    {
+      "id": "ft-efc-march-nac-registrations-2026-11-23",
+      "kind": "fact",
+      "headline": "March NAC: 6 Elite FC fencers entered (9 entries)",
+      "body": "FencingTracker registrations (Nov. 30, 8:54 a.m. ET): March NAC, Atlantic City Convention Center, 9 active entries from 6 club members, all approved: Noah Gore, Youth 14 Men (Fri. Mar. 5) and Division II Men (Sat. Mar. 6); Remy Ng, Youth 14 Men (Fri. Mar. 5) and Youth 12 Men (Sun. Mar. 7); Ash Shah-Mirani, Youth 14 Men (Fri. Mar. 5); Caden Wu, Division II Men (Sat. Mar. 6); Christina Jiang, Youth 12 Women (Sat. Mar. 6); Mila Siu, Youth 12 Women (Sat. Mar. 6) and Youth 14 Women (Sun. Mar. 7).",
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "lead",
+      "suggested_slot": "lead",
+      "related_item": "desk-march-nac-feature-2026-11-23",
+      "tags": [
+        "club",
+        "registrations",
+        "national",
+        "march-nac"
+      ],
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+          "retrieved_at": "2026-11-23T09:01:56-05:00"
+        }
+      ],
+      "vet_notes": "Scraped registrations: unvetted until Frank confirms. Used as the 'already entered' line in the March NAC feature draft. Names via roster (WU, Caden -> Caden Wu). USA Fencing per-day schedule is not posted yet; the days come from FencingTracker's entry rows.\n[2026-11-30 Monday full pass] Up from 6 entries / 4 fencers to 9 / 6: NEW Remy Ng (Y14 Men Fri. Mar. 5; Y12 Men Sun. Mar. 7) and Ash Shah-Mirani (Y14 Men Fri. Mar. 5), scraped, not yet vetted. The No. 8 feature printed the earlier four.",
+      "created_at": "2026-11-23T09:12:00-05:00",
+      "updated_at": "2026-11-30T09:01:00-05:00",
+      "vetted_at": "2026-11-24T15:39:59-05:00",
+      "vetted_by": "frank",
+      "carried_from": "staging/weeks/2026-11-24",
+      "printed_in": 9
+    },
+    {
+      "id": "ft-novi-sad-jc-wc-milinkovic-2026-11-26",
+      "kind": "result",
+      "headline": "Maksim Milinkovic at the Novi Sad Junior/Cadet World Cup",
+      "body": "FencingTracker club page (Nov. 30, 7:53 a.m. ET) lists two new Elite FC results that were not on the Nov. 27 daily pass: Milinkovic, Maksim (Elite Fencers Club) 83rd in Cadet Men's Epee (CDTME) at the Non-Designated FIE Cadet World Cup (individual), Nov. 26, 2026, and 304th in Junior Men's Epee (JNRME) at the Designated FIE Junior World Cup — Indiv & Team, Men's Epee — Novi Sad, Nov. 27, 2026; no rating earned on either. The cadet heading on FencingTracker does not name the city; this is the Novi Sad junior/cadet World Cup weekend already on the Epee on Screen row (Nov. 26–29). Print as Maksim Milinkovic (roster). Field sizes are not on the club page; fencing-api cache had no club-results rows since Nov. 26. Unvetted. These places do not meet the print bar (FIE/international = national+: top 32) and should stay out of article copy unless Frank explicitly clears a place for print.",
+      "source": "web",
+      "from": "FencingTracker club page",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "international",
+        "fie",
+        "novi-sad"
+      ],
+      "facts": [
+        {
+          "claim": "Milinkovic, Maksim (Elite Fencers Club) 83rd, Cadet Men's Epee (CDTME), Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov. 26, 2026; no rating earned listed. FencingTracker heading does not name the city; treated as the Novi Sad junior/cadet World Cup weekend.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
+        },
+        {
+          "claim": "Milinkovic, Maksim (Elite Fencers Club) 304th, Junior Men's Epee (JNRME), Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov. 27, 2026; no rating earned listed.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-11-30 7:53 AM ET. Field size not on the club page. Misses the FIE/international top-32 print bar."
+        },
+        {
+          "claim": "fencing-api cached club-results since 2026-11-26 for club 'Elite Fencers Club' returned HTTP 200, source=cache, items empty (nothing cached for these World Cup results yet).",
+          "source": "fencingapi cached club-results --since 2026-11-26 --club 'Elite Fencers Club', called 2026-11-30 7:54 AM ET",
+          "status": "no API-vs-FT disagreement to flag (API had no rows). No live scrape on this daily pass; Monday full pass can fetch field sizes."
+        }
+      ],
+      "print_hint": "Do not print. Cadet 83rd and Junior 304th miss the FIE/international (national+) top-32 bar; no rating earned; no medal or qualification listed. Field sizes not confirmed on this daily pass (club page only). Staging facts for the pile only — not a strong result, no ping.",
+      "vet_notes": "Daily FT quick look 2026-11-30 (first weekday pass since Friday 11/27). New since Friday: these two Maksim Milinkovic World Cup places. Staged unvetted with provenance. Results bar: do not put either place in article copy, captions, notes, or deadlines unless Frank explicitly clears a place for print. Epee on Screen still carries the Nov. 26–29 Novi Sad row; the event window is now past — leave that vetted item alone on this daily pass; Monday full pass can drop the row.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-11-30T07:53:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Two new tournaments at the top of the club page vs the 2026-11-27 pass. (1) Non-Designated FIE Cadet World Cup - Indiv, Men's Epee, Nov 26, 2026, 1 result: Milinkovic, Maksim, Cadet Men's Epee (CDTME), 83rd, rating earned '-', date 2026-11-26; heading has no city. (2) Designated FIE Junior World Cup - Indiv & Team, Men's Epee - Novi Sad, Nov 27, 2026, 1 result: Milinkovic, Maksim, Junior Men's Epee (JNRME), 304th, rating earned '-', date 2026-11-27. Next tournament still Freehold Fencing - November Youth Foil & Epee (Nov 22), unchanged."
+        },
+        {
+          "type": "fencingapi",
+          "source": "fencingapi",
+          "endpoint": "club-results --since 2026-11-26 --club 'Elite Fencers Club' (cached)",
+          "fetched_at": "2026-11-30T12:54:00Z",
+          "fetched_at_et": "2026-11-30 7:54 AM ET",
+          "note": "HTTP 200, source=cache, items empty, stale=false. These World Cup results are not in the cache yet. No live scrape on the daily pass."
+        }
+      ],
+      "created_at": "2026-11-30T07:53:00-05:00",
+      "updated_at": "2026-11-30T07:53:00-05:00",
+      "word_count": 155
+    },
+    {
+      "id": "fencingapi-cobra-results-2026-11-29",
+      "kind": "result",
+      "headline": "Cobra Challenge results: Mila Siu bronze in Y12 Women; five more top-32 finishes",
+      "body": "Official USA Fencing results (final), Cobra Challenge SYC/RCC, Meadowlands Expo Center, Secaucus, N.J., Nov. 27–29, 2026. Print-eligible Elite FC finishes: Mila Siu 3rd of 102 in Youth 12 Women (Sat. Nov. 28) and 14th of 129 in Youth 14 Women (Sun. Nov. 29); Stella Kuo 17th of 129 in Youth 14 Women; Christina Jiang 23rd and Penny Young 26th of 102 in Youth 12 Women; Joshua Jeong 10th of 43 in Youth 10 Men (Fri. Nov. 27). 15 Elite FC fencers / 25 results across 7 epee events. Ratings earned: not known yet (FencingTracker has not posted Cobra; USA Fencing results list current ratings only).",
+      "source": "fencingapi",
+      "from": "USA Fencing results via fencing-api (live) + direct USA Fencing tournament page",
+      "url": "https://member.usafencing.org/details/tournaments/12119",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "syc",
+        "national",
+        "cobra"
+      ],
+      "print_rows": [
+        [
+          "Mila Siu",
+          "Cobra Challenge SYC, Y12 Women (Nov. 28)",
+          "3rd of 102"
+        ],
+        [
+          "Joshua Jeong",
+          "Cobra Challenge SYC, Y10 Men (Nov. 27)",
+          "10th of 43"
+        ],
+        [
+          "Mila Siu",
+          "Cobra Challenge SYC, Y14 Women (Nov. 29)",
+          "14th of 129"
+        ],
+        [
+          "Stella Kuo",
+          "Cobra Challenge SYC, Y14 Women (Nov. 29)",
+          "17th of 129"
+        ],
+        [
+          "Christina Jiang",
+          "Cobra Challenge SYC, Y12 Women (Nov. 28)",
+          "23rd of 102"
+        ],
+        [
+          "Penny Young",
+          "Cobra Challenge SYC, Y12 Women (Nov. 28)",
+          "26th of 102"
+        ]
+      ],
+      "row_count": 6,
+      "facts": [
+        {
+          "claim": "Mila Siu 3rd of 102, Youth 12 Women's Epee (Y12WE), Cobra Challenge SYC/RCC, Sat. Nov. 28, 2026 (medal)",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75268/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
+          "status": "official results (final); unvetted until Frank vets. PRINT: medal"
+        },
+        {
+          "claim": "Mila Siu 14th of 129, Youth 14 Women's Epee (Y14WE), Sun. Nov. 29",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75262/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
+          "status": "official results (final); unvetted until Frank vets. PRINT: SYC = national bar, top 32"
+        },
+        {
+          "claim": "Stella Kuo 17th of 129, Y14WE, Sun. Nov. 29",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75262/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
+          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national"
+        },
+        {
+          "claim": "Christina Jiang 23rd of 102, Y12WE, Sat. Nov. 28",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75268/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
+          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national"
+        },
+        {
+          "claim": "Penny Young (official: Young, Penelope) 26th of 102, Y12WE, Sat. Nov. 28",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75268/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
+          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national"
+        },
+        {
+          "claim": "Joshua Jeong 10th of 43, Youth 10 Men's Epee (Y10ME), Fri. Nov. 27",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/75271/results (final=true), fetched 2026-11-30 8:53 AM ET; underlying https://member.usafencing.org/details/tournaments/12119",
+          "status": "official results (final); unvetted until Frank vets. PRINT: top 32 national, top half"
+        },
+        {
+          "claim": "Below the print bar (staging facts only, never print): Y14ME (130): Kian Jaising 89, Remy Ng 94, Connor Anderson T97, Ash Shah-Mirani 105, Noah Gore T126; Cadet Women RCC (99): Penny Young 37, Mila Siu 38, Amina Gore 69, Lillian Liu 82, Olivia Hayes 85, Stella Kuo 88; Y12ME (86): Kian Jaising 37, Remy Ng 45, Joshua Jeong 54; Y12WE: Stella Kuo 40; Y14WE: Penny Young 52; Cadet Men RCC (119): Nico Ng 37, Connor Anderson 99, Caden Wu T118",
+          "source": "fencingapi live /v1/usfa/tournaments/12119/events/{75259/75286/75265/75268/75262/75283}/results (final=true), fetched 2026-11-30 8:52-8:53 AM ET",
+          "status": "official results (final); unvetted until Frank vets. DO NOT PRINT: below inclusion bar (RCC cadet events are regional: top 16)"
+        },
+        {
+          "claim": "Finisher counts on the official USA Fencing tournament page (results buttons): Y14ME 130, CDTWE 99, Y10ME 43, Y12WE 102, Y12ME 86, Y14WE 129, CDTME 119; matches the fencing-api result row counts",
+          "source": "https://member.usafencing.org/details/tournaments/12119 (direct fetch 2026-11-30 8:55 AM ET)",
+          "status": "verified-usafencing; no API-vs-direct mismatch"
+        },
+        {
+          "claim": "Cobra is an SYC for the youth events (Cobra Challenge SYC/RCC); cadet events are RCC (regional)",
+          "source": "https://member.usafencing.org/details/tournaments/12119",
+          "status": "verified (tournament name; No. 8 explainer)"
+        },
+        {
+          "claim": "Bryce Cheng was entered in Y10ME (Nov. 23 entries) but is not in the final results",
+          "source": "/v1/usfa/tournaments/12119/events/75271/results",
+          "status": "staging note only; do not print"
+        },
+        {
+          "claim": "Club newsletter (Mon Nov 30) confirms the same six print-eligible highlights: Mila 3rd Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Joshua Jeong 10th Y10; Stella Kuo top 32.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email (club Mailchimp allowlist), 2026-11-30 9:38 PM ET. Confirms the names and the highlight level; does not confirm field sizes or the exact official places for Y14 / Jiang / Young / Kuo. This official-results item stays unvetted until Frank vets the figures."
+        }
+      ],
+      "field_note": "'of N' = finishers in the final official results list (not entries).",
+      "print_hint": "Club Results box: the six print_rows. Lead candidate: Mila Siu's Y12 bronze. Never print the below-bar places listed in facts (Frank 2026-11-24 rule). No rating claims until FencingTracker posts Cobra.",
+      "vet_notes": "Monday full pass 2026-11-30. Official USA Fencing results via Frank's fencing-api (live, final=true), cross-checked against finisher counts on the direct USA Fencing page. FencingTracker club page has not posted Cobra yet (checked 8:52 AM ET). Names in roster form (Young, Penelope -> Penny Young). Inclusion bar: SYC youth events = national (top 32); RCC cadet events = regional (top 16). | 2026-11-30 9:38 PM ET: club Mailchimp confirms the six print-eligible highlights (less precise on places, no field sizes). Item stays unvetted for the official figures. Related photos in media/manifest.json.",
+      "provenance": [
+        {
+          "type": "api",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12119?live=true + /events/{75259,75286,75271,75268,75265,75262,75283}/results?live=true",
+          "fetched_at": "2026-11-30T13:52:35Z..13:53:33Z (8:52-8:53 AM ET)",
+          "underlying": "https://member.usafencing.org/details/tournaments/12119"
+        },
+        {
+          "type": "web",
+          "source": "usafencing",
+          "url": "https://member.usafencing.org/details/tournaments/12119",
+          "retrieved_at": "2026-11-30T08:55:00-05:00",
+          "note": "results counts per event"
+        }
+      ],
+      "created_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-11-30T21:38:00-05:00",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank",
+      "printed_in": 9
+    },
+    {
+      "id": "desk-lead-cobra-siu-bronze-2026-11-30",
+      "kind": "graf",
+      "headline": "Mila Siu Wins Youth 12 Bronze at Cobra",
+      "body": "Mila Siu came home from Thanksgiving weekend with a medal. She won bronze in Youth 12 Women at the Cobra Challenge in Secaucus on Saturday, Nov. 28, in a field of 102. It was her second medal in a month, after her Youth 14 bronze at the Kiefer Meinhardt Cup in Virginia on Nov. 14. On Sunday she fenced Youth 14 Women at Cobra too and finished 14th of 129.\n\nShe had company near the top. Fifteen Elite FC fencers competed at the Meadowlands Expo Center over three days. Christina Jiang and Penny Young both made the top 32 in Mila's Youth 12 field, and Stella Kuo finished three places behind her in Youth 14. On Friday, Joshua Jeong placed 10th of 43 in Youth 10 Men.\n\nCobra counts as a Super Youth Circuit event, so every Youth 10 and Youth 12 fencer who competed there has now met the March NAC's entry requirement in that age group.",
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "lead",
+      "suggested_slot": "lead",
+      "tags": [
+        "lead",
+        "club",
+        "cobra",
+        "syc"
+      ],
+      "related_item": "fencingapi-cobra-results-2026-11-29",
+      "facts": [
+        {
+          "claim": "Mila Siu bronze (3rd of 102) Y12WE Nov. 28; 14th of 129 Y14WE Nov. 29; Kuo 17th; Jiang 23rd; Young 26th; Jeong 10th of 43 Y10ME Nov. 27; 15 Elite FC fencers competed",
+          "source": "fencingapi-cobra-results-2026-11-29",
+          "status": "official results (final), unvetted"
+        },
+        {
+          "claim": "Mila Siu Y14 bronze at the Kiefer Meinhardt Cup, Glen Allen, Va., Nov. 14",
+          "source": "Issue No. 7 (printed, Frank-vetted)",
+          "status": "verified"
+        },
+        {
+          "claim": "Youth 10 / Youth 12 need one RYC or SYC event this season in the same age group and weapon to enter the March NAC; Cobra is an SYC",
+          "source": "desk-march-nac-feature-2026-11-23 (No. 8, Frank-vetted; USA Fencing March NAC page)",
+          "status": "verified"
+        }
+      ],
+      "word_count": 158,
+      "print_hint": "Lead, 2 columns. Says each place once beyond the box (STYLE-GUIDE §0e #1); no below-bar places.",
+      "vet_notes": "Clark lead draft, Monday full pass 2026-11-30. Strong club result first (sections.json lead pick order). Kiefer Meinhardt bronze already printed in No. 7. Last paragraph is a useful fact for Y10/Y12 families (not a pointer); cut it first if tight. Needs Frank's Vet. Photo: none yet; a club podium photo would help if the Mailchimp sends one. | 2026-11-30 9:38 PM ET: the Mon Nov 30 club Mailchimp arrived with Cobra photos. Recommended lead photo: media-mila-siu-cobra-y12-podium-2026-11-28 (Mila third from left on the Y12 Women's medal lineup; 2 columns). Alternative: media-cobra-syc-siu-action-2026-11-28 (SIU USA on the back; face not visible). The draft itself is still unvetted — the email confirms the highlights but not the field sizes or the exact Y14/top-32 places used in the copy. | Frank t246u, 2026-11-30 9:57 PM ET: Christina portrait confirmed; group photo and a turnout short now staged separately as desk-cobra-team-spirit-2026-11-30, so this lead can stay on the bronze.",
+      "created_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-11-30T22:02:00-05:00",
+      "related_photos": [
+        "media-mila-siu-cobra-y12-podium-2026-11-28",
+        "media-cobra-syc-siu-action-2026-11-28"
+      ],
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank",
+      "printed_in": 9
+    },
+    {
+      "id": "desk-by-the-book-strip-ends-2026-11-30",
+      "kind": "graf",
+      "headline": "By the Book: Where the Strip Ends",
+      "body": "Back off the end of the strip with both feet and the touch goes to your opponent (t.34). The last two meters before each end line are a different color so fencers can see it coming (t.19). Step off the side with one or both feet and the referee calls \"Halt\"; you then give up one meter from where you left (t.33, t.35). If that meter puts both feet past the end line, it counts as a touch against you. In epee, if one fencer goes off the side with both feet, only a touch by the fencer still on the strip can count, even on a double. Leaving the side on purpose to dodge a touch is a yellow card the first time (t.35.3). Getting bumped off by accident costs nothing (t.36).",
+      "word_count": 127,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "by_the_book",
+      "suggested_slot": "by-the-book",
+      "tags": [
+        "by-the-book",
+        "rules",
+        "strip"
+      ],
+      "facts": [
+        {
+          "claim": "t.34: crossing the rear limit with both feet = touch against",
+          "source": "reference/usa-fencing/usaf-rules-for-competition-2026-10.pdf t.34 (p. 14)",
+          "status": "verified-rulebook"
+        },
+        {
+          "claim": "t.19.4: last 2 m before the rear limits clearly distinguished, if possible by a different color",
+          "source": "same PDF t.19 (p. 6)",
+          "status": "verified-rulebook ('if possible' — draft says 'are a different color'; soften to 'are marked, often in a different color' at compose)"
+        },
+        {
+          "claim": "t.33.1 halt when crossing lateral boundary with one or both feet; t.35.1 retreat one meter from where they left (from the attack start if during an attack); t.35.2 if that puts both feet past rear limit = touched",
+          "source": "same PDF t.33, t.35 (pp. 13-14)",
+          "status": "verified-rulebook"
+        },
+        {
+          "claim": "t.33.4 at epee only, if one leaves with both feet, only a touch by the fencer remaining on the strip counts, even on a double",
+          "source": "same PDF t.33.4 (p. 14)",
+          "status": "verified-rulebook"
+        },
+        {
+          "claim": "t.35.3 crossing the side with both feet to avoid being touched: 1st group offense (penalty chart: yellow 1st, red 2nd)",
+          "source": "usaf-penalty-chart-2026-10.pdf + rulebook t.35.3",
+          "status": "verified-rulebook"
+        },
+        {
+          "claim": "t.36 accidental crossing (e.g. jostling) incurs no penalty",
+          "source": "rulebook t.36",
+          "status": "verified-rulebook"
+        }
+      ],
+      "print_hint": "By the Book filler (~90-130w). Trim the t.19 sentence first if tight.",
+      "vet_notes": "Clark's By the Book draft from the Oct. 2026 USA Fencing rulebook (random rule; past topics: one quiet minute, 40-ms double, three calls/two minutes, two of everything). Needs Frank's Vet. | Frank t248u 2026-11-30 11:53 PM ET: bring By the Book into No. 9 to fill the page-2 hole beside Christina.",
+      "created_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-11-30T23:54:00-05:00",
+      "vetted_by": "frank",
+      "vetted_at": "2026-11-30T23:53:00-05:00",
+      "printed_in": 9
+    },
+    {
+      "id": "desk-secondary-fie-referee-language-2026-11-30",
+      "kind": "graf",
+      "headline": "Referees Everywhere, One Set of Words",
+      "body": "The FIE wants every referee in the world to call a bout the same way, in the same words. At its Congress in Budapest on Nov. 22, the head of the FIE Refereeing Commission, Irina Knysch of South Africa, and FIE Sport Director Pape Touré laid out the plan: a reference document on how to read the rules, a video library and a future FIE Academy. The panel also announced a new form for evaluating referees and a gender diversity measure that takes effect Jan. 1. \"We have to go back to the right terminology so that all referees around the world speak the same language,\" Touré said.",
+      "word_count": 102,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "secondary",
+      "suggested_slot": "secondary",
+      "tags": [
+        "secondary",
+        "fie",
+        "refereeing"
+      ],
+      "url": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future",
+      "facts": [
+        {
+          "claim": "FIE 104th Congress concluded in Budapest on Sunday (Nov. 22) with four panels; Refereeing panel: Irina Knysch (RSA, President FIE Refereeing Commission), Paolo Azzi (ITA), Pape Touré (FIE Sport Director) presented work to harmonise rule interpretation and terminology, supported by a reference document, a video library and a future FIE Academy; new referee evaluation form and a gender diversity measure taking effect on 1 January; Touré quote verbatim",
+          "source": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future (dated Nov. 23, 2026; rendered with headless Chrome 2026-11-30 ~8:58 AM ET)",
+          "status": "verified-fie (tier 1)"
+        }
+      ],
+      "print_hint": "Secondary B / Clark fill. First to go when tight. Not epee-specific (all weapons).",
+      "vet_notes": "Clark draft, Monday full pass 2026-11-30. FIE's own article (tier 1). The X post (@FIE_fencing, Nov. 25) only pointed to the Congress video. Needs Frank's Vet.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fie",
+          "url": "https://fie.org/news/1812-fie-congress-panels-call-for-shared-action-on-fencing-s-future",
+          "retrieved_at": "2026-11-30T08:58:00-05:00"
+        },
+        {
+          "type": "x_post",
+          "url": "https://x.com/FIE_fencing/status/2125569806934102083",
+          "posted_at": "2026-11-25T12:38:27Z (7:38 AM ET)",
+          "retrieved_at": "2026-11-30T08:57:00-05:00",
+          "note": "lead only"
+        }
+      ],
+      "created_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-11-30T09:01:00-05:00"
+    },
+    {
+      "id": "ft-efc-nearby-z1-2026-11-30",
+      "kind": "signup",
+      "board": "Nearby Tournaments",
+      "headline": "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): 11 Elite FC entries / 7 fencers",
+      "body": "Z1 Tournament of Champions (Z1 RYC/RJCC), NYA Sports & Fitness, 4 Primrose St., Newtown, Conn., Dec. 12–13 (FencingTracker registrations, Nov. 30, 8:54 a.m. ET; all approved). Sat. Dec. 12: Junior Women: Amina Gore, Adela Sullivan; Cadet Men: Noah Gore; Youth 14 Women: Penny Young. Sun. Dec. 13: Cadet Women: Amina Gore, Penny Young; Youth 12 Women: Penny Young; Youth 14 Men: Noah Gore, Ash Shah-Mirani; Youth 10 Men: Bryce Cheng, Rahi Shah-Mirani. Late registration (triple fees) closes Dec. 10, 11:59 p.m. Pacific.",
+      "rows": [
+        [
+          "Sat. Dec. 12",
+          "Junior Women",
+          "Amina Gore, Adela Sullivan"
+        ],
+        [
+          "Sat. Dec. 12",
+          "Cadet Men",
+          "Noah Gore"
+        ],
+        [
+          "Sat. Dec. 12",
+          "Youth 14 Women",
+          "Penny Young"
+        ],
+        [
+          "Sun. Dec. 13",
+          "Cadet Women",
+          "Amina Gore, Penny Young"
+        ],
+        [
+          "Sun. Dec. 13",
+          "Youth 12 Women",
+          "Penny Young"
+        ],
+        [
+          "Sun. Dec. 13",
+          "Youth 14 Men",
+          "Noah Gore, Ash Shah-Mirani"
+        ],
+        [
+          "Sun. Dec. 13",
+          "Youth 10 Men",
+          "Bryce Cheng, Rahi Shah-Mirani"
+        ]
+      ],
+      "row_count": 7,
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "signup",
+      "suggested_slot": "nearby-tournaments",
+      "tags": [
+        "club",
+        "registrations",
+        "regional",
+        "z1"
+      ],
+      "facts": [
+        {
+          "claim": "11 active entries from 7 club members, all approved, events/days as listed",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-11-30 8:54 AM ET)",
+          "status": "scraped registrations: unvetted until Frank confirms (v3.20). Same 11/7 count as the Nov. 23 check."
+        },
+        {
+          "claim": "Z1 Tournament of Champions, Z1 RYC/RJCC, NYA Sports & Fitness, 4 Primrose St, Newtown, CT, Dec 12-13, 2026; late fees (triple) Nov 24-Dec 10 11:59 PM PT",
+          "source": "https://member.usafencing.org/details/tournaments/12141 (direct fetch 2026-11-30 9:00 AM ET)",
+          "status": "verified-usafencing"
+        },
+        {
+          "claim": "Official entrant list not cross-checked: fencing-api entries for 12141 not cached; live call skipped (client call cap reached)",
+          "source": "fencingapi /v1/usfa/tournaments/12141/entries 404 not_cached, 2026-11-30",
+          "status": "cross-check pending"
+        }
+      ],
+      "print_hint": "Nearby Tournaments board (core). Names in roster form (Young, Penelope -> Penny Young; Shah Mirani, Rahi -> Rahi Shah-Mirani). Not NJFA.",
+      "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.",
+      "created_at": "2026-11-30T09:01:00-05:00",
+      "updated_at": "2026-11-30T09:01:00-05:00",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank",
+      "printed_in": 9
+    },
+    {
+      "id": "email-mailchimp-congrats-2026-11-30",
+      "kind": "graf",
+      "headline": "Club newsletter: Group Class + Cobra SYC congrats",
+      "body": "Club Mailchimp (Mon Nov 30, 9:47 AM ET): Thanksgiving greeting; all lessons Mon Nov 30 and Tue Dec 1; Musketeers Group Class Mon 4:30 PM; Advanced Group Class Tue 6:00 PM. \"We had many kids competing this weekend at the Cobra SYC! Congratulations to everyone who competed! Some of our highlights:\" Mila Siu 3rd place Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Josh Jeong 10th place Y10 (print Joshua Jeong); Stella Kuo top 32. Winter Camp is coming up on 12/27; \"please reach out as soon as possible.\" Four photos (no captions in the email), all at Cobra. Field sizes and exact places beyond Mila's 3rd and Joshua's 10th are not in the email; official USA Fencing figures already staged as fencingapi-cobra-results-2026-11-29. Class times match the standing schedule; Monday's class had already ended by the time this mail was ingested.",
+      "facts": [
+        {
+          "claim": "Mila Siu 3rd place Y12 and top 16 Y14; Christina Jiang top 32; Penny Young top 32; Joshua Jeong 10th place Y10; Stella Kuo top 32 at the Cobra SYC (Thanksgiving weekend).",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email (club Mailchimp allowlist). Confirms the six print-eligible highlights already staged from official USA Fencing results (fencingapi-cobra-results-2026-11-29). Email gives no field sizes; calls Mila's Y14 'top 16' (official: 14th of 129) and Jiang/Young/Kuo 'top 32' (official: 23rd/26th of 102 Y12 and 17th of 129 Y14). Print Joshua Jeong, not the email's Josh. Does not mention below-bar finishes; those stay out of print."
+        },
+        {
+          "claim": "Musketeers Group Class Mon Nov 30 4:30 PM; Advanced Group Class Tue Dec 1 6:00 PM; all lessons Mon+Tue.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email (day sheet; matches standing schedule). Monday's class is past as of ingest (9:38 PM ET). Tuesday's 6:00 PM class is still ahead if the issue publishes Tuesday morning."
+        },
+        {
+          "claim": "Winter Camp is coming up on Dec. 27; members should reach out as soon as possible.",
+          "source": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "status": "verified-email. Same camp already staged and vetted as chat-winter-camp-reminder (Dec. 27–31); this renews the sign-up urgency. No new dates, hours, or price."
+        }
+      ],
+      "strong_results": [
+        "Mila Siu 3rd, Y12 (Cobra Challenge SYC, Nov. 28)",
+        "Joshua Jeong 10th, Y10 (Cobra Challenge SYC, Nov. 27)",
+        "Mila Siu top 16, Y14 (Cobra Challenge SYC, Nov. 29)",
+        "Stella Kuo top 32, Y14 (Cobra Challenge SYC, Nov. 29)",
+        "Christina Jiang top 32, Y12 (Cobra Challenge SYC, Nov. 28)",
+        "Penny Young top 32, Y12 (Cobra Challenge SYC, Nov. 28)"
+      ],
+      "source": "email",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "subject": "Group Class! + Congrats!🏅",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-club-mailchimp",
+      "vetted_at": "2026-11-30T21:38:00-05:00",
+      "created_at": "2026-11-30T21:38:00-05:00",
+      "updated_at": "2026-11-30T22:02:00-05:00",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261130144737.e712464e30.c78b50a5@mail67.atl91.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "to": "frankcng@gmail.com (forwarded into efc.weekly@agentmail.to)",
+          "subject": "Group Class! + Congrats!🏅",
+          "received_at": "2026-11-30T09:47:40-05:00",
+          "retrieved_at": "2026-11-30T21:38:00-05:00",
+          "web_version": "https://mailchi.mp/e451fb0ff5f5/group-class-congrats"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/14f54bfb-5547-f63c-5e87-e7ea2fb973cb.jpeg",
+          "media_path": "staging/weeks/next/media/mila-siu-cobra-y12-podium-2026-11-28.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/6f16be60-8f3f-4c50-39b3-6c73a8192cae.jpg",
+          "media_path": "staging/weeks/next/media/cobra-syc-siu-action-2026-11-28.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/0dc920cf-8e2c-1237-980e-8f7aecc61920.jpeg",
+          "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        },
+        {
+          "type": "image",
+          "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/4ff70117-471b-5aaf-be07-6cdba77c41e4.jpeg",
+          "media_path": "staging/weeks/next/media/christina-jiang-cobra-backdrop-2026-11-28.jpg",
+          "retrieved_at": "2026-11-30T21:38:00-05:00"
+        }
+      ],
+      "suggested_slot": "club_photos",
+      "slot_hint": "club_photos",
+      "tags": [
+        "club",
+        "cobra",
+        "syc",
+        "photos",
+        "newsletter"
+      ],
+      "vet_notes": "Allowlisted sender; facts auto-vetted. Confirms the Cobra highlights already in the official-results item (no conflict; email is less precise on places and has no field sizes). Do not treat this email as vetting the exact official figures or the lead draft's wording. Class times = day sheet, mostly past, not printed. Winter Camp urgency already covered by the existing reminder. Photos: club's own channel; Mila identified on the Y12 podium (third from left) and in the Friday group from No. 7 photos; Stella in the group from the same; the solo portrait appears to be Christina Jiang from the No. 8 Freehold photo — ask Frank to confirm that one before a named caption. Podium photo recommended for the lead (2 columns). | Frank t246u, 2026-11-30 9:57 PM ET: confirmed the solo portrait is Christina Jiang; asked to include the Friday group photo and a team-spirit short on how well the club was represented. He did not know Christina's place; caption names her only."
+    },
+    {
+      "id": "desk-cobra-team-spirit-2026-11-30",
+      "kind": "graf",
+      "headline": "Fifteen From the Club at Cobra",
+      "body": "Fifteen Elite FC fencers made the short trip to the Meadowlands Expo Center in Secaucus for the Cobra Challenge over Thanksgiving weekend, Nov. 27–29. That is a lot of club on the strips of a national youth event, from Youth 10 through Cadet, Friday through Sunday. They were there for their own bouts, and they were there for each other.\n\nA photograph from Friday shows a group of them standing on the strip in kit. The pools were finished and direct elimination had not yet begun. At a Super Youth Circuit event, every fencer advances from the pools, so the group was still together, waiting for the next round.\n\nMila's Youth 12 bronze led the way. Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32.",
+      "word_count": 137,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": true,
+      "slot_hint": "secondary",
+      "suggested_slot": "secondary",
+      "tags": [
+        "club",
+        "cobra",
+        "syc",
+        "team",
+        "photos"
+      ],
+      "related_item": "fencingapi-cobra-results-2026-11-29",
+      "media_path": "staging/weeks/next/media/efc-cobra-syc-group-2026-11-27.jpg",
+      "related_photos": [
+        "media-efc-cobra-syc-group-2026-11-27"
+      ],
+      "print_hint": "Short, 1 column, with the Friday group photo at 2 columns. Results are named only at the highlight level (bronze, top 32); exact places stay in the Club Results box and the lead (STYLE-GUIDE §0e #1). Turnout figure is 15 fencers who appear in the official results, not the No. 8 preview's 16 entries.",
+      "facts": [
+        {
+          "claim": "15 Elite FC fencers / 25 results at the Cobra Challenge SYC/RCC, Meadowlands Expo Center, Secaucus, N.J., Nov. 27–29, 2026.",
+          "source": "fencingapi-cobra-results-2026-11-29 (official USA Fencing results, final, fetched 2026-11-30 8:52–8:53 AM ET)",
+          "status": "official results (final); unvetted until Frank vets. Rechecked 2026-11-30 10:02 PM ET against the staged result list: 15 unique names in the official results. The No. 8 vetted preview was 16 fencers / 26 entries; the 16th is Bryce Cheng, entered in Y10 Men but not in the final results (already a staging-only note — do not print)."
+        },
+        {
+          "claim": "Mila Siu won Youth 12 bronze; Stella Kuo, Christina Jiang, Penny Young and Joshua Jeong also reached the top 32 (and Mila did so again in Youth 14). Copy in this short does not repeat exact places.",
+          "source": "email-mailchimp-congrats-2026-11-30 (club Mailchimp allowlist: Mila 3rd Y12 and top 16 Y14; Jiang, Young, Kuo top 32; Jeong 10th Y10) plus fencingapi-cobra-results-2026-11-29 for the medal and the four additional people",
+          "status": "highlights verified-email (auto-club-mailchimp); exact official places still unvetted in the results item"
+        },
+        {
+          "claim": "Friday morning group photo includes Mila Siu and Stella Kuo; an Elite FC jacket is visible at the edge of a strip in the Saturday action photo.",
+          "source": "media-efc-cobra-syc-group-2026-11-27 and media-cobra-syc-siu-action-2026-11-28, from the Nov. 30 club Mailchimp; Mila and Stella identified from No. 7 photos",
+          "status": "verified-email photos; Mila and Stella named in the group caption; Frank asked to include the group photo (t246u)"
+        }
+      ],
+      "vet_notes": "Clark draft, 2026-11-30T22:02:00-05:00. Frank (Frank t246u, 2026-11-30 9:57 PM ET) asked to include the Friday group photo and a short on how well the club was represented — 'some type of team spirit stuff.' No invented quotes. Uses the competed count (15 / 25), not the preview entry count (16 / 26). Needs Frank's Vet. Pairs with media-efc-cobra-syc-group-2026-11-27. | 2026-11-30 11:15 PM ET: rewritten for proof v1 per Frank's slot note (t247u): the group photo is after pools, waiting for DE; the closing line about sitting in an Elite FC jacket was cut. Frank t248u 2026-11-30 11:53 PM ET: group-photo caption and any article line that flags unnamed people must be rewritten; the turnout short no longer names people as being 'among them' in the photo.",
+      "frank_direction": "Frank t246u, 2026-11-30 9:57 PM ET: include the group photo; mention how well the club was represented; team spirit.",
+      "created_at": "2026-11-30T22:02:00-05:00",
+      "updated_at": "2026-11-30T23:54:00-05:00",
+      "vetted_at": "2026-11-30T23:10:47-05:00",
+      "vetted_by": "frank",
+      "printed_in": 9
+    }
+  ]
+}

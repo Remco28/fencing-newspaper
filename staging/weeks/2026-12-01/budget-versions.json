@@ -1,0 +1,608 @@
+{
+  "issue": 9,
+  "publish": "2026-12-01",
+  "versions": [
+    {
+      "v": 1,
+      "built_at": "2026-11-30T09:02:55-05:00",
+      "data": "f83d8aa51ecb",
+      "page": "budget-paper-v2",
+      "decisions_through": null,
+      "decisions": 0,
+      "out": "budget-demo/out/budget-no-9-2026-12-01-v1.html"
+    },
+    {
+      "v": 2,
+      "built_at": "2026-11-30T21:39:31-05:00",
+      "data": "e4bf8c55b353",
+      "page": "budget-paper-v2",
+      "decisions_through": null,
+      "decisions": 0,
+      "out": "budget-demo/out/budget-no-9-2026-12-01-v2.html"
+    },
+    {
+      "v": 3,
+      "built_at": "2026-11-30T22:02:27-05:00",
+      "data": "8c9399864051",
+      "page": "budget-paper-v2",
+      "decisions_through": null,
+      "decisions": 0,
+      "out": "budget-demo/out/budget-no-9-2026-12-01-v3.html"
+    }
+  ],
+  "decisions": [
+    {
+      "at": "2026-11-30T23:10:47-05:00",
+      "client_submitted_at": "2026-11-30T23:08:12-05:00",
+      "source": "budget-no-9-submission.json",
+      "stored": "budget-demo/submissions/budget-20261130-231047.json",
+      "publishDate": "2026-12-01",
+      "included": [
+        "lead",
+        "club-results",
+        "club-spirit-cobra",
+        "signup-z1",
+        "on-the-road",
+        "deadlines",
+        "club-events-party",
+        "tv",
+        "march-nac-entries"
+      ],
+      "excluded": [
+        "camp",
+        "classes",
+        "auto-email-mailchimp-congrats-2026-11-30"
+      ],
+      "photoIncludes": [
+        "media-mila-siu-cobra-y12-podium-2026-11-28",
+        "media-efc-cobra-syc-group-2026-11-27",
+        "media-christina-jiang-cobra-backdrop-2026-11-28"
+      ],
+      "slotNotes": {
+        "club-spirit-cobra": "This can be re-written a bit.  The photo of the group happened after pools.  They're just waiting for DE at this point.  \"It was a good weekend to be sitting in an Elite FC jacket at the edge of the strip\" seems a bit cringey.  Let's not do that.  Replace please."
+      },
+      "answers": [
+        {
+          "slot": "lead",
+          "itemId": "desk-lead-cobra-siu-bronze-2026-11-30",
+          "question": "The Nov. 30 club newsletter has a Y12 Women's podium photo with Mila third from left (proposed at 2 columns for the lead). Use that, the SIU action shot, or neither?",
+          "answer": "let's use the photo you already selected"
+        },
+        {
+          "slot": "tv",
+          "itemId": "desk-epee-on-screen-2026-10-18",
+          "question": "The Dec. 3–6 World Cup is listed in Tashkent, but Nos. 4 and 6 printed Vancouver. Run a one-line correction, or just print the right city?",
+          "answer": "yes, print the correction"
+        }
+      ],
+      "notes": "Please crop Christina's photo a little bit as there is a lot of empty space.",
+      "order": [
+        "lead",
+        "secondary-fie-refs",
+        "club-results",
+        "club-spirit-cobra",
+        "signup-z1",
+        "on-the-road",
+        "deadlines",
+        "camp",
+        "club-events-party",
+        "classes",
+        "by-the-book",
+        "tv",
+        "march-nac-entries",
+        "photo-history",
+        "auto-email-mailchimp-congrats-2026-11-30"
+      ],
+      "vets": [
+        "desk-lead-cobra-siu-bronze-2026-11-30",
+        "fencingapi-cobra-results-2026-11-29",
+        "desk-cobra-team-spirit-2026-11-30",
+        "ft-efc-nearby-z1-2026-11-30"
+      ],
+      "publishDateAlt": "2026-12-02",
+      "budgetVersion": 3,
+      "dataVersion": "8c9399864051",
+      "pageVersion": "budget-paper-v2",
+      "pages": {
+        "slots": {
+          "lead": 1,
+          "club-results": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 3.2
+          },
+          "club-spirit-cobra": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 4.1
+          },
+          "signup-z1": {
+            "page": 2,
+            "span": 2,
+            "widthIn": 4.96,
+            "heightIn": 2
+          },
+          "on-the-road": {
+            "page": 1,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 3.2
+          },
+          "deadlines": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 3
+          },
+          "club-events-party": {
+            "page": 1,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 5.2
+          },
+          "tv": {
+            "page": 1,
+            "span": 2,
+            "widthIn": 4.96,
+            "heightIn": 1.5
+          },
+          "march-nac-entries": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 2.7
+          }
+        },
+        "photos": {
+          "media-mila-siu-cobra-y12-podium-2026-11-28": {
+            "page": 1,
+            "span": 2,
+            "widthIn": 4.93,
+            "heightIn": 3.7
+          },
+          "media-efc-cobra-syc-group-2026-11-27": {
+            "page": 2,
+            "span": 2,
+            "widthIn": 4.93,
+            "heightIn": 3.7
+          },
+          "media-christina-jiang-cobra-backdrop-2026-11-28": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.4,
+            "heightIn": 1.8
+          }
+        }
+      },
+      "resize": {
+        "camp": {
+          "direction": "expand",
+          "target": "91w",
+          "fromWords": 30,
+          "toWords": 91,
+          "fromColIn": 1.2,
+          "unit": "words",
+          "pct": 303,
+          "toColIn": 2.4
+        },
+        "tv": {
+          "direction": "expand",
+          "target": "70w",
+          "fromWords": 67,
+          "toWords": 70,
+          "fromColIn": 2.9,
+          "unit": "words",
+          "pct": 104,
+          "toColIn": 3
+        },
+        "deadlines": {
+          "direction": "expand",
+          "target": "66w",
+          "fromWords": 27,
+          "toWords": 66,
+          "fromColIn": 2.2,
+          "unit": "words",
+          "pct": 244,
+          "toColIn": 3
+        },
+        "club-results": {
+          "direction": "expand",
+          "target": "124w",
+          "fromWords": 105,
+          "toWords": 124,
+          "fromColIn": 2.8,
+          "unit": "words",
+          "pct": 118,
+          "toColIn": 3.2
+        },
+        "club-spirit-cobra": {
+          "direction": "expand",
+          "target": "178w",
+          "fromWords": 123,
+          "toWords": 178,
+          "fromColIn": 3,
+          "unit": "words",
+          "pct": 145,
+          "toColIn": 4.1
+        },
+        "march-nac-entries": {
+          "direction": "expand",
+          "target": "106w",
+          "fromWords": 40,
+          "toWords": 106,
+          "fromColIn": 1.4,
+          "unit": "words",
+          "pct": 265,
+          "toColIn": 2.7
+        },
+        "on-the-road": {
+          "direction": "expand",
+          "target": "111w",
+          "fromWords": 64,
+          "toWords": 111,
+          "fromColIn": 2.2,
+          "unit": "words",
+          "pct": 173,
+          "toColIn": 3.2
+        },
+        "club-events-party": {
+          "direction": "expand",
+          "target": "234w",
+          "fromWords": 20,
+          "toWords": 234,
+          "fromColIn": 1,
+          "unit": "words",
+          "pct": 1170,
+          "toColIn": 5.2
+        }
+      },
+      "layout": {
+        "media-mila-siu-cobra-y12-podium-2026-11-28": "wide",
+        "camp": "tall",
+        "tv": "wide",
+        "club-events-party": "tall",
+        "media-efc-cobra-syc-group-2026-11-27": "wide",
+        "media-cobra-syc-siu-action-2026-11-28": "tall",
+        "media-christina-jiang-cobra-backdrop-2026-11-28": "tall",
+        "march-nac-entries": "tall",
+        "deadlines": "tall",
+        "on-the-road": "tall",
+        "signup-z1": "wide",
+        "club-results": "tall",
+        "club-spirit-cobra": "tall"
+      },
+      "mode": "manual",
+      "manualLayout": {
+        "lead": {
+          "page": 1,
+          "col": 0,
+          "span": 2,
+          "topIn": 0,
+          "heightIn": 2.65
+        },
+        "on-the-road": {
+          "page": 1,
+          "col": 2,
+          "span": 1,
+          "topIn": 5.25,
+          "heightIn": 3.15
+        },
+        "deadlines": {
+          "page": 2,
+          "col": 1,
+          "span": 1,
+          "topIn": 4.25,
+          "heightIn": 3
+        },
+        "media-mila-siu-cobra-y12-podium-2026-11-28": {
+          "page": 1,
+          "col": 0,
+          "span": 2,
+          "topIn": 2.65,
+          "heightIn": 4.25
+        },
+        "club-spirit-cobra": {
+          "page": 2,
+          "col": 0,
+          "span": 1,
+          "topIn": 0,
+          "heightIn": 4.1
+        },
+        "club-events-party": {
+          "page": 1,
+          "col": 2,
+          "span": 1,
+          "topIn": 0,
+          "heightIn": 5.2
+        },
+        "tv": {
+          "page": 1,
+          "col": 0,
+          "span": 2,
+          "topIn": 6.9,
+          "heightIn": 1.5
+        },
+        "media-efc-cobra-syc-group-2026-11-27": {
+          "page": 2,
+          "col": 1,
+          "span": 2,
+          "topIn": 0,
+          "heightIn": 4.25
+        },
+        "media-christina-jiang-cobra-backdrop-2026-11-28": {
+          "page": 2,
+          "col": 2,
+          "span": 1,
+          "topIn": 4.3,
+          "heightIn": 2.35
+        },
+        "march-nac-entries": {
+          "page": 2,
+          "col": 2,
+          "span": 1,
+          "topIn": 6.65,
+          "heightIn": 2.7
+        },
+        "signup-z1": {
+          "page": 2,
+          "col": 0,
+          "span": 2,
+          "topIn": 7.35,
+          "heightIn": 2
+        },
+        "club-results": {
+          "page": 2,
+          "col": 0,
+          "span": 1,
+          "topIn": 4.1,
+          "heightIn": 3.2
+        }
+      }
+    },
+    {
+      "at": "2026-12-01T04:03:00-05:00",
+      "client_submitted_at": "2026-12-01T04:01:00-05:00",
+      "source": "chat:frank:2026-12-01T04:01:00-05:00",
+      "kind": "chat",
+      "chat": {
+        "from": "frank",
+        "at": "2026-12-01T04:01:00-05:00",
+        "text": "let's run with that edition. i think it looks okay."
+      },
+      "carried_from": 1,
+      "publishDate": "2026-12-01",
+      "publishDateAlt": "2026-12-02",
+      "included": [
+        "lead",
+        "club-results",
+        "club-spirit-cobra",
+        "signup-z1",
+        "on-the-road",
+        "deadlines",
+        "club-events-party",
+        "tv",
+        "march-nac-entries"
+      ],
+      "excluded": [
+        "camp",
+        "classes",
+        "auto-email-mailchimp-congrats-2026-11-30"
+      ],
+      "photoIncludes": [
+        "media-mila-siu-cobra-y12-podium-2026-11-28",
+        "media-efc-cobra-syc-group-2026-11-27",
+        "media-christina-jiang-cobra-backdrop-2026-11-28"
+      ],
+      "slotNotes": {
+        "club-spirit-cobra": "This can be re-written a bit.  The photo of the group happened after pools.  They're just waiting for DE at this point.  \"It was a good weekend to be sitting in an Elite FC jacket at the edge of the strip\" seems a bit cringey.  Let's not do that.  Replace please."
+      },
+      "answers": [
+        {
+          "slot": "lead",
+          "itemId": "desk-lead-cobra-siu-bronze-2026-11-30",
+          "question": "The Nov. 30 club newsletter has a Y12 Women's podium photo with Mila third from left (proposed at 2 columns for the lead). Use that, the SIU action shot, or neither?",
+          "answer": "let's use the photo you already selected"
+        },
+        {
+          "slot": "tv",
+          "itemId": "desk-epee-on-screen-2026-10-18",
+          "question": "The Dec. 3–6 World Cup is listed in Tashkent, but Nos. 4 and 6 printed Vancouver. Run a one-line correction, or just print the right city?",
+          "answer": "yes, print the correction"
+        }
+      ],
+      "notes": "Please crop Christina's photo a little bit as there is a lot of empty space.",
+      "order": [
+        "lead",
+        "secondary-fie-refs",
+        "club-results",
+        "club-spirit-cobra",
+        "signup-z1",
+        "on-the-road",
+        "deadlines",
+        "camp",
+        "club-events-party",
+        "classes",
+        "by-the-book",
+        "tv",
+        "march-nac-entries",
+        "photo-history",
+        "auto-email-mailchimp-congrats-2026-11-30"
+      ],
+      "pages": {
+        "slots": {
+          "lead": 1,
+          "club-results": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 3.2
+          },
+          "club-spirit-cobra": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 4.1
+          },
+          "signup-z1": {
+            "page": 2,
+            "span": 2,
+            "widthIn": 4.96,
+            "heightIn": 2
+          },
+          "on-the-road": {
+            "page": 1,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 3.2
+          },
+          "deadlines": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 3
+          },
+          "club-events-party": {
+            "page": 1,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 5.2
+          },
+          "tv": {
+            "page": 1,
+            "span": 2,
+            "widthIn": 4.96,
+            "heightIn": 1.5
+          },
+          "march-nac-entries": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.42,
+            "heightIn": 2.7
+          }
+        },
+        "photos": {
+          "media-mila-siu-cobra-y12-podium-2026-11-28": {
+            "page": 1,
+            "span": 2,
+            "widthIn": 4.93,
+            "heightIn": 3.7
+          },
+          "media-efc-cobra-syc-group-2026-11-27": {
+            "page": 2,
+            "span": 2,
+            "widthIn": 4.93,
+            "heightIn": 3.7
+          },
+          "media-christina-jiang-cobra-backdrop-2026-11-28": {
+            "page": 2,
+            "span": 1,
+            "widthIn": 2.4,
+            "heightIn": 1.8
+          }
+        }
+      },
+      "resize": {
+        "camp": {
+          "direction": "expand",
+          "target": "91w",
+          "fromWords": 30,
+          "toWords": 91,
+          "fromColIn": 1.2,
+          "unit": "words",
+          "pct": 303,
+          "toColIn": 2.4
+        },
+        "tv": {
+          "direction": "expand",
+          "target": "70w",
+          "fromWords": 67,
+          "toWords": 70,
+          "fromColIn": 2.9,
+          "unit": "words",
+          "pct": 104,
+          "toColIn": 3
+        },
+        "deadlines": {
+          "direction": "expand",
+          "target": "66w",
+          "fromWords": 27,
+          "toWords": 66,
+          "fromColIn": 2.2,
+          "unit": "words",
+          "pct": 244,
+          "toColIn": 3
+        },
+        "club-results": {
+          "direction": "expand",
+          "target": "124w",
+          "fromWords": 105,
+          "toWords": 124,
+          "fromColIn": 2.8,
+          "unit": "words",
+          "pct": 118,
+          "toColIn": 3.2
+        },
+        "club-spirit-cobra": {
+          "direction": "expand",
+          "target": "178w",
+          "fromWords": 123,
+          "toWords": 178,
+          "fromColIn": 3,
+          "unit": "words",
+          "pct": 145,
+          "toColIn": 4.1
+        },
+        "march-nac-entries": {
+          "direction": "expand",
+          "target": "106w",
+          "fromWords": 40,
+          "toWords": 106,
+          "fromColIn": 1.4,
+          "unit": "words",
+          "pct": 265,
+          "toColIn": 2.7
+        },
+        "on-the-road": {
+          "direction": "expand",
+          "target": "111w",
+          "fromWords": 64,
+          "toWords": 111,
+          "fromColIn": 2.2,
+          "unit": "words",
+          "pct": 173,
+          "toColIn": 3.2
+        },
+        "club-events-party": {
+          "direction": "expand",
+          "target": "234w",
+          "fromWords": 20,
+          "toWords": 234,
+          "fromColIn": 1,
+          "unit": "words",
+          "pct": 1170,
+          "toColIn": 5.2
+        }
+      },
+      "layout": {
+        "media-mila-siu-cobra-y12-podium-2026-11-28": "wide",
+        "camp": "tall",
+        "tv": "wide",
+        "club-events-party": "tall",
+        "media-efc-cobra-syc-group-2026-11-27": "wide",
+        "media-cobra-syc-siu-action-2026-11-28": "tall",
+        "media-christina-jiang-cobra-backdrop-2026-11-28": "tall",
+        "march-nac-entries": "tall",
+        "deadlines": "tall",
+        "on-the-road": "tall",
+        "signup-z1": "wide",
+        "club-results": "tall",
+        "club-spirit-cobra": "tall"
+      },
+      "changes": [
+        "Frank approved proof v2 of No. 9 for publication (Tuesday, Dec. 1, 2026)."
+      ]
+    }
+  ]
+}
