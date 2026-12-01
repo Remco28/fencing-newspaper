@@ -152,7 +152,7 @@
   "approval": "Frank approved proof v2 in chat 2026-12-01 4:01 AM ET (\"let's run with that edition. i think it looks okay.\"). That edition was published (commit d2c9c2f, sha256 922f5acd02a2). Frank approved proof v3 in chat 2026-12-01 4:48 PM ET (\"Please publish this copy.\") as a typographic correction of that edition (t252u). Eye check PASS, --verify SENDABLE (sha256 1d31425fb6ec). Republished with scripts/publish_issue.py 2026-12-01 --headline \"Mila Siu Wins Youth 12 Bronze at Cobra\". Copy unchanged from approved v2.",
   "published": {
     "at": "2026-12-01",
-    "commit": "16d7647",
+    "commit": "e32da74",
     "via": "scripts/publish_issue.py 2026-12-01 --headline 'Mila Siu Wins Youth 12 Bronze at Cobra'",
     "reissue_of": "d2c9c2f",
     "previous_pdf_sha256": "922f5acd02a2551f982d1e954ef2ed1b2133206176d812cdc8ad7d6b39e95ec8",
