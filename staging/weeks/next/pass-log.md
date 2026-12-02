@@ -1,5 +1,17 @@
 # Issue No. 10 — pass log
 
+## 2026-12-02 daily email check + FencingTracker quick look (7:53 AM ET)
+
+**Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (73 messages); this was the only one not already labeled processed.
+
+- Chunky Monkey club-schedule digest "Club schedule · Wednesday, December 2" (Wed Dec 2, 7:00 AM ET; allowlisted, auto-vetted by auto-chunkymonkey). Message-ID <010001a236a0485d-b5a27752-764a-4947-a693-377b71e2f3d6-000000@email.amazonses.com>. Watched-tournaments digest lists Fencers Club Youth Epee Cup (Fencers Club Inc.), Sun. Dec. 6, data as of Dec. 2, 6:00 a.m.: "Nobody signed up yet." This is a change versus the Tue. Dec. 1 digest, which had listed Christina Jiang in 1:00 p.m. Y12 Women's Epee (data as of Nov. 30, 9:35 p.m.). Updated email-agentmail-fencers-club-youth-epee-cup-entries-2026-12-01 to 0 entries / 0 fencers. Reason unknown (withdrawal vs digest/registration glitch); do not print as a withdrawal — just reflect the current list. No attachments; no media extract. No other new mail.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-02 7:52 AM ET): no new Elite FC result to stage versus the Dec. 1 pass. The club page still leads with Cobra Challenge SYC/RCC (Nov. 27–29, 25 results), already printed in No. 9 and not carried into No. 10. Next tournaments unchanged: Novi Sad junior/cadet World Cup (already staged unvetted as ft-novi-sad-jc-wc-milinkovic-2026-11-26); Freehold Fencing - November Youth Foil & Epee (Nov. 22); Freehold November Junior; November NAC. Brendan Mendez listings skipped per standing rule. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-01 returned 0 items (http 200, source=cache), matching the direct FencingTracker look (no results dated after Nov. 29). No API-vs-direct mismatch to flag. No Elite FC tournament is in progress today or this mid-week, so no live results scrape. Cached AskFRED tournament catalog was stale (fetched 2026-10-14) and was not live-refreshed on this daily pass.
+
+**For Frank:** entries change — Christina Jiang is no longer listed for the Fencers Club Youth Epee Cup this Sunday, Dec. 6, Y12 Women's Epee at 1:00 p.m. Yesterday's Chunky Monkey digest had her (data as of Mon. Nov. 30, 9:35 p.m.); today's (data as of 6:00 a.m.) says nobody from Elite FC is signed up. Staging updated to the current list; not treated as a withdrawal. No strong new result on FencingTracker.
+
 ## 2026-12-01 daily email check + FencingTracker quick look (7:55 AM ET)
 
 First weekday pass after the No. 9 roll-forward (commit 712f007, 2026-12-01 4:05 AM ET). Issue No. 9 published earlier this morning.
