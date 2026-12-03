@@ -1,5 +1,15 @@
 # Issue No. 10 — pass log
 
+## 2026-12-03 daily email check + FencingTracker quick look (7:55 AM ET)
+
+**Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (74 messages); this was the only one not already labeled processed.
+
+- Chunky Monkey club-schedule digest "Club schedule · Thursday, December 3" (Thu Dec 3, 7:00 AM ET; allowlisted, auto-vetted by auto-chunkymonkey). Message-ID <010001a23bc6a136-fd2eb857-1945-4d55-9da5-965ebbe28504-000000@email.amazonses.com>. Watched-tournaments digest lists Fencers Club Youth Epee Cup (Fencers Club Inc.), Sun. Dec. 6, data as of Dec. 2, 6:00 a.m.: "Nobody signed up yet." Unchanged versus the Wed. Dec. 2 digest (same as-of time and same empty list). Added provenance to email-agentmail-fencers-club-youth-epee-cup-entries-2026-12-01; still 0 entries / 0 fencers. No attachments; no media extract. No other new mail.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-03 7:55 AM ET): no new Elite FC result to stage versus the Dec. 2 pass. The club page still leads with Cobra Challenge SYC/RCC (Nov. 27–29, 25 results), already printed in No. 9 and not carried into No. 10. Next tournaments unchanged: Novi Sad junior/cadet World Cup (already staged unvetted as ft-novi-sad-jc-wc-milinkovic-2026-11-26); Freehold Fencing - November Youth Foil & Epee (Nov. 22); Freehold November Junior; November NAC. Brendan Mendez listings skipped per standing rule. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-02 returned 0 items (http 200, source=cache), matching the direct FencingTracker look (no results dated after Nov. 29). No API-vs-direct mismatch to flag. No Elite FC tournament is in progress today; the Fencers Club Youth Epee Cup is Sunday, Dec. 6, so no live results scrape.
+
 ## 2026-12-02 daily email check + FencingTracker quick look (7:53 AM ET)
 
 **Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (73 messages); this was the only one not already labeled processed.
