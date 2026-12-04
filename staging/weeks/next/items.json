@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-03T07:55:00-05:00",
+  "updated_at": "2026-12-04T07:53:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -1141,19 +1141,19 @@
     {
       "id": "email-agentmail-fencers-club-youth-epee-cup-entries-2026-12-01",
       "kind": "signup_row",
-      "headline": "Fencers Club Youth Epee Cup (Dec. 6) — no Elite FC entries (Christina Jiang no longer listed)",
-      "body": "Fencers Club Youth Epee Cup (Fencers Club Inc.), Sun. Dec. 6. Chunky Monkey club-schedule digest Wed. Dec. 2 (data as of Dec. 2, 6:00 a.m.) lists the event with nobody signed up. Christina Jiang had been listed in 1:00 p.m. Y12 Women's Epee on the Tue. Dec. 1 digest (data as of Nov. 30, 9:35 p.m.). Reason unknown; do not print as a withdrawal — just reflect the current list. 0 entries / 0 fencers.",
+      "headline": "Fencers Club Youth Epee Cup (Dec. 6) — Remy Ng entered (Y14 Men's Epee)",
+      "body": "Fencers Club Youth Epee Cup (Fencers Club Inc.), Sun. Dec. 6. Chunky Monkey club-schedule digest Fri. Dec. 4 (data as of Dec. 3, 9:42 a.m.) lists one Elite FC entry: Remy Ng in 10:00 a.m. Y14 Men's Epee (digest form \"Ng, Remy\"). The Wed. Dec. 2 and Thu. Dec. 3 digests had listed nobody signed up (data as of Dec. 2, 6:00 a.m.). Christina Jiang had been listed in 1:00 p.m. Y12 Women's Epee on the Tue. Dec. 1 digest (data as of Nov. 30, 9:35 p.m.) and was already off the list by Dec. 2; she is not on today's list. 1 entry / 1 fencer.",
       "source": "email",
-      "message_id": "<010001a23bc6a136-fd2eb857-1945-4d55-9da5-965ebbe28504-000000@email.amazonses.com>",
+      "message_id": "<010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>",
       "from": "chunkymonkey@agentmail.to",
-      "subject": "Club schedule · Thursday, December 3",
+      "subject": "Club schedule · Friday, December 4",
       "target_week": "next",
       "vetted": true,
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-01T07:55:00-05:00",
       "created_at": "2026-12-01T07:55:00-05:00",
-      "updated_at": "2026-12-03T07:55:00-05:00",
-      "entries_last_confirmed": "2026-12-03T07:55:00-05:00",
+      "updated_at": "2026-12-04T07:53:00-05:00",
+      "entries_last_confirmed": "2026-12-04T07:53:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1161,10 +1161,16 @@
         "entries",
         "nearby_tournaments"
       ],
-      "rows": [],
-      "row_count": 0,
-      "entries_count": "0 fencers / 0 entries",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. CHANGE on the Wed. Dec. 2 digest (data as of Dec. 2, 6:00 a.m.): the event now shows nobody signed up. The Tue. Dec. 1 digest had listed Christina Jiang in 1:00 p.m. Y12 Women's Epee (data as of Nov. 30, 9:35 p.m.). Reason unknown (withdrawal vs digest/registration glitch). Do not print as a withdrawal; just reflect the current list. Not a Nearby Tournaments row while the list is empty. Event remains Sun. Dec. 6.",
+      "rows": [
+        [
+          "Sun. Dec. 6",
+          "10:00 a.m. Y14 Men's Epee",
+          "Remy Ng"
+        ]
+      ],
+      "row_count": 1,
+      "entries_count": "1 fencer / 1 entry",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. CHANGE on the Wed. Dec. 2 digest (data as of Dec. 2, 6:00 a.m.): the event now shows nobody signed up. The Tue. Dec. 1 digest had listed Christina Jiang in 1:00 p.m. Y12 Women's Epee (data as of Nov. 30, 9:35 p.m.). Reason unknown (withdrawal vs digest/registration glitch). Do not print as a withdrawal; just reflect the current list. Not a Nearby Tournaments row while the list is empty. Event remains Sun. Dec. 6.\n[2026-12-04 7:53 AM ET] CHANGE on the Fri. Dec. 4 digest (data as of Dec. 3, 9:42 a.m.): Remy Ng is listed in 10:00 a.m. Y14 Men's Epee. The Wed./Thu. digests had an empty list (data as of Dec. 2, 6:00 a.m.). Auto-vetted (allowlisted sender). Print as Remy Ng (roster).",
       "provenance": [
         {
           "type": "email",
@@ -1192,10 +1198,114 @@
           "received_at": "2026-12-03T07:00:02-05:00",
           "retrieved_at": "2026-12-03T07:55:00-05:00",
           "note": "Unchanged: Fencers Club Youth Epee Cup, Fencers Club Inc., Dec. 6, still 'Nobody signed up yet.' Data as of Dec. 2, 6:00 AM — same as-of time and empty list as the Wed. Dec. 2 digest."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Friday, December 4",
+          "received_at": "2026-12-04T07:00:03-05:00",
+          "retrieved_at": "2026-12-04T07:53:00-05:00",
+          "note": "CHANGE: Fencers Club Youth Epee Cup, Fencers Club Inc., Dec. 6, now lists one Elite FC entry. Sunday, December 6, 10:00 AM Y14 Men's Epee: Ng, Remy, Elite Fencers Club. Data as of Dec. 3, 9:42 AM. Print as Remy Ng (roster). Wed. Dec. 2 and Thu. Dec. 3 digests had 'Nobody signed up yet.'"
         }
       ],
-      "change": "DROP Jiang, Christina — Y12WE (Sun Dec 6, 1:00 PM) no longer listed; reason unknown (withdrawal vs digest/registration glitch). Don't print as a withdrawal; just reflect the current list.",
-      "print_hint": "Do not put on Nearby Tournaments while the Elite FC list is empty. Do not describe this as a withdrawal."
+      "change": "ADD Ng, Remy — Y14ME (Sun Dec 6, 10:00 AM). Event had been empty since the Wed. Dec. 2 digest.",
+      "print_hint": "Candidate for Nearby Tournaments. Event is this Sunday; if No. 10 publishes after Dec. 6 this may become a results watch rather than a preview."
+    },
+    {
+      "id": "email-agentmail-nyfa-youth-cup-2-entries-2026-12-04",
+      "kind": "signup_row",
+      "headline": "NYFA Youth Cup #2 (Brooklyn, Dec. 13) — Christina Jiang entered (Y12 Women's Epee)",
+      "body": "NYFA Youth Cup #2 (NYFA Brooklyn), Sun. Dec. 13. Chunky Monkey club-schedule digest Fri. Dec. 4 (data as of Dec. 3, 9:54 a.m.) lists one Elite FC entry: Christina Jiang in 12:30 p.m. Y12 Women's Epee (digest form \"Jiang, Christina\"). 1 entry / 1 fencer. Not previously in the No. 10 pile.",
+      "source": "email",
+      "message_id": "<010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>",
+      "from": "chunkymonkey@agentmail.to",
+      "subject": "Club schedule · Friday, December 4",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-chunkymonkey",
+      "vetted_at": "2026-12-04T07:53:00-05:00",
+      "created_at": "2026-12-04T07:53:00-05:00",
+      "updated_at": "2026-12-04T07:53:00-05:00",
+      "entries_last_confirmed": "2026-12-04T07:53:00-05:00",
+      "board": "Nearby Tournaments",
+      "slot_hint": "signup",
+      "suggested_slot": "nearby-tournaments",
+      "tags": [
+        "entries",
+        "nearby_tournaments"
+      ],
+      "rows": [
+        [
+          "Sun. Dec. 13",
+          "12:30 p.m. Y12 Women's Epee",
+          "Christina Jiang"
+        ]
+      ],
+      "row_count": 1,
+      "entries_count": "1 fencer / 1 entry",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:54 a.m.). Print as Christina Jiang (roster).",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Friday, December 4",
+          "received_at": "2026-12-04T07:00:03-05:00",
+          "retrieved_at": "2026-12-04T07:53:00-05:00",
+          "note": "First Elite FC entrant seen for this event. Watched-tournaments digest lists NYFA Youth Cup #2, NYFA Brooklyn, Dec. 13; Sunday, December 13, 12:30 PM Y12 Women's Epee: Jiang, Christina, Elite Fencers Club. Data as of Dec. 3, 9:54 AM. Print as Christina Jiang (roster)."
+        }
+      ]
+    },
+    {
+      "id": "email-agentmail-wanglei-december-super-cup-entries-2026-12-04",
+      "kind": "signup_row",
+      "headline": "Wanglei Fencing December Super Cup (Dec. 13) — Caden Wu and Miles Wu entered",
+      "body": "Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13. Chunky Monkey club-schedule digest Fri. Dec. 4 (data as of Dec. 3, 9:53 a.m.) lists two Elite FC entries: Caden Wu in 10:00 a.m. Cadet Men's Epee (digest form \"WU, Caden\"); Miles Wu in 2:30 p.m. Y12 Men's Epee (digest form \"WU, Miles\"). 2 entries / 2 fencers. Print Caden Wu from the roster (digest all-caps the family name). Miles Wu is not on the club roster; print as Miles Wu from the digest form, pending an official page. Not previously in the No. 10 pile.",
+      "source": "email",
+      "message_id": "<010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>",
+      "from": "chunkymonkey@agentmail.to",
+      "subject": "Club schedule · Friday, December 4",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-chunkymonkey",
+      "vetted_at": "2026-12-04T07:53:00-05:00",
+      "created_at": "2026-12-04T07:53:00-05:00",
+      "updated_at": "2026-12-04T07:53:00-05:00",
+      "entries_last_confirmed": "2026-12-04T07:53:00-05:00",
+      "board": "Nearby Tournaments",
+      "slot_hint": "signup",
+      "suggested_slot": "nearby-tournaments",
+      "tags": [
+        "entries",
+        "nearby_tournaments"
+      ],
+      "rows": [
+        [
+          "Sun. Dec. 13",
+          "10:00 a.m. Cadet Men's Epee",
+          "Caden Wu"
+        ],
+        [
+          "Sun. Dec. 13",
+          "2:30 p.m. Y12 Men's Epee",
+          "Miles Wu"
+        ]
+      ],
+      "row_count": 2,
+      "entries_count": "2 fencers / 2 entries",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Friday, December 4",
+          "received_at": "2026-12-04T07:00:03-05:00",
+          "retrieved_at": "2026-12-04T07:53:00-05:00",
+          "note": "First Elite FC entrants seen for this event. Watched-tournaments digest lists Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior, Wanglei International Fencing Club, Dec. 13; Sunday, December 13, 10:00 AM Cadet Men's Epee: WU, Caden, Elite Fencers Club; 2:30 PM Y12 Men's Epee: WU, Miles, Elite Fencers Club. Data as of Dec. 3, 9:53 AM. Print Caden Wu (roster). Print Miles Wu from the digest form (not on the roster)."
+        }
+      ]
     }
   ]
 }

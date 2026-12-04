@@ -1,5 +1,22 @@
 # Issue No. 10 — pass log
 
+## 2026-12-04 daily email check + FencingTracker quick look (7:53 AM ET)
+
+**Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (75 messages); this was the only one not already labeled processed.
+
+- Chunky Monkey club-schedule digest "Club schedule · Friday, December 4" (Fri Dec 4, 7:00 AM ET; allowlisted, auto-vetted by auto-chunkymonkey). Message-ID <010001a240ecfddb-8db5371b-1ded-45d1-8180-854b79218320-000000@email.amazonses.com>. Watched-tournaments digest, versus the Thu. Dec. 3 digest (Fencers Club Youth Epee Cup empty; no other events listed):
+  - Fencers Club Youth Epee Cup (Fencers Club Inc.), Sun. Dec. 6, data as of Dec. 3, 9:42 a.m.: CHANGE — 10:00 a.m. Y14 Men's Epee, Ng, Remy. The Wed. and Thu. digests had "Nobody signed up yet" (data as of Dec. 2, 6:00 a.m.). Updated email-agentmail-fencers-club-youth-epee-cup-entries-2026-12-01 to 1 entry / 1 fencer (Remy Ng). Christina Jiang remains off this list (already off as of Dec. 2).
+  - NYFA Youth Cup #2 (NYFA Brooklyn), Sun. Dec. 13, data as of Dec. 3, 9:54 a.m.: NEW — 12:30 p.m. Y12 Women's Epee, Jiang, Christina. Staged as email-agentmail-nyfa-youth-cup-2-entries-2026-12-04, auto-vetted.
+  - Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13, data as of Dec. 3, 9:53 a.m.: NEW — 10:00 a.m. Cadet Men's Epee, WU, Caden; 2:30 p.m. Y12 Men's Epee, WU, Miles. Staged as email-agentmail-wanglei-december-super-cup-entries-2026-12-04, auto-vetted. Print Caden Wu (roster). Miles Wu is not on the roster; staged as Miles Wu from the digest form; no roster add from a digest alone.
+  - NYFA Youth Cup #3 (NYFA Brooklyn), Feb. 21, data as of Dec. 3, 9:54 a.m.: "Nobody signed up yet." Not staged (empty list, well past the next issue).
+  No attachments; no media extract (HTML had no images). No other new mail.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-04 7:51 AM ET): no new Elite FC result to stage versus the Dec. 3 pass. The club page still leads with Cobra Challenge SYC/RCC (Nov. 27–29, 25 results), already printed in No. 9 and not carried into No. 10. Next tournaments unchanged: Novi Sad junior/cadet World Cup (already staged unvetted as ft-novi-sad-jc-wc-milinkovic-2026-11-26); Freehold Fencing - November Youth Foil & Epee (Nov. 22); Freehold November Junior; November NAC. December SJCC (Milwaukee, Dec. 4–6; Nico Ng in Cadet Men today, then Junior Men Sat. and Amina Gore / Anayaa Sheth Sat.–Sun.) is not on the club results page yet. Brendan Mendez listings skipped per standing rule. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-03 returned 0 items (http 200, source=cache), matching the direct FencingTracker look (no results dated after Nov. 29). No API-vs-direct mismatch to flag. December SJCC is in progress this weekend, but no results were on FencingTracker at 6:51 AM CT, and no USA Fencing / fencing-api tournament id is on file in the No. 10 pile for a targeted live event scrape, so none was made. Later daily passes and the Monday full pass can pick up results as they post.
+
+**For Frank:** entries changes from the Friday Chunky Monkey digest (data as of Thu. Dec. 3). Remy Ng is now listed for the Fencers Club Youth Epee Cup this Sunday, Dec. 6, Y14 Men's Epee at 10:00 a.m. (the Wed. and Thu. digests had nobody signed up). New nearby entries for Sunday, Dec. 13: Christina Jiang in NYFA Youth Cup #2 (Brooklyn), Y12 Women's Epee at 12:30 p.m.; Caden Wu in the Wanglei Fencing December Super Cup, Cadet Men's Epee at 10:00 a.m., and Miles Wu in Y12 Men's Epee at 2:30 p.m. Miles Wu is not on the club roster; staged under that digest form, not added to the roster. All auto-vetted. No strong new result on FencingTracker; December SJCC results were not up yet this morning.
+
 ## 2026-12-03 daily email check + FencingTracker quick look (7:55 AM ET)
 
 **Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (74 messages); this was the only one not already labeled processed.
