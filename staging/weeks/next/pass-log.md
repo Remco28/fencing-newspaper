@@ -1,5 +1,30 @@
 # Issue No. 10 — pass log
 
+## 2026-12-07 Monday full pass + pre-budget email pass (8:56–9:35 AM ET)
+
+Follows the 8:02 AM daily pass (commit 1b81f08). Not duplicated here.
+
+**Email (AgentMail efc.weekly)** second pass (8:57 AM ET): nothing new. Newest message is the Mon. Dec. 7 Chunky Monkey digest, already `processed`. Nothing labeled; nothing sent.
+
+**FencingTracker** (5 fetches):
+- Club results page (8:57 AM ET): unchanged since 8:02 AM. Leads with NJFA Div. 3 (Dec. 1). No December SJCC or Fencers Club Youth Epee Cup results yet.
+- Registrations page (Monday-only check, 8:58 AM ET; snapshot saved to `sources/ft-registrations-2026-12-07.json` for name-level diffs next week): December SJCC gone (past). **Z1 13/8** (was 11/7: adds Penny Young JNRWE Sat. Dec. 12, Mila Siu CDTWE Sun. Dec. 13) → Z1 item refreshed, new rows flagged. Fairfax 14/6, Austin 3/1, Boston 1/1, JO + January NAC 6/3, MCW 2/1, February NAC 5/3, Duel of the East Coast 3/2, Cherry Blossom 1/1 unchanged. Neil Lazar 4/3 (was 3/2), Capitol Clash 16/10 (was 15/9), American Challenge 5/4 (was 4/3): which names are new can't be told from the count-only Nov. 30 log; the new snapshot fixes that going forward. **March NAC 10/7** (was 9/6: adds Pablo Aguirre DV2ME Sat. Mar. 6) → item refreshed. New staged item: On the Road Dec. 18–20 (Fairfax 13 epee entries / 6 fencers, excluding Eric Anderson's Veteran Men's Foil; Austin, Penny Young x3; Boston, Maksim Milinkovic), unvetted. Sarah Sun, Kang Sun and Eric Anderson still not in the roster (FT is a mirror; not added).
+- NJFA Div. 3 tournament page (/tournament/2360) and one event-results guess (/event/27174, turned out to be an unrelated 2024 event) to find Owen Li's field size: not found. Owen Li stays not proposed.
+
+**fencing-api** (cap reached): December SJCC = USA Fencing 12428. Live catalog: CDTME 159, JNRWE 152, JNRME 184, CDTWE 142 entrants. Live results for all four events: 0 rows, final=false (fetched 13:58–13:59 UTC = 8:58–8:59 AM ET). Direct USA Fencing tournament page agrees: entrant counts only, no results (no API-vs-direct disagreement). Z1 (12141) live entrants: the job was still polling when the client's 8-call cap hit; nothing returned, so Z1 names still rest on FencingTracker. `/v1/guide` returns non-JSON and crashes the client's JSON parse (minor client bug; health OK). Cached AskFRED search for "Fencers Club" was empty (stale, Dec. 1).
+
+**AskFRED** (1 call): upcoming near Chatham from Dec. 5: NJFA Dec. 8/29 (hold), Bernards HS Dec. 19 (staged), Medeo camp, HS frosh/soph events (Morris Knolls Jan. 10, Montclair Feb. 14, Columbia Feb. 20), Miernik/Melcher June. Fencers Club Youth Epee Cup not listed (past events drop off the API list).
+
+**Web**: FIE news (headless Chrome): Tashkent men's epee WC (fie.org/news/1816) — Elijah and Samuel Imrek both bronze Dec. 5 (289 fencers), Brinkmann (GER, 64th seed) gold; U.S. men's team bronze Dec. 6. Women's (1817): Alexandra Ndolo, Kenya's first World Cup gold. → lead draft. FIE competitions page: Xiongan J/C men Dec. 11–13, Budapest J/C women Dec. 18–20, Basel/Udine J/C Jan. 8–10, none streamed → Epee on Screen rows refreshed. USA Fencing epee news: stale (2024). NJ.com HS fencing: still 2025–26. Google News RSS: Tashkent coverage (Swiss team gold, Elsayed silver), college duals; nothing NJ.
+
+**X** (3 calls): @FIE_fencing (Tashkent medal posts; consistent with fie.org), @njitfencing (last meet of 2026), @TigerFencing (Sacred Heart duals). Leads only.
+
+**Clean**: names via roster (Young, Penelope → Penny Young; Shah Mirani, Rahi → Rahi Shah-Mirani; WU, Caden → Caden Wu). Pablo Aguirre, Connor Anderson, Maksim Milinkovic on roster. Brendan Mendez skipped. No birth years staged. Nothing dropped (SJCC and Fencers Club kept as results watches). Deadlines rebuilt (5 rows, adds Fairfax Dec. 16).
+
+**New drafts (unvetted)**: lead "Imrek Brothers Share a Podium in Tashkent" (151w), By the Book "When Fencers Collide" (corps à corps, t.24–26/t.32/t.170, 136w).
+
+**Budget**: No. 10 v1 built (target Tue. Dec. 8, alt Wed. Dec. 9). Fill 20% now (vetted only); about 40% if Frank vets the proposals; roughly 70% with all filler. Club Results empty pending SJCC.
+
 ## 2026-12-07 daily email check + FencingTracker quick look (8:02 AM ET)
 
 **Email (AgentMail efc.weekly):** four new messages since the Friday morning pass, all ingested and labeled processed. Paginated the whole inbox (79 messages); these were the only ones not already labeled processed. No other unprocessed mail on later pages.

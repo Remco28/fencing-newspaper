@@ -1,7 +1,16 @@
 {
   "issue": 10,
-  "publish": null,
-  "note": "Budget version counter + decision log for Issue No. 10, reset at the No. 9 roll-forward 2026-12-01 (No. 9's log is in staging/weeks/2026-12-01/budget-versions.json). build_budget_html.py starts a fresh log keyed to issue+publish date on the first build.",
-  "versions": [],
+  "publish": "2026-12-08",
+  "versions": [
+    {
+      "v": 1,
+      "built_at": "2026-12-07T08:06:42-06:00",
+      "data": "c5ddd4a64d2e",
+      "page": "budget-paper-v2",
+      "decisions_through": null,
+      "decisions": 0,
+      "out": "budget-demo/out/budget-no-10-2026-12-08-v1.html"
+    }
+  ],
   "decisions": []
 }

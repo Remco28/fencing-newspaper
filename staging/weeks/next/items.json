@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-07T08:02:00-05:00",
+  "updated_at": "2026-12-07T09:20:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -317,7 +317,7 @@
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-12-07T08:02:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11, 7:00 p.m., still upcoming. Time is now from the Dec. 4 club Mailchimp (auto-vetted). Venue, cost, and RSVP are still not in any vetted source; the 17 Watchung Ave line remains the newsletter sign-off, not clearly the party location.",
       "carried_at": "2026-12-01T04:05:00-05:00"
@@ -590,11 +590,15 @@
       "id": "desk-deadlines-2026-10-18",
       "kind": "fact",
       "headline": "Deadlines box: No. 10",
-      "body": "Deadlines for No. 9 (week of Nov. 30). USA Fencing fee deadlines are 11:59 p.m. Pacific. Fairfax regular fees ended Nov. 30 (past by publish day; dropped).",
+      "body": "Deadlines for No. 10 (week of Dec. 7). USA Fencing fee deadlines are 11:59 p.m. Pacific. NJFA dates stay off (hold).",
       "rows": [
         [
           "Dec. 10",
           "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): late registration closes"
+        ],
+        [
+          "Dec. 16",
+          "Fairfax Challenge (Fredericksburg, Va., Dec. 18–20): late registration closes"
         ],
         [
           "Jan. 6",
@@ -609,7 +613,7 @@
           "N.J. high school: independent fencers' entries close"
         ]
       ],
-      "row_count": 4,
+      "row_count": 5,
       "source": "usafencing+njsiaa",
       "target_week": "next",
       "slot_hint": "deadlines",
@@ -703,6 +707,11 @@
           "claim": "Z1 late fees (triple) Nov 24-Dec 10, 2026 11:59 PM PT; Late Entry Deadline Dec 10",
           "source": "https://member.usafencing.org/details/tournaments/12141 (direct fetch 2026-11-30 9:00 AM ET)",
           "status": "re-verified-usafencing"
+        },
+        {
+          "claim": "Fairfax late registration Dec 1–16 (no online registration from Dec 17) added for No. 10; Z1 Dec 10 still ahead",
+          "source": "USA Fencing 12154 / 12141 fee periods already on file (fencingapi 2026-11-16; direct 12141 fetch 2026-11-30)",
+          "status": "carried; not re-fetched this pass (fencing-api call cap)"
         }
       ],
       "provenance": [
@@ -755,20 +764,15 @@
       "dropped_for_no4": [
         "Morris Cup late entry (Oct 22) — passes before No. 4 publishes"
       ],
-      "updated_at": "2026-12-01T04:05:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
       "id": "desk-epee-on-screen-2026-10-18",
       "kind": "fact",
       "headline": "Epee on Screen: No. 10",
-      "body": "Epee on Screen for No. 9, from the FIE competitions calendar (rendered 2026-11-30 ~9:00 AM ET). Novi Sad row dropped (past). The Dec. 3–6 senior epee World Cup is listed in TASHKENT, not Vancouver as carried since the Oct. 18/19 checks (and printed in Nos. 4 and 6); FIE news 1814 (Nov. 27) also places a December World Cup in Tashkent. Watch-on badge (FencingTV) only on Tashkent.",
+      "body": "Epee on Screen for No. 10, from the FIE competitions page (rendered 2026-12-07 ~9:10 AM ET). Tashkent dropped (over). No upcoming epee event before mid-January carries a 'Watch on' badge on the FIE page, so every row reads 'No stream listed'.",
       "rows": [
-        [
-          "Dec. 3–6",
-          "Senior World Cup, men and women (Tashkent, Uzbekistan)",
-          "FencingTV"
-        ],
         [
           "Dec. 11–13",
           "Junior/Cadet men's World Cup (Xiongan, China)",
@@ -777,6 +781,11 @@
         [
           "Dec. 18–20",
           "Junior/Cadet women's World Cup (Budapest)",
+          "No stream listed"
+        ],
+        [
+          "Jan. 8–10",
+          "Junior/Cadet World Cups: men in Basel, women in Udine, Italy",
           "No stream listed"
         ]
       ],
@@ -824,6 +833,12 @@
           "url": "https://fie.org/competitions",
           "retrieved_at": "2026-11-30T09:00:00-05:00",
           "method": "headless Chrome render"
+        },
+        {
+          "type": "web",
+          "url": "https://fie.org/competitions",
+          "retrieved_at": "2026-12-07T09:10:00-05:00",
+          "note": "Headless Chrome render. Upcoming epee: Xiongan J/C men Dec 11–13; Budapest J/C women Dec 18–20; Basel J/C men Jan 8–10; Udine J/C women Jan 8–10. None marked 'Watch on'. Tashkent senior WC Dec 3–6 now under past competitions (Watch on)."
         }
       ],
       "vetted": true,
@@ -837,7 +852,7 @@
       "created_at": "2026-10-18T08:45:00-04:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9. Clark refreshes rows for No. 10's week.",
-      "updated_at": "2026-12-01T04:05:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
@@ -925,18 +940,26 @@
       ],
       "vet_notes": "Monday full pass 2026-11-23. Scraped registrations (unvetted rule). The same three names were listed as 'next travel' in the vetted November NAC item (official USA Fencing entries, Nov. 16); event days are new from FencingTracker. Replaces the November NAC table in On the Road (that event is over).\n[2026-11-30 Monday full pass] FencingTracker registrations now 6 entries / 3 fencers (was 5/3): NEW Anayaa Sheth, Junior Women, Sat. Dec. 5 (scraped; the rest Frank vetted Nov. 24). Flag the new row on the slip.",
       "created_at": "2026-11-23T09:12:00-05:00",
-      "updated_at": "2026-12-01T04:05:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-12-01",
       "carried_at": "2026-12-01T04:05:00-05:00",
-      "carry_note": "Ran in No. 9. December SJCC, Milwaukee, Dec. 4–6, still upcoming."
+      "carry_note": "Ran in No. 9. December SJCC, Milwaukee, Dec. 4–6, still upcoming.",
+      "print_hint": "Event is over (Dec. 4–6). Results watch, not a board. No results posted as of 2026-12-07 ~9:00 AM ET: not on the FencingTracker club page; USA Fencing tournament 12428 page shows entrant counts only (CDTME 159, JNRWE 152, JNRME 184, CDTWE 142); fencing-api live results for all four events returned 0 rows (final=false). When results post, apply the national bar (top 32) before anything prints. Do not invent a place.",
+      "facts": [
+        {
+          "claim": "December SJCC = USA Fencing tournament 12428 (Baird Center, Milwaukee, Dec 4–6). Event ids: CDTME 79209 (159), JNRWE 79221 (152), JNRME 79218 (184), CDTWE 79212 (142). Results not posted.",
+          "source": "https://www.usafencing.org/2026-december-sjcc + https://member.usafencing.org/details/tournaments/12428 (2026-12-07 ~8:58 AM ET); fencingapi live /v1/usfa/tournaments/12428 + /events/{id}/results (fetched 2026-12-07 13:58–13:59 UTC = 7:58–7:59 AM CT)",
+          "status": "results pending"
+        }
+      ]
     },
     {
       "id": "ft-efc-march-nac-registrations-2026-11-23",
       "kind": "fact",
       "headline": "March NAC: 6 Elite FC fencers entered (9 entries)",
-      "body": "FencingTracker registrations (Nov. 30, 8:54 a.m. ET): March NAC, Atlantic City Convention Center, 9 active entries from 6 club members, all approved: Noah Gore, Youth 14 Men (Fri. Mar. 5) and Division II Men (Sat. Mar. 6); Remy Ng, Youth 14 Men (Fri. Mar. 5) and Youth 12 Men (Sun. Mar. 7); Ash Shah-Mirani, Youth 14 Men (Fri. Mar. 5); Caden Wu, Division II Men (Sat. Mar. 6); Christina Jiang, Youth 12 Women (Sat. Mar. 6); Mila Siu, Youth 12 Women (Sat. Mar. 6) and Youth 14 Women (Sun. Mar. 7).",
+      "body": "FencingTracker registrations (Dec. 7, 8:58 a.m. ET): March NAC, Atlantic City Convention Center, 10 active entries from 7 club members, all approved: Noah Gore, Youth 14 Men (Fri. Mar. 5) and Division II Men (Sat. Mar. 6); Remy Ng, Youth 14 Men (Fri. Mar. 5) and Youth 12 Men (Sun. Mar. 7); Ash Shah-Mirani, Youth 14 Men (Fri. Mar. 5); Pablo Aguirre, Division II Men (Sat. Mar. 6); Caden Wu, Division II Men (Sat. Mar. 6); Christina Jiang, Youth 12 Women (Sat. Mar. 6); Mila Siu, Youth 12 Women (Sat. Mar. 6) and Youth 14 Women (Sun. Mar. 7).",
       "source": "web",
       "from": "FencingTracker registrations",
       "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
@@ -959,26 +982,33 @@
           "retrieved_at": "2026-11-23T09:01:56-05:00"
         }
       ],
-      "vet_notes": "Scraped registrations: unvetted until Frank confirms. Used as the 'already entered' line in the March NAC feature draft. Names via roster (WU, Caden -> Caden Wu). USA Fencing per-day schedule is not posted yet; the days come from FencingTracker's entry rows.\n[2026-11-30 Monday full pass] Up from 6 entries / 4 fencers to 9 / 6: NEW Remy Ng (Y14 Men Fri. Mar. 5; Y12 Men Sun. Mar. 7) and Ash Shah-Mirani (Y14 Men Fri. Mar. 5), scraped, not yet vetted. The No. 8 feature printed the earlier four.",
+      "vet_notes": "Scraped registrations: unvetted until Frank confirms. Used as the 'already entered' line in the March NAC feature draft. Names via roster (WU, Caden -> Caden Wu). USA Fencing per-day schedule is not posted yet; the days come from FencingTracker's entry rows.\n[2026-11-30 Monday full pass] Up from 6 entries / 4 fencers to 9 / 6: NEW Remy Ng (Y14 Men Fri. Mar. 5; Y12 Men Sun. Mar. 7) and Ash Shah-Mirani (Y14 Men Fri. Mar. 5), scraped, not yet vetted. The No. 8 feature printed the earlier four.\n[2026-12-07 Monday full pass] NEW: Pablo Aguirre, Division II Men, Sat. Mar. 6 (scraped). Now 10 entries / 7 fencers.",
       "created_at": "2026-11-23T09:12:00-05:00",
-      "updated_at": "2026-12-01T04:05:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-12-01",
       "carried_at": "2026-12-01T04:05:00-05:00",
-      "carry_note": "Ran in No. 9. March NAC, Atlantic City, March 5–8, still upcoming."
+      "carry_note": "Ran in No. 9. March NAC, Atlantic City, March 5–8, still upcoming.",
+      "facts": [
+        {
+          "claim": "10 active entries / 7 club members (was 9/6 on Nov. 30): adds Aguirre, Pablo DV2ME Sat Mar 6",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-07 8:58 AM ET)",
+          "status": "scraped; new row unvetted"
+        }
+      ]
     },
     {
       "id": "ft-efc-nearby-z1-2026-11-30",
       "kind": "signup",
       "board": "Nearby Tournaments",
-      "headline": "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): 11 Elite FC entries / 7 fencers",
-      "body": "Z1 Tournament of Champions (Z1 RYC/RJCC), NYA Sports & Fitness, 4 Primrose St., Newtown, Conn., Dec. 12–13 (FencingTracker registrations, Nov. 30, 8:54 a.m. ET; all approved). Sat. Dec. 12: Junior Women: Amina Gore, Adela Sullivan; Cadet Men: Noah Gore; Youth 14 Women: Penny Young. Sun. Dec. 13: Cadet Women: Amina Gore, Penny Young; Youth 12 Women: Penny Young; Youth 14 Men: Noah Gore, Ash Shah-Mirani; Youth 10 Men: Bryce Cheng, Rahi Shah-Mirani. Late registration (triple fees) closes Dec. 10, 11:59 p.m. Pacific.",
+      "headline": "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): 13 Elite FC entries / 8 fencers",
+      "body": "Z1 Tournament of Champions (Z1 RYC/RJCC), NYA Sports & Fitness, 4 Primrose St., Newtown, Conn., Dec. 12–13 (FencingTracker registrations, Dec. 7, 8:58 a.m. ET; all approved). Sat. Dec. 12: Junior Women: Amina Gore, Adela Sullivan, Penny Young; Cadet Men: Noah Gore; Youth 14 Women: Penny Young. Sun. Dec. 13: Cadet Women: Amina Gore, Mila Siu, Penny Young; Youth 12 Women: Penny Young; Youth 14 Men: Noah Gore, Ash Shah-Mirani; Youth 10 Men: Bryce Cheng, Rahi Shah-Mirani. Late registration (triple fees) closes Dec. 10, 11:59 p.m. Pacific.",
       "rows": [
         [
           "Sat. Dec. 12",
           "Junior Women",
-          "Amina Gore, Adela Sullivan"
+          "Amina Gore, Adela Sullivan, Penny Young"
         ],
         [
           "Sat. Dec. 12",
@@ -993,7 +1023,7 @@
         [
           "Sun. Dec. 13",
           "Cadet Women",
-          "Amina Gore, Penny Young"
+          "Amina Gore, Mila Siu, Penny Young"
         ],
         [
           "Sun. Dec. 13",
@@ -1040,17 +1070,31 @@
           "claim": "Official entrant list not cross-checked: fencing-api entries for 12141 not cached; live call skipped (client call cap reached)",
           "source": "fencingapi /v1/usfa/tournaments/12141/entries 404 not_cached, 2026-11-30",
           "status": "cross-check pending"
+        },
+        {
+          "claim": "13 active entries from 8 club members, all approved (was 11/7 on Nov. 30): adds Young, Penelope JNRWE Sat Dec 12 and Siu, Mila CDTWE Sun Dec 13",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-07 8:58 AM ET)",
+          "status": "scraped registrations; the two new rows are unvetted until Frank vets on the slip (v3.20)"
+        },
+        {
+          "claim": "Official entrant cross-check",
+          "source": "fencingapi live /v1/usfa/tournaments/12141/entries, 2026-12-07 ~9:03 AM ET",
+          "status": "not completed: the live job was still polling when the client's 8-call cap was hit; nothing returned. Names rest on FencingTracker (mirror)."
         }
       ],
       "print_hint": "Nearby Tournaments board (core). Names in roster form (Young, Penelope -> Penny Young; Shah Mirani, Rahi -> Rahi Shah-Mirani). Not NJFA.",
-      "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.",
+      "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.\n[2026-12-07 Monday full pass] Board refreshed: 13 entries / 8 fencers. NEW since your Nov. 30 vet: Penny Young (Junior Women, Sat.) and Mila Siu (Cadet Women, Sun.), scraped.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-12-01T04:05:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "vetted_at": "2026-11-30T23:10:47-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-12-01",
       "carried_at": "2026-12-01T04:05:00-05:00",
-      "carry_note": "Ran in No. 9. Z1 Tournament of Champions, Newtown, Conn., Dec. 12–13, still upcoming."
+      "carry_note": "Ran in No. 9. Z1 Tournament of Champions, Newtown, Conn., Dec. 12–13, still upcoming.",
+      "new_since_vet": [
+        "Penny Young, Junior Women, Sat. Dec. 12",
+        "Mila Siu, Cadet Women, Sun. Dec. 13"
+      ]
     },
     {
       "id": "ft-novi-sad-jc-wc-milinkovic-2026-11-26",
@@ -1177,7 +1221,7 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-01T07:55:00-05:00",
       "created_at": "2026-12-01T07:55:00-05:00",
-      "updated_at": "2026-12-07T08:02:00-05:00",
+      "updated_at": "2026-12-07T09:20:00-05:00",
       "entries_last_confirmed": "2026-12-07T08:02:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
@@ -1262,7 +1306,7 @@
         }
       ],
       "change": "ADD Ng, Remy — Y14ME (Sun Dec 6, 10:00 AM). Event had been empty since the Wed. Dec. 2 digest.",
-      "print_hint": "Event was Sun. Dec. 6. Remy Ng remained on the entry list through the Mon. Dec. 7 digest (data as of Dec. 7, 6:00 a.m.). No Fencers Club Youth Epee Cup results were on the FencingTracker club page this morning. Treat as a results watch, not a Nearby Tournaments preview, until results post. Do not invent a place."
+      "print_hint": "Event was Sun. Dec. 6. Remy Ng remained on the entry list through the Mon. Dec. 7 digest (data as of Dec. 7, 6:00 a.m.). No Fencers Club Youth Epee Cup results were on the FencingTracker club page this morning. Treat as a results watch, not a Nearby Tournaments preview, until results post. Do not invent a place. [2026-12-07 Monday full pass] Still no results: not on the FencingTracker club page; not in the AskFRED nearby list (the API list starts from today and no longer shows Dec. 6 events). Question for Frank on the budget."
     },
     {
       "id": "email-agentmail-nyfa-youth-cup-2-entries-2026-12-04",
@@ -1457,6 +1501,168 @@
       ],
       "created_at": "2026-12-07T08:02:00-05:00",
       "updated_at": "2026-12-07T08:02:00-05:00"
+    },
+    {
+      "id": "desk-lead-tashkent-imrek-2026-12-07",
+      "kind": "graf",
+      "headline": "Imrek Brothers Share a Podium in Tashkent",
+      "body": "Two American brothers stood on the same World Cup podium on Saturday. Elijah and Samuel Imrek each won bronze in men's epee at the Tashkent World Cup in Uzbekistan on Dec. 5, in a field of 289. For Elijah, seeded 46th, it was his first senior international medal. He won three main-draw bouts by a single touch, including 14–13 over third seed Mencarelli of Italy, the European champion, before losing 15–13 to Egypt's Mohamed Elsayed in the semifinal. Samuel, the 2024 Pan American champion, beat fifth seed Yamada of Japan 15–8 in the quarterfinal, then lost 15–13 to the eventual winner, Germany's Marco Brinkmann, who started as the 64th seed. The next day the U.S. men's team of Gabriel Feinberg, Elijah Imrek, Oleg Knysh and Ariel Simmons, seeded 10th, beat second-seeded France 45–43 on its way to team bronze. On the women's side, Alexandra Ndolo won Kenya's first World Cup gold.",
+      "word_count": 151,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "lead",
+      "suggested_slot": "lead",
+      "tags": [
+        "lead",
+        "fie",
+        "world-cup",
+        "usa"
+      ],
+      "url": "https://fie.org/news/1816-brinkmann-and-switzerland-claim-gold-at-tashkent-men-s-epee-world-cup",
+      "facts": [
+        {
+          "claim": "Men's epee WC Tashkent, Uzexpocentre; individual Dec 5, 289 fencers; Brinkmann (GER) seeded 64th won, beat Elsayed (EGY) 15–7 final; Elijah Imrek (USA) seeded 46th, first career senior international medal, beat Freilich 15–14, Mencarelli (3rd seed) 14–13, Midelton 15–14 (QF), lost SF 15–13 to Elsayed; Samuel Imrek (USA) seeded 36th, 2024 Pan Am champion, second career WC bronze, beat Yamada (5th seed) 15–8 QF, lost SF 15–13 to Brinkmann. Team Dec 6, 33 nations: USA (Feinberg, E. Imrek, Knysh, Simmons) seeded 10th beat Czechia 45–33, Korea 45–35, France (2nd seed) 45–43, lost SF 45–36 to Switzerland, beat Netherlands 45–38 for bronze.",
+          "source": "https://fie.org/news/1816-brinkmann-and-switzerland-claim-gold-at-tashkent-men-s-epee-world-cup (headless Chrome render 2026-12-07 ~9:05 AM ET)",
+          "status": "tier 1 (FIE's own event)"
+        },
+        {
+          "claim": "Women's epee WC Tashkent Dec 5: Alexandra Ndolo (KEN) won, Kenya's first-ever FIE World Cup gold, 213 fencers",
+          "source": "https://fie.org/news/1817-ndolo-makes-history-for-kenya-as-china-edges-italy-for-gold-in-tashkent (render 2026-12-07 ~9:05 AM ET)",
+          "status": "tier 1"
+        },
+        {
+          "claim": "Mencarelli is the reigning 2026 European champion",
+          "source": "same FIE article",
+          "status": "verified (FIE text); first name not used"
+        },
+        {
+          "claim": "X leads agree: men's team bronze for USA; Brinkmann beat Kano first main-draw bout",
+          "source": "https://x.com/FIE_fencing/status/2129603506440970473 (2026-12-06 15:46 UTC = 9:46 AM CT); https://x.com/FIE_fencing/status/2129938611218927946 (2026-12-07 13:58 UTC = 7:58 AM CT)",
+          "status": "tier-A lead, consistent"
+        }
+      ],
+      "print_hint": "Lead (2 columns) unless SJCC results bring a strong club result; then this becomes Secondary A. No club angle — say so honestly in the budget.",
+      "vet_notes": "Clark draft, Monday full pass 2026-12-07. FIE's own report (tier 1). Needs Frank's Vet.",
+      "created_at": "2026-12-07T09:20:00-05:00"
+    },
+    {
+      "id": "desk-by-the-book-bumping-2026-12-07",
+      "kind": "graf",
+      "headline": "By the Book: When Fencers Collide",
+      "body": "Two fencers who bump into each other haven't broken a rule. The rulebook calls it corps à corps, and the referee simply calls \"Halt\" (t.25.1). Close-quarters fencing is allowed as long as both can still use their weapons (t.24), and a fencer whose flèche or hard advance ends in contact, even several times, commits no fault, as long as there is no brutality (t.25.3). Two things do cross the line. Crashing in on purpose to avoid being hit, or to jostle the opponent, is a 1st-group offense: a yellow card, then red, and any touch the offender scored is annulled (t.25.2, t.170). A flèche that slams into the opponent counts as brutality, a red card every time (t.26.1, t.170). After a corps à corps halt, the fencer who was run into gets their ground back (t.32).",
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "by-the-book",
+      "suggested_slot": "by-the-book",
+      "tags": [
+        "by-the-book",
+        "rules"
+      ],
+      "facts": [
+        {
+          "claim": "t.24, t.25.1–3, t.26.1, t.32, t.170 (1st group: yellow then red; 2nd group incl. t.26.1: red each time)",
+          "source": "reference/usa-fencing/usaf-rules-for-competition-2026-10.pdf pp. 12–13, 61–62",
+          "status": "verified (rulebook text)"
+        }
+      ],
+      "print_hint": "By the Book (shorts). Not tied to a real call.",
+      "vet_notes": "Clark draft, Monday full pass 2026-12-07. Needs Frank's Vet.",
+      "created_at": "2026-12-07T09:20:00-05:00",
+      "word_count": 136
+    },
+    {
+      "id": "ft-efc-on-the-road-dec-18-20-2026-12-07",
+      "kind": "signup",
+      "board": "On the Road",
+      "headline": "On the Road, Dec. 18–20: Fairfax Challenge, Austin Challenge, Boston Fencing Club RYC/RCC",
+      "body": "FencingTracker registrations (Dec. 7, 8:58 a.m. ET; all approved; epee only). Fairfax Challenge ROC/RJCC/RYC, Fredericksburg Convention Center, Fredericksburg, Va., Dec. 18–20: Fri. Dec. 18: Youth 14 Men: Connor Anderson. Sat. Dec. 19: Division IA Women: Amina Gore; Cadet Men: Connor Anderson, Noah Gore; Youth 14 Women: Sarah Sun; Division II Men: Connor Anderson, Eric Anderson, Noah Gore. Sun. Dec. 20: Division II Women: Amina Gore; Junior Men: Noah Gore; Junior Women: Amina Gore; Veteran Men: Eric Anderson, Kang Sun. (13 epee entries / 6 fencers; FT's 14/6 includes one Veteran Men's Foil entry, left out.) Austin Challenge SYC and RCC, Round Rock Sports Center, Round Rock, Texas: Penny Young, Cadet Women (Fri. Dec. 18), Youth 14 Women (Sat. Dec. 19), Youth 12 Women (Sun. Dec. 20). Boston Fencing Club RYC/RCC, Wheaton College, Norton, Mass.: Maksim Milinkovic, Cadet Men (Sat. Dec. 19).",
+      "rows": [
+        [
+          "Fairfax · Fri. Dec. 18",
+          "Youth 14 Men",
+          "Connor Anderson"
+        ],
+        [
+          "Fairfax · Sat. Dec. 19",
+          "Cadet Men",
+          "Connor Anderson, Noah Gore"
+        ],
+        [
+          "Fairfax · Sat. Dec. 19",
+          "Division II Men",
+          "Connor Anderson, Eric Anderson, Noah Gore"
+        ],
+        [
+          "Fairfax · Sat. Dec. 19",
+          "Division IA Women",
+          "Amina Gore"
+        ],
+        [
+          "Fairfax · Sat. Dec. 19",
+          "Youth 14 Women",
+          "Sarah Sun"
+        ],
+        [
+          "Fairfax · Sun. Dec. 20",
+          "Junior Men",
+          "Noah Gore"
+        ],
+        [
+          "Fairfax · Sun. Dec. 20",
+          "Division II Women / Junior Women",
+          "Amina Gore"
+        ],
+        [
+          "Fairfax · Sun. Dec. 20",
+          "Veteran Men",
+          "Eric Anderson, Kang Sun"
+        ],
+        [
+          "Austin · Dec. 18–20",
+          "Cadet, Youth 14 and Youth 12 Women",
+          "Penny Young"
+        ],
+        [
+          "Boston · Sat. Dec. 19",
+          "Cadet Men",
+          "Maksim Milinkovic"
+        ]
+      ],
+      "row_count": 10,
+      "source": "web",
+      "from": "FencingTracker registrations",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "signup",
+      "suggested_slot": "on-the-road",
+      "tags": [
+        "club",
+        "registrations",
+        "travel",
+        "fairfax",
+        "austin",
+        "boston"
+      ],
+      "facts": [
+        {
+          "claim": "Entries as listed (FT forms: Young, Penelope; Sun, Sarah; Sun, Kang; Anderson, Eric; Anderson, Connor; Milinkovic, Maksim; Gore, Amina/Noah)",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-07 8:58 AM ET)",
+          "status": "scraped registrations: unvetted (v3.20)"
+        },
+        {
+          "claim": "Sarah Sun, Kang Sun and Eric Anderson are not in roster/people.json; FencingTracker is a mirror, not an official page. Not added to the roster this pass; official USA Fencing entrant check (Fairfax 12154) not made (fencing-api call cap).",
+          "source": "roster/people.json",
+          "status": "names print as FT lists them only if Frank includes the board; check the USA Fencing entrant list at compose"
+        }
+      ],
+      "print_hint": "Optional travel board (cut-order step 2: shrink before dropping). Nearby Tournaments (Z1 + Dec. 13 locals) comes first. Fairfax counts unchanged since Nov. 23 (14/6); Austin 3/1, Boston 1/1 unchanged.",
+      "vet_notes": "Monday full pass 2026-12-07. Scraped; needs Frank's Vet.",
+      "created_at": "2026-12-07T09:20:00-05:00"
     }
   ]
 }

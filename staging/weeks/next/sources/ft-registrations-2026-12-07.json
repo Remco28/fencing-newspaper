@@ -1,0 +1,596 @@
+{
+ "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations",
+ "retrieved_at": "2026-12-07T08:58:00-05:00",
+ "note": "Monday registrations snapshot (scraped, unvetted). Kept so next Monday can diff by name, not just counts.",
+ "tournaments": [
+  {
+   "name": "Z1 Tournament of Champions.",
+   "summary": "13 active entries from 8 club members.",
+   "venue": "Newtown, CT (NYA Sports & Fitness)",
+   "entries": [
+    [
+     "Gore, Amina",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Sat, Dec 12"
+    ],
+    [
+     "Sullivan, Adela",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Sat, Dec 12"
+    ],
+    [
+     "Young, Penelope",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Sat, Dec 12"
+    ],
+    [
+     "Gore, Noah",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Dec 12"
+    ],
+    [
+     "Young, Penelope",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sat, Dec 12"
+    ],
+    [
+     "Gore, Amina",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Siu, Mila",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Young, Penelope",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Young, Penelope",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Gore, Noah",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Shah-Mirani, Ash",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Cheng, Bryce",
+     "Youth 10 Men’s Epee (Y10ME)",
+     "Approved",
+     "Sun, Dec 13"
+    ],
+    [
+     "Shah Mirani, Rahi",
+     "Youth 10 Men’s Epee (Y10ME)",
+     "Approved",
+     "Sun, Dec 13"
+    ]
+   ]
+  },
+  {
+   "name": "Fairfax Challenge ROC, RJCC, RYC",
+   "summary": "14 active entries from 6 club members.",
+   "venue": "Fredericksburg, VA (Fredericksburg Convention Center)",
+   "entries": [
+    [
+     "Anderson, Connor",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Fri, Dec 18"
+    ],
+    [
+     "Anderson, Eric",
+     "Veteran Men’s Foil (VETMF)",
+     "Approved",
+     "Fri, Dec 18"
+    ],
+    [
+     "Gore, Amina",
+     "Division IA Women’s Epee (D1AWE)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Anderson, Connor",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Gore, Noah",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Sun, Sarah",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Anderson, Connor",
+     "Division II Men’s Epee (DV2ME)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Anderson, Eric",
+     "Division II Men’s Epee (DV2ME)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Gore, Noah",
+     "Division II Men’s Epee (DV2ME)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Gore, Amina",
+     "Division II Women’s Epee (DV2WE)",
+     "Approved",
+     "Sun, Dec 20"
+    ],
+    [
+     "Gore, Noah",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sun, Dec 20"
+    ],
+    [
+     "Gore, Amina",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Sun, Dec 20"
+    ],
+    [
+     "Anderson, Eric",
+     "Veteran Men’s Epee (VETME)",
+     "Approved",
+     "Sun, Dec 20"
+    ],
+    [
+     "Sun, Kang",
+     "Veteran Men’s Epee (VETME)",
+     "Approved",
+     "Sun, Dec 20"
+    ]
+   ]
+  },
+  {
+   "name": "Austin Challenge SYC and RCC",
+   "summary": "3 active entries from 1 club members.",
+   "venue": "Round Rock, TX (Round Rock Sports Center)",
+   "entries": [
+    [
+     "Young, Penelope",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Fri, Dec 18"
+    ],
+    [
+     "Young, Penelope",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sat, Dec 19"
+    ],
+    [
+     "Young, Penelope",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Sun, Dec 20"
+    ]
+   ]
+  },
+  {
+   "name": "Boston Fencing Club RYC/RCC",
+   "summary": "1 active entries from 1 club members.",
+   "venue": "Norton, MA (Wheaton College)",
+   "entries": [
+    [
+     "Milinkovic, Maksim",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Dec 19"
+    ]
+   ]
+  },
+  {
+   "name": "Neil Lazar Div1/Div2/Veteran ROC",
+   "summary": "4 active entries from 3 club members.",
+   "venue": "Bridgeport, CT (University of Bridgeport - Wheeler Recreation Center)",
+   "entries": [
+    [
+     "Gore, Amina",
+     "Division IA Women’s Epee (D1AWE)",
+     "Approved",
+     "Fri, Jan 1"
+    ],
+    [
+     "Milinkovic, Maksim",
+     "Division IA Men’s Epee (D1AME)",
+     "Approved",
+     "Fri, Jan 1"
+    ],
+    [
+     "Ng, Nico",
+     "Division IA Men’s Epee (D1AME)",
+     "Approved",
+     "Fri, Jan 1"
+    ],
+    [
+     "Gore, Amina",
+     "Division II Women’s Epee (DV2WE)",
+     "Approved",
+     "Sat, Jan 2"
+    ]
+   ]
+  },
+  {
+   "name": "Junior Olympics + January NAC",
+   "summary": "6 active entries from 3 club members.",
+   "venue": "Oklahoma City, OK (Oklahoma City Convention Center)",
+   "entries": [
+    [
+     "Gore, Amina",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Fri, Jan 8"
+    ],
+    [
+     "Liu, Lillian",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Fri, Jan 8"
+    ],
+    [
+     "Gore, Amina",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Sat, Jan 9"
+    ],
+    [
+     "Liu, Lillian",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Sat, Jan 9"
+    ],
+    [
+     "Ng, Nico",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sun, Jan 10"
+    ],
+    [
+     "Ng, Nico",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Mon, Jan 11"
+    ]
+   ]
+  },
+  {
+   "name": "Capitol Clash SYC/RCC & Y8",
+   "summary": "16 active entries from 10 club members.",
+   "venue": "Oxon Hill, MD (Gaylord National Resort and Convention Center)",
+   "entries": [
+    [
+     "Siu, Mila",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Sat, Jan 16"
+    ],
+    [
+     "Young, Penelope",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Sat, Jan 16"
+    ],
+    [
+     "Siu, Maximus",
+     "Youth 10 Men’s Epee (Y10ME)",
+     "Approved",
+     "Sat, Jan 16"
+    ],
+    [
+     "Gore, Noah",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Jan 16"
+    ],
+    [
+     "Ng, Nico",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Jan 16"
+    ],
+    [
+     "Liu, Clara",
+     "Youth 10 Women’s Epee (Y10WE)",
+     "Approved",
+     "Sat, Jan 16"
+    ],
+    [
+     "Gore, Noah",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Sun, Jan 17"
+    ],
+    [
+     "Ng, Remy",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Sun, Jan 17"
+    ],
+    [
+     "Kuo, Stella",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sun, Jan 17"
+    ],
+    [
+     "Siu, Mila",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sun, Jan 17"
+    ],
+    [
+     "Young, Penelope",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sun, Jan 17"
+    ],
+    [
+     "Siu, Madeline",
+     "Youth 8 Women’s Epee (Y8WE)",
+     "Approved",
+     "Sun, Jan 17"
+    ],
+    [
+     "Jiang, Christina",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Mon, Jan 18"
+    ],
+    [
+     "Siu, Mila",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Mon, Jan 18"
+    ],
+    [
+     "Young, Penelope",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Mon, Jan 18"
+    ],
+    [
+     "Ng, Remy",
+     "Youth 12 Men’s Epee (Y12ME)",
+     "Approved",
+     "Mon, Jan 18"
+    ]
+   ]
+  },
+  {
+   "name": "Miles Chamley-Watson Cup RYC/RJCC/ROC",
+   "summary": "2 active entries from 1 club members.",
+   "venue": "Providence, RI (Rhode Island Convention Center)",
+   "entries": [
+    [
+     "Milinkovic, Maksim",
+     "Division IA Men’s Epee (D1AME)",
+     "Approved",
+     "Fri, Feb 5"
+    ],
+    [
+     "Milinkovic, Maksim",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sat, Feb 6"
+    ]
+   ]
+  },
+  {
+   "name": "February NAC",
+   "summary": "5 active entries from 3 club members.",
+   "venue": "Richmond, VA (Greater Richmond Convention Center)",
+   "entries": [
+    [
+     "Milinkovic, Maksim",
+     "Division I Men’s Epee (DV1ME)",
+     "Approved",
+     "Fri, Feb 12"
+    ],
+    [
+     "Ng, Nico",
+     "Division I Men’s Epee (DV1ME)",
+     "Approved",
+     "Fri, Feb 12"
+    ],
+    [
+     "Milinkovic, Maksim",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sun, Feb 14"
+    ],
+    [
+     "Ng, Nico",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sun, Feb 14"
+    ],
+    [
+     "Gore, Amina",
+     "Junior Women’s Epee (JNRWE)",
+     "Approved",
+     "Mon, Feb 15"
+    ]
+   ]
+  },
+  {
+   "name": "Duel of the East Coast ROC/RJCC/RYC",
+   "summary": "3 active entries from 2 club members.",
+   "venue": "Phoenixville, PA (Greater Philadelphia Expo Center - Hall B)",
+   "entries": [
+    [
+     "Shah-Mirani, Ash",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Fri, Feb 26"
+    ],
+    [
+     "WU, Caden",
+     "Cadet Men’s Epee (CDTME)",
+     "Approved",
+     "Sat, Feb 27"
+    ],
+    [
+     "WU, Caden",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sun, Feb 28"
+    ]
+   ]
+  },
+  {
+   "name": "March NAC",
+   "summary": "10 active entries from 7 club members.",
+   "venue": "Atlantic City, NJ (Atlantic City Convention Center)",
+   "entries": [
+    [
+     "Gore, Noah",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Fri, Mar 5"
+    ],
+    [
+     "Ng, Remy",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Fri, Mar 5"
+    ],
+    [
+     "Shah-Mirani, Ash",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Fri, Mar 5"
+    ],
+    [
+     "Aguirre, Pablo",
+     "Division II Men’s Epee (DV2ME)",
+     "Approved",
+     "Sat, Mar 6"
+    ],
+    [
+     "Gore, Noah",
+     "Division II Men’s Epee (DV2ME)",
+     "Approved",
+     "Sat, Mar 6"
+    ],
+    [
+     "WU, Caden",
+     "Division II Men’s Epee (DV2ME)",
+     "Approved",
+     "Sat, Mar 6"
+    ],
+    [
+     "Jiang, Christina",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Sat, Mar 6"
+    ],
+    [
+     "Siu, Mila",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Sat, Mar 6"
+    ],
+    [
+     "Siu, Mila",
+     "Youth 14 Women’s Epee (Y14WE)",
+     "Approved",
+     "Sun, Mar 7"
+    ],
+    [
+     "Ng, Remy",
+     "Youth 12 Men’s Epee (Y12ME)",
+     "Approved",
+     "Sun, Mar 7"
+    ]
+   ]
+  },
+  {
+   "name": "Cherry Blossom - D1A/VET",
+   "summary": "1 active entries from 1 club members.",
+   "venue": "College Park, MD (University of Maryland Reckord Armory)",
+   "entries": [
+    [
+     "Milinkovic, Maksim",
+     "Division IA Men’s Epee (D1AME)",
+     "Approved",
+     "Sun, Mar 14"
+    ]
+   ]
+  },
+  {
+   "name": "American Challenge RJCC/RYC",
+   "summary": "5 active entries from 4 club members.",
+   "venue": "Suffern, NY (Rockland Community College, Eugene Levy Field House)",
+   "entries": [
+    [
+     "Shah-Mirani, Ash",
+     "Youth 14 Men’s Epee (Y14ME)",
+     "Approved",
+     "Fri, Apr 23"
+    ],
+    [
+     "Siu, Mila",
+     "Cadet Women’s Epee (CDTWE)",
+     "Approved",
+     "Sat, Apr 24"
+    ],
+    [
+     "Aguirre, Pablo",
+     "Junior Men’s Epee (JNRME)",
+     "Approved",
+     "Sat, Apr 24"
+    ],
+    [
+     "Siu, Mila",
+     "Youth 12 Women’s Epee (Y12WE)",
+     "Approved",
+     "Sun, Apr 25"
+    ],
+    [
+     "Shah Mirani, Rahi",
+     "Youth 10 Men’s Epee (Y10ME)",
+     "Approved",
+     "Sun, Apr 25"
+    ]
+   ]
+  }
+ ]
+}
