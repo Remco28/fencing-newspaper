@@ -1,5 +1,24 @@
 # Issue No. 10 — pass log
 
+## 2026-12-08 daily email check + FencingTracker quick look (8:00 AM ET)
+
+**Email (AgentMail efc.weekly):** two new messages, both ingested and labeled processed. Paginated the whole inbox (81 messages); these were the only ones not already labeled processed. Both senders are on the auto-vet allowlist.
+
+- Club Mailchimp "Group Class + Holiday Party🎄" (Mon. Dec. 7, 9:45 AM ET; allowlisted, auto-vetted by auto-club-mailchimp). Message-ID <d0ff43e598e6fe5cb242389b7.f656c71db1.20261207144518.41d4b4ac95.f8669cd4@mail150.atl241.mcsv.net>. Arrived after Monday's 8:57 AM ET second email pass, so it was still unprocessed. Body: all lessons today and tomorrow; Musketeers Group Class today at 4:30 p.m.; Advanced Group Class tomorrow at 6:00 p.m. (Dec. 7–8; classes stay excluded, not staged). Holiday Party reminder: "this Friday 12/11 @ 7:00PM! All parents and kids are welcome to come!" Time already staged from the Fri. Dec. 4 newsletter. No venue, cost, or RSVP. Appended provenance on email-holiday-party-2026-12-11; body not changed. Winter Camp: coming up on 12/27; please reach out if attending. No new camp dates, hours, or price. Appended provenance on chat-winter-camp-reminder. Media extract: the 1080x1350 Winter Camp schedule graphic is identical bytes to staging/weeks/next/media/winter-camp-schedule-2026-10-22.png. The 500x500 club-logo JPEG was not extracted. Social icons and a 1×1 tracking pixel skipped. No MIME attachments.
+
+- Chunky Monkey club-schedule digest "Club schedule · Tuesday, December 8" (Tue. Dec. 8, 7:00 AM ET; allowlisted, auto-vetted by auto-chunkymonkey). Message-ID <010001a2558674a5-24b54041-20a2-42a8-b377-04fbbbfc2dec-000000@email.amazonses.com>. Watched-tournaments digest, data as of Dec. 7, 6:00 PM:
+  - NYFA Youth Cup #2 (NYFA Brooklyn), Sun. Dec. 13: still 12:30 p.m. Y12 Women's Epee, Jiang, Christina. Unchanged. Provenance appended.
+  - Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13: still 10:00 a.m. Cadet Men's Epee, WU, Caden; 2:30 p.m. Y12 Men's Epee, WU, Miles. Unchanged. Print Caden Wu (roster). Miles Wu still not on the roster.
+  - NYFA Youth Cup #3 (NYFA Brooklyn), Feb. 21: "Nobody signed up yet." Not staged (empty list, well past the next issue).
+  - Fencers Club Youth Epee Cup (Sun. Dec. 6) is no longer on the watched list (event past). Not an entries change. Still a results watch.
+  No attachments; no media extract. No other new mail. No change to the entries.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-08 7:58 AM ET): no new Elite FC result versus the Dec. 7 passes. The club page still leads with NJFA - Div. 3 and Y8-Y14 Epee (Dec. 1, 2026, 2 results): Owen Li 8th in DV3XE (already staged unvetted as ft-njfa-div3-owen-li-2026-12-01); the other listing is Brendan Mendez, skipped per the standing rule. Next tournaments unchanged: Cobra Challenge SYC/RCC (Nov. 27–29). December SJCC (Milwaukee, Dec. 4–6; Nico Ng, Amina Gore, Anayaa Sheth) is not on the club results page. Fencers Club Youth Epee Cup (Dec. 6; Remy Ng) is also not on the club page. The HTML fetch truncated at 524,288 bytes; the jump list and the newest result table were complete at the top, so no second fetch. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-01 returned 0 items (http 200, source=cache). December SJCC = USA Fencing 12428. Results for the four epee events (CDTME 79209, JNRME 79218, JNRWE 79221, CDTWE 79212) were requested with --live; each returned http 200, items=0, final=false, fetched_at 2026-12-08 12:59–13:00 UTC (7:59–8:00 AM ET). The response still labels source=cache. No Elite FC SJCC places to stage. This agrees with the direct FencingTracker club-page look (SJCC not listed). No API-vs-direct mismatch to flag.
+
+**For Frank:** nothing that needs him. The Monday club newsletter repeats the Holiday Party (Friday, Dec. 11, 7:00 p.m.; parents and kids welcome) and the Winter Camp reminder (12/27), with no new print facts. Tuesday's Chunky Monkey entry lists are unchanged. No new result on FencingTracker; December SJCC and Fencers Club Youth Epee Cup results are still not posted.
+
 ## 2026-12-07 Monday full pass + pre-budget email pass (8:56–9:35 AM ET)
 
 Follows the 8:02 AM daily pass (commit 1b81f08). Not duplicated here.

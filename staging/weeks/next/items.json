@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-07T09:20:00-05:00",
+  "updated_at": "2026-12-08T08:00:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -200,6 +200,18 @@
           "url": "https://mailchi.mp/3312976920bc/group-class-winter-camp?e=f656c71db1",
           "vetted_by": "auto-club-mailchimp",
           "note": "Fri. Dec. 4 club Mailchimp (9:47 AM ET, after Friday's morning pass); ingested Mon. Dec. 7. Restates Winter Camp is coming up on 12/27; please reach out as soon as possible if you plan on attending. No hours or price in this email. Same Oct. 22 schedule graphic (identical bytes to staging/weeks/next/media/winter-camp-schedule-2026-10-22.png). Other image was the 500x500 club-logo JPEG — not extracted. No new media."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261207144518.41d4b4ac95.f8669cd4@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class + Holiday Party🎄",
+          "received_at": "2026-12-07T09:45:27-05:00",
+          "retrieved_at": "2026-12-08T08:00:00-05:00",
+          "url": "https://mailchi.mp/26407d61eb64/group-class-holiday-party?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Mon. Dec. 7 club Mailchimp ingested Tue. Dec. 8. Restates Winter Camp is coming up on 12/27; please reach out if you plan on attending. No new camp dates, hours, or price. Media: the 1080x1350 schedule graphic is identical bytes to staging/weeks/next/media/winter-camp-schedule-2026-10-22.png (same URL .../39390b91-c882-078d-7d6a-9b3a39e77765.png). The 500x500 JPEG is the club logo and was not extracted. Social icons and a 1x1 tracking pixel skipped. No MIME attachments."
         }
       ],
       "media_path": "staging/weeks/next/media/efc-winter-camp-2026-flyer-email.png",
@@ -245,7 +257,7 @@
         ],
         "text_copy": "staging/weeks/next/sources/email-fwd-winter-camp-2026-10-07.txt"
       },
-      "updated_at": "2026-12-07T08:02:00-05:00",
+      "updated_at": "2026-12-08T08:00:00-05:00",
       "ingest_notes": [
         "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending).",
         "2026-11-30 9:38 PM ET: Mon Nov 30 club Mailchimp ('Group Class! + Congrats!') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. No new camp graphic in this mail.",
@@ -314,10 +326,22 @@
           "url": "https://mailchi.mp/3312976920bc/group-class-winter-camp?e=f656c71db1",
           "vetted_by": "auto-club-mailchimp",
           "note": "Fri. Dec. 4 club Mailchimp (9:47 AM ET, after Friday's morning pass); ingested on the Mon. Dec. 7 daily pass. NEW fact: Holiday Party is Friday, Dec. 11, at 7:00 p.m. (email: 'next Friday, 12/11 @ 7:00PM'). Also: food, drinks, desserts etc.; everyone welcome; 'We really hope you can make it!!' Venue, cost, and RSVP still not stated. 17 Watchung Ave remains the newsletter sign-off, not clearly the party location."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261207144518.41d4b4ac95.f8669cd4@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class + Holiday Party🎄",
+          "received_at": "2026-12-07T09:45:27-05:00",
+          "retrieved_at": "2026-12-08T08:00:00-05:00",
+          "url": "https://mailchi.mp/26407d61eb64/group-class-holiday-party?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Mon. Dec. 7 club Mailchimp (9:45 AM ET, after Monday's 8:57 AM ET second email pass); ingested Tue. Dec. 8 daily pass. Restates the Holiday Party: 'this Friday 12/11 @ 7:00PM' and 'All parents and kids are welcome to come! We hope you can make it!' Time already staged from the Dec. 4 newsletter. No venue, cost, or RSVP. Body not changed. Same-email class reminders (lessons today and tomorrow; Musketeers Group Class today 4:30 p.m.; Advanced Group Class tomorrow 6:00 p.m.) are for Dec. 7–8 and were not staged (classes stay excluded)."
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-08T08:00:00-05:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11, 7:00 p.m., still upcoming. Time is now from the Dec. 4 club Mailchimp (auto-vetted). Venue, cost, and RSVP are still not in any vetted source; the 17 Watchung Ave line remains the newsletter sign-off, not clearly the party location.",
       "carried_at": "2026-12-01T04:05:00-05:00"
@@ -1221,7 +1245,7 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-01T07:55:00-05:00",
       "created_at": "2026-12-01T07:55:00-05:00",
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-08T08:00:00-05:00",
       "entries_last_confirmed": "2026-12-07T08:02:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
@@ -1303,6 +1327,15 @@
           "received_at": "2026-12-07T07:00:02-05:00",
           "retrieved_at": "2026-12-07T08:02:00-05:00",
           "note": "Unchanged after the event: still lists Remy Ng in 10:00 AM Y14 Men's Epee. Data as of Dec. 7, 6:00 AM. Event was yesterday (Sun. Dec. 6). No results on the FencingTracker club page this morning."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a2558674a5-24b54041-20a2-42a8-b377-04fbbbfc2dec-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Tuesday, December 8",
+          "received_at": "2026-12-08T07:00:04-05:00",
+          "retrieved_at": "2026-12-08T08:00:00-05:00",
+          "note": "The Tue. Dec. 8 digest no longer lists Fencers Club Youth Epee Cup (Sun. Dec. 6, now past). Watched tournaments on this digest: NYFA Youth Cup #2 (Dec. 13), Wanglei December Super Cup (Dec. 13), NYFA Youth Cup #3 (Feb. 21, nobody signed up). Not an entries change for a future event. Remains a results watch; no result on the FencingTracker club page this morning."
         }
       ],
       "change": "ADD Ng, Remy — Y14ME (Sun Dec 6, 10:00 AM). Event had been empty since the Wed. Dec. 2 digest.",
@@ -1322,8 +1355,8 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-07T08:02:00-05:00",
-      "entries_last_confirmed": "2026-12-07T08:02:00-05:00",
+      "updated_at": "2026-12-08T08:00:00-05:00",
+      "entries_last_confirmed": "2026-12-08T08:00:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1377,6 +1410,15 @@
           "received_at": "2026-12-07T07:00:02-05:00",
           "retrieved_at": "2026-12-07T08:02:00-05:00",
           "note": "Unchanged: still Christina Jiang, 12:30 PM Y12 Women's Epee. Data as of Dec. 6, 6:00 AM (same as-of as the Sun. digest)."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a2558674a5-24b54041-20a2-42a8-b377-04fbbbfc2dec-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Tuesday, December 8",
+          "received_at": "2026-12-08T07:00:04-05:00",
+          "retrieved_at": "2026-12-08T08:00:00-05:00",
+          "note": "Unchanged: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, still lists Christina Jiang in 12:30 PM Y12 Women's Epee. Data as of Dec. 7, 6:00 PM."
         }
       ]
     },
@@ -1394,8 +1436,8 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-07T08:02:00-05:00",
-      "entries_last_confirmed": "2026-12-07T08:02:00-05:00",
+      "updated_at": "2026-12-08T08:00:00-05:00",
+      "entries_last_confirmed": "2026-12-08T08:00:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1454,6 +1496,15 @@
           "received_at": "2026-12-07T07:00:02-05:00",
           "retrieved_at": "2026-12-07T08:02:00-05:00",
           "note": "Unchanged: still Caden Wu and Miles Wu in the same events. Data as of Dec. 6, 6:00 AM (same as-of as the Sun. digest)."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a2558674a5-24b54041-20a2-42a8-b377-04fbbbfc2dec-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Tuesday, December 8",
+          "received_at": "2026-12-08T07:00:04-05:00",
+          "retrieved_at": "2026-12-08T08:00:00-05:00",
+          "note": "Unchanged: Wanglei Fencing December Super Cup, Sun. Dec. 13, still lists WU, Caden in 10:00 AM Cadet Men's Epee and WU, Miles in 2:30 PM Y12 Men's Epee. Data as of Dec. 7, 6:00 PM. Print Caden Wu (roster). Miles Wu still not on the roster."
         }
       ]
     },
