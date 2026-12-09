@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-08T08:00:00-05:00",
+  "updated_at": "2026-12-09T07:54:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -1355,8 +1355,8 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-08T08:00:00-05:00",
-      "entries_last_confirmed": "2026-12-08T08:00:00-05:00",
+      "updated_at": "2026-12-09T07:54:00-05:00",
+      "entries_last_confirmed": "2026-12-09T07:54:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1419,25 +1419,34 @@
           "received_at": "2026-12-08T07:00:04-05:00",
           "retrieved_at": "2026-12-08T08:00:00-05:00",
           "note": "Unchanged: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, still lists Christina Jiang in 12:30 PM Y12 Women's Epee. Data as of Dec. 7, 6:00 PM."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a25aacc97e-1ec9728e-1e9d-40b7-9a2e-6741730487d8-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Wednesday, December 9",
+          "received_at": "2026-12-09T07:00:02-05:00",
+          "retrieved_at": "2026-12-09T07:54:00-05:00",
+          "note": "Unchanged: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, still lists Christina Jiang in 12:30 PM Y12 Women's Epee. Data as of Dec. 9, 6:00 AM."
         }
       ]
     },
     {
       "id": "email-agentmail-wanglei-december-super-cup-entries-2026-12-04",
       "kind": "signup_row",
-      "headline": "Wanglei Fencing December Super Cup (Dec. 13) — Caden Wu and Miles Wu entered",
-      "body": "Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13. Chunky Monkey club-schedule digest Fri. Dec. 4 (data as of Dec. 3, 9:53 a.m.) lists two Elite FC entries: Caden Wu in 10:00 a.m. Cadet Men's Epee (digest form \"WU, Caden\"); Miles Wu in 2:30 p.m. Y12 Men's Epee (digest form \"WU, Miles\"). 2 entries / 2 fencers. Print Caden Wu from the roster (digest all-caps the family name). Miles Wu is not on the club roster; print as Miles Wu from the digest form, pending an official page. Not previously in the No. 10 pile.",
+      "headline": "Wanglei Fencing December Super Cup (Dec. 13) — Caden Wu, Ian Huang and Miles Wu entered",
+      "body": "Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13. Chunky Monkey club-schedule digest Wed. Dec. 9 (data as of Dec. 9, 6:00 a.m.) lists three Elite FC entries: Caden Wu in 10:00 a.m. Cadet Men's Epee (digest form \"WU, Caden\"); Ian Huang in 11:30 a.m. Y10 Men's Epee (digest form \"Huang, Ian\"); Miles Wu in 2:30 p.m. Y12 Men's Epee (digest form \"WU, Miles\"). 3 entries / 3 fencers. CHANGE versus the Tue. Dec. 8 digest (data as of Dec. 7, 6:00 p.m.), which listed only Caden Wu and Miles Wu. Print Caden Wu and Ian Huang from the roster (digest all-caps the family name on Wu). Miles Wu is not on the club roster; print as Miles Wu from the digest form, pending an official page.",
       "source": "email",
-      "message_id": "<010001a250601196-964c4780-b847-4213-8b9d-76668488639a-000000@email.amazonses.com>",
+      "message_id": "<010001a25aacc97e-1ec9728e-1e9d-40b7-9a2e-6741730487d8-000000@email.amazonses.com>",
       "from": "chunkymonkey@agentmail.to",
-      "subject": "Club schedule · Monday, December 7",
+      "subject": "Club schedule · Wednesday, December 9",
       "target_week": "next",
       "vetted": true,
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-08T08:00:00-05:00",
-      "entries_last_confirmed": "2026-12-08T08:00:00-05:00",
+      "updated_at": "2026-12-09T07:54:00-05:00",
+      "entries_last_confirmed": "2026-12-09T07:54:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1453,13 +1462,18 @@
         ],
         [
           "Sun. Dec. 13",
+          "11:30 a.m. Y10 Men's Epee",
+          "Ian Huang"
+        ],
+        [
+          "Sun. Dec. 13",
           "2:30 p.m. Y12 Men's Epee",
           "Miles Wu"
         ]
       ],
-      "row_count": 2,
-      "entries_count": "2 fencers / 2 entries",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Caden Wu, Cadet Men's Epee 10:00 a.m.; Miles Wu, Y12 Men's Epee 2:30 p.m., Sun. Dec. 13).",
+      "row_count": 3,
+      "entries_count": "3 fencers / 3 entries",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Caden Wu, Cadet Men's Epee 10:00 a.m.; Miles Wu, Y12 Men's Epee 2:30 p.m., Sun. Dec. 13).\n[2026-12-09 7:54 AM ET] CHANGE on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.): Ian Huang is listed in 11:30 a.m. Y10 Men's Epee. Caden Wu (10:00 a.m. Cadet Men's Epee) and Miles Wu (2:30 p.m. Y12 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Ian Huang (roster/people.json, id ian-huang).",
       "provenance": [
         {
           "type": "email",
@@ -1505,8 +1519,18 @@
           "received_at": "2026-12-08T07:00:04-05:00",
           "retrieved_at": "2026-12-08T08:00:00-05:00",
           "note": "Unchanged: Wanglei Fencing December Super Cup, Sun. Dec. 13, still lists WU, Caden in 10:00 AM Cadet Men's Epee and WU, Miles in 2:30 PM Y12 Men's Epee. Data as of Dec. 7, 6:00 PM. Print Caden Wu (roster). Miles Wu still not on the roster."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a25aacc97e-1ec9728e-1e9d-40b7-9a2e-6741730487d8-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Wednesday, December 9",
+          "received_at": "2026-12-09T07:00:02-05:00",
+          "retrieved_at": "2026-12-09T07:54:00-05:00",
+          "note": "CHANGE: Wanglei Fencing December Super Cup, Sun. Dec. 13, now lists three Elite FC entries. Sunday, December 13, 10:00 AM Cadet Men's Epee: WU, Caden; 11:30 AM Y10 Men's Epee: Huang, Ian; 2:30 PM Y12 Men's Epee: WU, Miles. All Elite Fencers Club. Data as of Dec. 9, 6:00 AM. Ian Huang is new versus the Tue. Dec. 8 digest. Print Ian Huang (roster)."
         }
-      ]
+      ],
+      "change": "ADD Huang, Ian — Y10ME (Sun Dec 13, 11:30 AM). New on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.)."
     },
     {
       "id": "ft-njfa-div3-owen-li-2026-12-01",

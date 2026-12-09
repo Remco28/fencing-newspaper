@@ -1,5 +1,21 @@
 # Issue No. 10 — pass log
 
+## 2026-12-09 daily email check + FencingTracker quick look (7:54 AM ET)
+
+**Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (82 threads), including spam/blocked/unauthenticated filters; this was the only thread not already labeled processed. Sender is on the auto-vet allowlist.
+
+- Chunky Monkey club-schedule digest "Club schedule · Wednesday, December 9" (Wed. Dec. 9, 7:00 AM ET; allowlisted, auto-vetted by auto-chunkymonkey). Message-ID <010001a25aacc97e-1ec9728e-1e9d-40b7-9a2e-6741730487d8-000000@email.amazonses.com>. Watched-tournaments digest, data as of Dec. 9, 6:00 AM:
+  - NYFA Youth Cup #2 (NYFA Brooklyn), Sun. Dec. 13: still 12:30 p.m. Y12 Women's Epee, Jiang, Christina. Unchanged. Provenance appended.
+  - Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13: CHANGE — now 10:00 a.m. Cadet Men's Epee, WU, Caden; 11:30 a.m. Y10 Men's Epee, Huang, Ian; 2:30 p.m. Y12 Men's Epee, WU, Miles. The Tue. Dec. 8 digest (data as of Dec. 7, 6:00 p.m.) listed only Caden Wu and Miles Wu. Ian Huang is new. Updated email-agentmail-wanglei-december-super-cup-entries-2026-12-04 to 3 entries / 3 fencers. Print Caden Wu and Ian Huang (roster). Miles Wu still not on the roster.
+  - NYFA Youth Cup #3 (NYFA Brooklyn), Feb. 21: "Nobody signed up yet." Not staged (empty list, well past the next issue).
+  No attachments; no media extract. No other new mail.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-09 7:52 AM ET): no new Elite FC result versus the Dec. 8 pass. The club page still leads with NJFA - Div. 3 and Y8-Y14 Epee (Dec. 1, 2026, 2 results): Owen Li 8th in DV3XE (already staged unvetted as ft-njfa-div3-owen-li-2026-12-01); the other listing is Brendan Mendez, skipped per the standing rule. Next tournaments unchanged: Cobra Challenge SYC/RCC (Nov. 27–29). December SJCC (Milwaukee, Dec. 4–6; Nico Ng, Amina Gore, Anayaa Sheth) is not on the club results page. Fencers Club Youth Epee Cup (Dec. 6; Remy Ng) is also not on the club page. The HTML fetch truncated at 524,288 bytes; the jump list and the newest result table were complete at the top, so no second fetch. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-01 returned 0 items (http 200, source=cache). December SJCC = USA Fencing 12428. Live results for the four epee events (CDTME 79209, JNRME 79218, JNRWE 79221, CDTWE 79212) each returned http 200, source=live, items=0, final=false, fetched_at 2026-12-09 12:53–12:54 UTC (7:53–7:54 AM ET). No Elite FC SJCC places to stage. This agrees with the direct FencingTracker club-page look (SJCC not listed). No API-vs-direct mismatch to flag.
+
+**For Frank:** entries change — Ian Huang is now listed for the Wanglei Fencing December Super Cup this Sunday, Dec. 13, 11:30 a.m. Y10 Men's Epee (Chunky Monkey digest, data as of Dec. 9, 6:00 a.m.). Yesterday's digest had only Caden Wu (Cadet Men's Epee, 10:00 a.m.) and Miles Wu (Y12 Men's Epee, 2:30 p.m.). Auto-vetted and staged. Ian Huang is on the roster. NYFA Youth Cup #2 is unchanged (Christina Jiang). No strong new result on FencingTracker; December SJCC and Fencers Club Youth Epee Cup results are still not posted.
+
 ## 2026-12-08 daily email check + FencingTracker quick look (8:00 AM ET)
 
 **Email (AgentMail efc.weekly):** two new messages, both ingested and labeled processed. Paginated the whole inbox (81 messages); these were the only ones not already labeled processed. Both senders are on the auto-vet allowlist.
