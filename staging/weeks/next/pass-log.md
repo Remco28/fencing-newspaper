@@ -136,3 +136,22 @@ First weekday pass after the No. 9 roll-forward (commit 712f007, 2026-12-01 4:05
 
 ## 2026-12-02 Wednesday skim (10:05 AM ET)
 AskFRED nearby epee (1 live call): Artdu Epee Dec 6, NJFA (held), Bernards HS Dec 19, Medeo camp, etc.; all already staged or held. FencingTracker club page unchanged from the 7:52 AM look. Nothing new to stage.
+
+## 2026-12-09 Wednesday skim (10:00 AM ET)
+Follows the 7:54 AM daily pass (commit c43229a). Light midweek skim per SOURCES.md.
+
+**FencingTracker** (1 fetch, club results page, 10:00 AM ET): unchanged since the 7:52 AM look. Still leads with NJFA - Div. 3 and Y8-Y14 Epee (Dec. 1, 2026, 2 results): Owen Li 8th in DV3XE (already staged unvetted); the other listing is Brendan Mendez, skipped per the standing rule. December SJCC (Dec. 4–6) and Fencers Club Youth Epee Cup (Dec. 6) still not on the club page.
+
+**USA Fencing direct (December SJCC results):** tournament 12428 results endpoint for the four epee events (CDTME 79209, JNRME 79218, JNRWE 79221, CDTWE 79212) each shows "Total Results 0" (10:02 AM ET). Still not posted; agrees with FencingTracker.
+
+**Club website** (home + camps page, 10:00 AM ET): Winter Camp 2026 still Dec. 27–31; nothing new.
+
+**AskFRED** (1 call): nearby upcoming epee: NJFA Dec. 29 (hold), Bernards HS Senior Open Dec. 19 (staged), Medeo winter epee camp Dec. 27–31, HS frosh/soph events (Morris Knolls Jan. 10; Montclair Feb. 14; Columbia Feb. 20), Fencers Club Youth Epee Cup May 9, 2027, Miernik June 6, Melcher June 20. No new nearby tournament versus the Dec. 7 Monday pass.
+
+**fencing-api cross-check:** cached club-results since 2026-12-01: 0 items (matches FT). Cached Z1 entrants (12141; cache fetched Dec. 7, 9:04 AM ET, marked stale): 13 Elite Fencers Club epee entries, same names/events as the staged Z1 board (13/8). James Boudreaux (Elite Fencing Academy, Junior Men's Epee) excluded, different club. A live Z1 refresh was attempted once; the job was still polling when the client's 8-call cap hit, so no fresh Z1 list. No API-vs-direct disagreement.
+
+**Web news:** Google News RSS (fencing epee; + New Jersey): college duals, Tashkent/Ndolo follow-ups; NJ items are 2025–26 season. USA Fencing epee news: stale (2024). NJ.com boys/girls HS fencing: still 2025–26 postseason.
+
+**X** (4 calls: @FIE_fencing, @njitfencing, @TigerFencing timelines; one epee World Cup/NAC search): Tashkent medal posts consistent with the staged lead. Side angle (unvetted, X only): posts say the FIE moved the épée World Cup from Richmond, B.C. to Tashkent because Canada bars Russian/Belarusian athletes. Not staged; not checked against FIE.
+
+**Result:** nothing new to stage. No changes to items.json.
