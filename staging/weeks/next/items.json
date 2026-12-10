@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-09T07:54:00-05:00",
+  "updated_at": "2026-12-10T07:58:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -257,11 +257,12 @@
         ],
         "text_copy": "staging/weeks/next/sources/email-fwd-winter-camp-2026-10-07.txt"
       },
-      "updated_at": "2026-12-08T08:00:00-05:00",
+      "updated_at": "2026-12-10T07:58:00-05:00",
       "ingest_notes": [
         "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending).",
         "2026-11-30 9:38 PM ET: Mon Nov 30 club Mailchimp ('Group Class! + Congrats!') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. No new camp graphic in this mail.",
-        "2026-12-07 8:02 AM ET: Fri. Dec. 4 club Mailchimp ('Group Class + Winter Camp') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. Same Oct. 22 schedule graphic already on file; club logo only otherwise."
+        "2026-12-07 8:02 AM ET: Fri. Dec. 4 club Mailchimp ('Group Class + Winter Camp') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. Same Oct. 22 schedule graphic already on file; club logo only otherwise.",
+        "2026-12-10 7:58 AM ET: Wed. Dec. 9 club Mailchimp ('Group Class! + Holiday Party🎁', 9:44 AM ET) renews the reminder: Elite FC Winter Camp is coming up on 12/27; please let me know if you are attending. No new dates, hours, or price. The 1080x1350 Winter Camp schedule graphic is identical bytes to staging/weeks/next/media/winter-camp-schedule-2026-10-22.png. The 500x500 club-logo JPEG was not extracted."
       ],
       "held_for": "Issue No. 3",
       "hold_note": "chat: Frank 2026-10-12: skip Winter Camp this week; hold for No. 3.",
@@ -338,10 +339,22 @@
           "url": "https://mailchi.mp/26407d61eb64/group-class-holiday-party?e=f656c71db1",
           "vetted_by": "auto-club-mailchimp",
           "note": "Mon. Dec. 7 club Mailchimp (9:45 AM ET, after Monday's 8:57 AM ET second email pass); ingested Tue. Dec. 8 daily pass. Restates the Holiday Party: 'this Friday 12/11 @ 7:00PM' and 'All parents and kids are welcome to come! We hope you can make it!' Time already staged from the Dec. 4 newsletter. No venue, cost, or RSVP. Body not changed. Same-email class reminders (lessons today and tomorrow; Musketeers Group Class today 4:30 p.m.; Advanced Group Class tomorrow 6:00 p.m.) are for Dec. 7–8 and were not staged (classes stay excluded)."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261209144415.1b3a73c56f.25c9236b@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class! + Holiday Party🎁",
+          "received_at": "2026-12-09T09:44:20-05:00",
+          "retrieved_at": "2026-12-10T07:58:00-05:00",
+          "url": "https://mailchi.mp/f16e9b9920a9/group-class-holiday-party?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Wed. Dec. 9 club Mailchimp (9:44 AM ET, after Wednesday's 7:54 AM ET daily pass); ingested Thu. Dec. 10 daily pass. Restates the Holiday Party: 'On Friday @ 7:00PM we will have our annual Elite FC Holiday Party!!' Food, drinks, dessert etc.; all parents and kids welcome. Time already staged. No venue, cost, or RSVP. Body not changed. Same-email class reminders (lessons today and tomorrow; Musketeers Group Class today 5:00 p.m.; Advanced Group Class tomorrow 6:00 p.m.; no Footwork Class today) are for Dec. 9–10 and were not staged (classes stay excluded)."
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-12-08T08:00:00-05:00",
+      "updated_at": "2026-12-10T07:58:00-05:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11, 7:00 p.m., still upcoming. Time is now from the Dec. 4 club Mailchimp (auto-vetted). Venue, cost, and RSVP are still not in any vetted source; the 17 Watchung Ave line remains the newsletter sign-off, not clearly the party location.",
       "carried_at": "2026-12-01T04:05:00-05:00"
@@ -1347,16 +1360,16 @@
       "headline": "NYFA Youth Cup #2 (Brooklyn, Dec. 13) — Christina Jiang entered (Y12 Women's Epee)",
       "body": "NYFA Youth Cup #2 (NYFA Brooklyn), Sun. Dec. 13. Chunky Monkey club-schedule digest Fri. Dec. 4 (data as of Dec. 3, 9:54 a.m.) lists one Elite FC entry: Christina Jiang in 12:30 p.m. Y12 Women's Epee (digest form \"Jiang, Christina\"). 1 entry / 1 fencer. Not previously in the No. 10 pile.",
       "source": "email",
-      "message_id": "<010001a250601196-964c4780-b847-4213-8b9d-76668488639a-000000@email.amazonses.com>",
+      "message_id": "<010001a25fd32555-1f42c5a4-edcd-4200-afe0-0fc0deab0d84-000000@email.amazonses.com>",
       "from": "chunkymonkey@agentmail.to",
-      "subject": "Club schedule · Monday, December 7",
+      "subject": "Club schedule · Thursday, December 10",
       "target_week": "next",
       "vetted": true,
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-09T07:54:00-05:00",
-      "entries_last_confirmed": "2026-12-09T07:54:00-05:00",
+      "updated_at": "2026-12-10T07:58:00-05:00",
+      "entries_last_confirmed": "2026-12-10T07:58:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1428,6 +1441,15 @@
           "received_at": "2026-12-09T07:00:02-05:00",
           "retrieved_at": "2026-12-09T07:54:00-05:00",
           "note": "Unchanged: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, still lists Christina Jiang in 12:30 PM Y12 Women's Epee. Data as of Dec. 9, 6:00 AM."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a25fd32555-1f42c5a4-edcd-4200-afe0-0fc0deab0d84-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Thursday, December 10",
+          "received_at": "2026-12-10T07:00:02-05:00",
+          "retrieved_at": "2026-12-10T07:58:00-05:00",
+          "note": "Unchanged: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, still lists Christina Jiang in 12:30 PM Y12 Women's Epee. Data as of Dec. 9, 6:00 AM (same as-of time as the Wed. Dec. 9 digest)."
         }
       ]
     },
@@ -1437,16 +1459,16 @@
       "headline": "Wanglei Fencing December Super Cup (Dec. 13) — Caden Wu, Ian Huang and Miles Wu entered",
       "body": "Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13. Chunky Monkey club-schedule digest Wed. Dec. 9 (data as of Dec. 9, 6:00 a.m.) lists three Elite FC entries: Caden Wu in 10:00 a.m. Cadet Men's Epee (digest form \"WU, Caden\"); Ian Huang in 11:30 a.m. Y10 Men's Epee (digest form \"Huang, Ian\"); Miles Wu in 2:30 p.m. Y12 Men's Epee (digest form \"WU, Miles\"). 3 entries / 3 fencers. CHANGE versus the Tue. Dec. 8 digest (data as of Dec. 7, 6:00 p.m.), which listed only Caden Wu and Miles Wu. Print Caden Wu and Ian Huang from the roster (digest all-caps the family name on Wu). Miles Wu is not on the club roster; print as Miles Wu from the digest form, pending an official page.",
       "source": "email",
-      "message_id": "<010001a25aacc97e-1ec9728e-1e9d-40b7-9a2e-6741730487d8-000000@email.amazonses.com>",
+      "message_id": "<010001a25fd32555-1f42c5a4-edcd-4200-afe0-0fc0deab0d84-000000@email.amazonses.com>",
       "from": "chunkymonkey@agentmail.to",
-      "subject": "Club schedule · Wednesday, December 9",
+      "subject": "Club schedule · Thursday, December 10",
       "target_week": "next",
       "vetted": true,
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-09T07:54:00-05:00",
-      "entries_last_confirmed": "2026-12-09T07:54:00-05:00",
+      "updated_at": "2026-12-10T07:58:00-05:00",
+      "entries_last_confirmed": "2026-12-10T07:58:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1528,6 +1550,15 @@
           "received_at": "2026-12-09T07:00:02-05:00",
           "retrieved_at": "2026-12-09T07:54:00-05:00",
           "note": "CHANGE: Wanglei Fencing December Super Cup, Sun. Dec. 13, now lists three Elite FC entries. Sunday, December 13, 10:00 AM Cadet Men's Epee: WU, Caden; 11:30 AM Y10 Men's Epee: Huang, Ian; 2:30 PM Y12 Men's Epee: WU, Miles. All Elite Fencers Club. Data as of Dec. 9, 6:00 AM. Ian Huang is new versus the Tue. Dec. 8 digest. Print Ian Huang (roster)."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a25fd32555-1f42c5a4-edcd-4200-afe0-0fc0deab0d84-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Thursday, December 10",
+          "received_at": "2026-12-10T07:00:02-05:00",
+          "retrieved_at": "2026-12-10T07:58:00-05:00",
+          "note": "Unchanged: Wanglei Fencing December Super Cup, Sun. Dec. 13, still lists Caden Wu (10:00 AM Cadet Men's Epee), Ian Huang (11:30 AM Y10 Men's Epee) and Miles Wu (2:30 PM Y12 Men's Epee). Data as of Dec. 9, 6:00 AM (same as-of time as the Wed. Dec. 9 digest)."
         }
       ],
       "change": "ADD Huang, Ian — Y10ME (Sun Dec 13, 11:30 AM). New on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.)."
@@ -1738,6 +1769,119 @@
       "print_hint": "Optional travel board (cut-order step 2: shrink before dropping). Nearby Tournaments (Z1 + Dec. 13 locals) comes first. Fairfax counts unchanged since Nov. 23 (14/6); Austin 3/1, Boston 1/1 unchanged.",
       "vet_notes": "Monday full pass 2026-12-07. Scraped; needs Frank's Vet.",
       "created_at": "2026-12-07T09:20:00-05:00"
+    },
+    {
+      "id": "ft-njfa-div3-owen-li-2026-12-08",
+      "kind": "result",
+      "headline": "Owen Li at NJFA Div. 3 (Dec. 8)",
+      "body": "FencingTracker club page (7:58 AM ET, Dec. 10) lists a new tournament at the top that was not on the Dec. 9 passes: NJFA - Div. 3 and Y8-Y14 Epee, Dec. 8, 2026, 1 result recorded. Li, Owen placed 6th in Division III Mixed Epee (DV3XE); no rating earned. Field size is not on the club page. Print as Owen Li (roster). Unvetted. Official results of confirmed Elite FC members at an NJFA event may be staged for Club Results; do not treat this as a reason to promote the event (NJFA hold still applies to Nearby Tournaments and Deadlines).",
+      "source": "web",
+      "from": "FencingTracker club page",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "local",
+        "njfa"
+      ],
+      "facts": [
+        {
+          "claim": "Li, Owen, Division III Mixed Epee (DV3XE), 6th, no rating earned, NJFA - Div. 3 and Y8-Y14 Epee, Dec. 8, 2026. FencingTracker: 1 result recorded for this tournament.",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "status": "unvetted; FencingTracker club page 2026-12-10 7:58 AM ET. Field size not on the club page."
+        }
+      ],
+      "print_hint": "Do not print until field size is known and Frank vets the item. 6th at a local Div. 3 may meet the top-8 local bar only if the field is large enough that 6th is not in the bottom half; field size was not on the club page (daily pass is one club-page fetch). No medal or rating earned listed. Staging fact for the pile — not treated as a strong result on this pass.",
+      "vet_notes": "Daily FT quick look 2026-12-10 (7:58 AM ET). New since the Dec. 9 passes: NJFA Dec. 8 tournament at the top of the club page (1 result). Owen Li 6th in DV3XE staged unvetted. Separate from the Dec. 1 NJFA Div. 3 item (Owen Li 8th). NJFA hold: do not propose the event on Nearby Tournaments or Deadlines.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-12-10T07:58:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "New tournament vs the 2026-12-09 passes. Tournament link on the club page: /tournament/2363. December SJCC results also newly listed below it."
+        }
+      ],
+      "created_at": "2026-12-10T07:58:00-05:00",
+      "updated_at": "2026-12-10T07:58:00-05:00"
+    },
+    {
+      "id": "ft-december-sjcc-results-2026-12-04",
+      "kind": "result",
+      "headline": "December SJCC results (Milwaukee, Dec. 4–6) — Elite FC places",
+      "body": "FencingTracker club page (7:58 AM ET, Dec. 10) now lists December SJCC (Dec. 4–6, 2026, 6 results recorded), which was not on the club results page on the Dec. 9 passes. Elite FC places, no rating earned on any row: Nico Ng, Cadet Men's Epee (CDTME), 103rd, Dec. 4; Nico Ng, Junior Men's Epee (JNRME), 102nd, Dec. 5; Amina Gore, Junior Women's Epee (JNRWE), 109th, Dec. 5; Anayaa Sheth, Junior Women's Epee (JNRWE), 131st, Dec. 5; Amina Gore, Cadet Women's Epee (CDTWE), 104th, Dec. 6; Anayaa Sheth, Cadet Women's Epee (CDTWE), 120th, Dec. 6. Print Anayaa Sheth (roster; FT form 'Sheth, Anayaà'). Unvetted. These are staging facts only: each place is outside the national top-32 bar and, against the Dec. 7 USA Fencing entrant counts (CDTME 159, JNRME 184, JNRWE 152, CDTWE 142), in the bottom half of the field. Do not print these places. Fencers without a strong result can go on an 'also fenced' line.",
+      "source": "web",
+      "from": "FencingTracker club page",
+      "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "national",
+        "sjcc",
+        "do-not-print-places"
+      ],
+      "rows": [
+        [
+          "Fri. Dec. 4",
+          "Cadet Men's Epee (CDTME)",
+          "Nico Ng",
+          "103"
+        ],
+        [
+          "Sat. Dec. 5",
+          "Junior Men's Epee (JNRME)",
+          "Nico Ng",
+          "102"
+        ],
+        [
+          "Sat. Dec. 5",
+          "Junior Women's Epee (JNRWE)",
+          "Amina Gore",
+          "109"
+        ],
+        [
+          "Sat. Dec. 5",
+          "Junior Women's Epee (JNRWE)",
+          "Anayaa Sheth",
+          "131"
+        ],
+        [
+          "Sun. Dec. 6",
+          "Cadet Women's Epee (CDTWE)",
+          "Amina Gore",
+          "104"
+        ],
+        [
+          "Sun. Dec. 6",
+          "Cadet Women's Epee (CDTWE)",
+          "Anayaa Sheth",
+          "120"
+        ]
+      ],
+      "row_count": 6,
+      "print_hint": "Do not print these places. National bar is top 32; all six places are 102nd or worse. Dec. 7 USA Fencing entrant counts on file for tournament 12428: CDTME 159, JNRME 184, JNRWE 152, CDTWE 142, so each place is in the bottom half. Keep as staging facts. If Club Results mentions December SJCC, use an 'also fenced' line (Nico Ng, Amina Gore, Anayaa Sheth) with no places, and only if Frank wants that.",
+      "vet_notes": "Daily FT quick look 2026-12-10 (7:58 AM ET). New versus Dec. 9: December SJCC is on the club results page with 6 Elite FC result rows. Staged unvetted. Not a strong result. No Brendan Mendez row on this tournament.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-12-10T07:58:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "December SJCC, Dec. 4–6, 2026, 6 results recorded. Tournament link on the club page: /tournament/2176. Event links point to USA Fencing tournament 12428."
+        }
+      ],
+      "created_at": "2026-12-10T07:58:00-05:00",
+      "updated_at": "2026-12-10T07:58:00-05:00"
     }
   ]
 }
