@@ -1,5 +1,21 @@
 # Issue No. 10 — pass log
 
+## 2026-12-11 daily email check + FencingTracker quick look (7:53 AM ET)
+
+**Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (87 threads), including spam/blocked/unauthenticated/trash; this was the only non-trash thread not already labeled processed. Two older October messages sit in trash and were left alone (Wed. Oct. 7 Chunky Monkey digest; Gmail forwarding confirmation). The sender is on the auto-vet allowlist.
+
+- Chunky Monkey club-schedule digest "Club schedule · Friday, December 11" (Fri. Dec. 11, 7:00 AM ET; allowlisted, auto-vetted by auto-chunkymonkey). Message-ID <010001a264f98199-2b1897b6-b472-4312-976f-eec01f3ae50c-000000@email.amazonses.com>. Watched-tournaments digest, data as of Dec. 10, 6:00 p.m.:
+  - NYFA Youth Cup #2 (NYFA Brooklyn), Sun. Dec. 13: CHANGE — now 9:00 a.m. Y8 Mixed Epee, Siu, Madeline; 12:30 p.m. Y12 Women's Epee, Jiang, Christina. The Thu. Dec. 10 digest listed only Christina Jiang. Updated email-agentmail-nyfa-youth-cup-2-entries-2026-12-04 to 2 entries / 2 fencers. Print Madeline Siu and Christina Jiang (roster).
+  - Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13: CHANGE — now 10:00 a.m. Cadet Men's Epee, WU, Caden; 11:30 a.m. Y10 Men's Epee, Huang, Ian; 2:30 p.m. Y12 Men's Epee, Tsai, Bradley and WU, Miles. The Thu. Dec. 10 digest listed Caden Wu, Ian Huang and Miles Wu. Updated email-agentmail-wanglei-december-super-cup-entries-2026-12-04 to 4 entries / 4 fencers. Print Caden Wu, Ian Huang and Bradley Tsai (roster). Miles Wu still not on the roster.
+  - NYFA Youth Cup #3 (NYFA Brooklyn), Feb. 21: "Nobody signed up yet." Not staged (empty list, well past the next issue).
+  No attachments; no media extract. No other new mail.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-11 7:53 AM ET): no new Elite FC result versus the Dec. 10 pass. The club page still leads with NJFA - Div. 3 and Y8-Y14 Epee (Dec. 8, 2026, 1 result): Owen Li 6th in DV3XE (already staged unvetted as ft-njfa-div3-owen-li-2026-12-08). Next: December SJCC (Dec. 4–6, 6 results, already staged unvetted as ft-december-sjcc-results-2026-12-04, places not for print); NJFA Dec. 1 (already staged; the other listing is Brendan Mendez, skipped per the standing rule); Cobra Challenge SYC/RCC (Nov. 27–29, printed in No. 9). Fencers Club Youth Epee Cup (Dec. 6) is still not on the club page. The HTML fetch truncated at 524,288 bytes; the jump list and the newest result tables were complete at the top, so no second fetch. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-08 returned 0 items (http 200, source=cache, fetched_at none). The API cache still lags the direct FencingTracker look, which shows the Dec. 8 NJFA result and the December SJCC results. No contradictory API-vs-direct rows (the API returned none), so this is cache lag, not a data disagreement to flag. No live event scrape: no Elite FC tournament is being fenced today.
+
+**For Frank:** entries change for Sunday, Dec. 13. Madeline Siu is now listed for NYFA Youth Cup #2, 9:00 a.m. Y8 Mixed Epee, joining Christina Jiang. Bradley Tsai is now listed for the Wanglei Fencing December Super Cup, 2:30 p.m. Y12 Men's Epee, joining Caden Wu, Ian Huang and Miles Wu. Both are on the roster; both changes come from the Friday Chunky Monkey digest (data as of Dec. 10, 6:00 p.m.) and are auto-vetted. No new FencingTracker result.
+
 ## 2026-12-10 daily email check + FencingTracker quick look (7:58 AM ET)
 
 **Email (AgentMail efc.weekly):** two new messages, both ingested and labeled processed. Paginated the whole inbox (86 messages), including spam/blocked/unauthenticated/trash; these were the only non-trash threads not already labeled processed. Two older October messages sit in trash and were left alone (Wed. Oct. 7 Chunky Monkey digest; Gmail forwarding confirmation). Both new senders are on the auto-vet allowlist.
