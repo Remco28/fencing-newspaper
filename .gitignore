@@ -19,3 +19,12 @@ budget-demo/out/
 *.draft.pdf
 *.FAILED.pdf
 issues/*/.trial*.html
+
+# Agent Office files are machine-local (never commit)
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
+
+# review-loop report: third-party newsletters, never commit
+review-loop/
