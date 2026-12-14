@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-11T07:53:00-05:00",
+  "updated_at": "2026-12-14T07:55:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -298,7 +298,7 @@
         "event",
         "holiday-party"
       ],
-      "vet_notes": "Frank chat t226u 2026-11-16 9:51 PM ET: add the holiday party announcement from the club email. Facts taken only as written: Friday, December 11th; food, drinks and snacks; everyone welcome; mark your calendars; hope you can join to celebrate everything we have accomplished. The email does not give a time, a specific venue, a cost, or an RSVP instruction; those were not invented. The 17 Watchung Ave, Chatham, N.J. line is the newsletter sign-off, not clearly stated as the party location. Same-email class reminders (lessons today/tomorrow, Musketeers 4:30 p.m., Advanced 6:00 p.m.) are for Nov. 16–17 and were not staged as a classes item (classes stay excluded).\n[2026-11-23] No new details (time/venue/RSVP) in any email since Nov. 16. Runs as the same short note if Frank wants it; 2.5 weeks out.\n[2026-12-07 8:02 AM ET] Fri. Dec. 4 club Mailchimp ('Group Class + Winter Camp') ingested. NEW: Holiday Party Friday, Dec. 11, at 7:00 p.m. Auto-vetted (club Mailchimp allowlist). Body updated to add the time and 'desserts' from this email; earlier 'snacks' and the mark-your-calendars / celebrate line from the Nov. 16 email are kept. Venue, cost, and RSVP still not stated. Same-email class reminders (Fri. Intermediate 5:00 p.m., Open Bouting 6:30 p.m.; Sat. Musketeers 11:00 a.m., Advanced 1:00 p.m.) were for Dec. 4–5 and were not staged (classes stay excluded).",
+      "vet_notes": "Frank chat t226u 2026-11-16 9:51 PM ET: add the holiday party announcement from the club email. Facts taken only as written: Friday, December 11th; food, drinks and snacks; everyone welcome; mark your calendars; hope you can join to celebrate everything we have accomplished. The email does not give a time, a specific venue, a cost, or an RSVP instruction; those were not invented. The 17 Watchung Ave, Chatham, N.J. line is the newsletter sign-off, not clearly stated as the party location. Same-email class reminders (lessons today/tomorrow, Musketeers 4:30 p.m., Advanced 6:00 p.m.) are for Nov. 16–17 and were not staged as a classes item (classes stay excluded).\n[2026-11-23] No new details (time/venue/RSVP) in any email since Nov. 16. Runs as the same short note if Frank wants it; 2.5 weeks out.\n[2026-12-07 8:02 AM ET] Fri. Dec. 4 club Mailchimp ('Group Class + Winter Camp') ingested. NEW: Holiday Party Friday, Dec. 11, at 7:00 p.m. Auto-vetted (club Mailchimp allowlist). Body updated to add the time and 'desserts' from this email; earlier 'snacks' and the mark-your-calendars / celebrate line from the Nov. 16 email are kept. Venue, cost, and RSVP still not stated. Same-email class reminders (Fri. Intermediate 5:00 p.m., Open Bouting 6:30 p.m.; Sat. Musketeers 11:00 a.m., Advanced 1:00 p.m.) were for Dec. 4–5 and were not staged (classes stay excluded).\n[2026-12-14 7:55 AM ET] Fri. Dec. 11 club Mailchimp 'Holiday Party Tonight!' ingested. Day-of reminder, same time (7:00 p.m.), no new print facts. The party took place Dec. 11; no photos or recap received.",
       "provenance": [
         {
           "type": "email",
@@ -351,10 +351,21 @@
           "url": "https://mailchi.mp/f16e9b9920a9/group-class-holiday-party?e=f656c71db1",
           "vetted_by": "auto-club-mailchimp",
           "note": "Wed. Dec. 9 club Mailchimp (9:44 AM ET, after Wednesday's 7:54 AM ET daily pass); ingested Thu. Dec. 10 daily pass. Restates the Holiday Party: 'On Friday @ 7:00PM we will have our annual Elite FC Holiday Party!!' Food, drinks, dessert etc.; all parents and kids welcome. Time already staged. No venue, cost, or RSVP. Body not changed. Same-email class reminders (lessons today and tomorrow; Musketeers Group Class today 5:00 p.m.; Advanced Group Class tomorrow 6:00 p.m.; no Footwork Class today) are for Dec. 9–10 and were not staged (classes stay excluded)."
+        },
+        {
+          "type": "email",
+          "source": "agentmail",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261211151731.bf14b06211.4b1f057d@mail67.atl91.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Holiday Party Tonight!🎄🎁",
+          "received_at": "2026-12-11T10:17:37-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Fri. Dec. 11 club Mailchimp (10:17 AM ET, after Friday's 7:53 AM ET daily pass); ingested Mon. Dec. 14 daily pass. Day-of reminder: 'Tonight we will have our annual Elite FC Holiday Party!! The party will start @ 7:00pm. All parents and kids are welcome to come!!' Food, desserts, drinks, music etc. Time already staged. No venue, cost, or RSVP. Body not changed. The party was Dec. 11, so the announcement is now past. Same-email class reminders (lessons today and tomorrow; no Mini-Musketeers group class today; Intermediate Group Class today 5:00 p.m.; Sat. Musketeers 11:00 a.m., Advanced 1:00 p.m.) were for Dec. 11–12 and were not staged (classes stay excluded)."
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-12-10T07:58:00-05:00",
+      "updated_at": "2026-12-14T07:55:00-05:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11, 7:00 p.m., still upcoming. Time is now from the Dec. 4 club Mailchimp (auto-vetted). Venue, cost, and RSVP are still not in any vetted source; the 17 Watchung Ave line remains the newsletter sign-off, not clearly the party location.",
       "carried_at": "2026-12-01T04:05:00-05:00"
@@ -1369,7 +1380,7 @@
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
       "updated_at": "2026-12-11T07:53:00-05:00",
-      "entries_last_confirmed": "2026-12-11T07:53:00-05:00",
+      "entries_last_confirmed": "2026-12-14T07:55:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1391,7 +1402,7 @@
       ],
       "row_count": 2,
       "entries_count": "2 fencers / 2 entries",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:54 a.m.). Print as Christina Jiang (roster).\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Madeline Siu is listed in 9:00 a.m. Y8 Mixed Epee. Christina Jiang (12:30 p.m. Y12 Women's Epee) unchanged. Auto-vetted (allowlisted sender). Print Madeline Siu (roster/people.json, id madeline-siu).",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:54 a.m.). Print as Christina Jiang (roster).\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Madeline Siu is listed in 9:00 a.m. Y8 Mixed Epee. Christina Jiang (12:30 p.m. Y12 Women's Epee) unchanged. Auto-vetted (allowlisted sender). Print Madeline Siu (roster/people.json, id madeline-siu).\n[2026-12-14 7:55 AM ET] Sat. Dec. 12, Sun. Dec. 13 and Mon. Dec. 14 digests ingested. Entry list unchanged (Madeline Siu, 9:00 a.m. Y8 Mixed Epee; Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13). The event was held Sun. Dec. 13; results watch.",
       "provenance": [
         {
           "type": "email",
@@ -1464,6 +1475,33 @@
           "received_at": "2026-12-11T07:00:02-05:00",
           "retrieved_at": "2026-12-11T07:53:00-05:00",
           "note": "CHANGE: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, now lists two Elite FC entries. Sunday, December 13, 9:00 AM Y8 Mixed Epee: Siu, Madeline; 12:30 PM Y12 Women's Epee: Jiang, Christina. Both Elite Fencers Club. Data as of Dec. 10, 6:00 PM. Madeline Siu is new versus the Thu. Dec. 10 digest. Print Madeline Siu (roster)."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a26a1fdf3f-a902e4c3-a1bc-4597-af89-270e6d888634-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Saturday, December 12",
+          "received_at": "2026-12-12T07:00:03-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "note": "Unchanged: NYFA Youth Cup #2, NYFA Brooklyn, Sun. Dec. 13, still lists Madeline Siu in 9:00 AM Y8 Mixed Epee and Christina Jiang in 12:30 PM Y12 Women's Epee. Data as of Dec. 12, 6:00 AM."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a26f463917-cd65266e-6306-40dc-844d-1944ed951d9f-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Sunday, December 13",
+          "received_at": "2026-12-13T07:00:02-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "note": "Unchanged: NYFA Youth Cup #2 still lists Madeline Siu (9:00 AM Y8 Mixed Epee) and Christina Jiang (12:30 PM Y12 Women's Epee). Data as of Dec. 12, 6:00 AM (same as-of time as the Sat. Dec. 12 digest)."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a2746c96db-fab24812-f36c-4ef6-8928-1077ba0adfbf-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Monday, December 14",
+          "received_at": "2026-12-14T07:00:03-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "note": "Unchanged: NYFA Youth Cup #2 still lists Madeline Siu (9:00 AM Y8 Mixed Epee) and Christina Jiang (12:30 PM Y12 Women's Epee). Data as of Dec. 13, 6:00 PM, after the event."
         }
       ],
       "change": "ADD Siu, Madeline — Y8 Mixed Epee (Sun Dec 13, 9:00 AM). New on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.)."
@@ -1471,19 +1509,19 @@
     {
       "id": "email-agentmail-wanglei-december-super-cup-entries-2026-12-04",
       "kind": "signup_row",
-      "headline": "Wanglei Fencing December Super Cup (Dec. 13) — Caden Wu, Ian Huang, Bradley Tsai and Miles Wu entered",
-      "body": "Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13. Chunky Monkey club-schedule digest Fri. Dec. 11 (data as of Dec. 10, 6:00 p.m.) lists four Elite FC entries: Caden Wu in 10:00 a.m. Cadet Men's Epee (digest form \"WU, Caden\"); Ian Huang in 11:30 a.m. Y10 Men's Epee (digest form \"Huang, Ian\"); Bradley Tsai and Miles Wu in 2:30 p.m. Y12 Men's Epee (digest forms \"Tsai, Bradley\" and \"WU, Miles\"). 4 entries / 4 fencers. CHANGE versus the Thu. Dec. 10 digest, which listed Caden Wu, Ian Huang and Miles Wu. Print Caden Wu, Ian Huang and Bradley Tsai from the roster (digest all-caps the family name on Wu). Miles Wu is not on the club roster; print as Miles Wu from the digest form, pending an official page.",
+      "headline": "Wanglei Fencing December Super Cup (Dec. 13) — Xinxuewei Chen, Ian Huang, Christina Jiang, Remy Ng and Bradley Tsai entered",
+      "body": "Wanglei Fencing December Super Cup: Y10/Y12/Cadet/Senior (Wanglei International Fencing Club), Sun. Dec. 13. Chunky Monkey club-schedule digests Sun. Dec. 13 and Mon. Dec. 14 (latest data as of Dec. 13, 6:00 p.m.) list six Elite FC entries from five fencers: Xinxuewei Chen in 10:00 a.m. Cadet Mixed Epee and 1:00 p.m. Senior Mixed Epee (digest form \"Chen, Xinxuewei\"); Ian Huang in 11:30 a.m. Y10 Mixed Epee (digest form \"Huang, Ian\"); Christina Jiang, Remy Ng and Bradley Tsai in 2:30 p.m. Y12 Mixed Epee (digest forms \"Jiang, Christina\", \"Ng, Remy\" and \"Tsai, Bradley\"). CHANGE versus the Fri. Dec. 11 digest, which listed Caden Wu (Cadet Men's Epee), Ian Huang (Y10 Men's Epee), and Bradley Tsai and Miles Wu (Y12 Men's Epee). The Sat. Dec. 12 digest added Xinxuewei Chen and Christina Jiang; the Sun. Dec. 13 digest added Remy Ng and no longer listed Caden Wu or Miles Wu. The digest now labels these events Mixed rather than Men's. Reason for the dropped listings unknown; reflect the current list, do not print as withdrawals. Print Xinxuewei Chen, Ian Huang, Christina Jiang, Remy Ng and Bradley Tsai (roster). The event was held Sun. Dec. 13; results watch.",
       "source": "email",
-      "message_id": "<010001a264f98199-2b1897b6-b472-4312-976f-eec01f3ae50c-000000@email.amazonses.com>",
+      "message_id": "<010001a2746c96db-fab24812-f36c-4ef6-8928-1077ba0adfbf-000000@email.amazonses.com>",
       "from": "chunkymonkey@agentmail.to",
-      "subject": "Club schedule · Friday, December 11",
+      "subject": "Club schedule · Monday, December 14",
       "target_week": "next",
       "vetted": true,
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-11T07:53:00-05:00",
-      "entries_last_confirmed": "2026-12-11T07:53:00-05:00",
+      "updated_at": "2026-12-14T07:55:00-05:00",
+      "entries_last_confirmed": "2026-12-14T07:55:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
@@ -1494,28 +1532,38 @@
       "rows": [
         [
           "Sun. Dec. 13",
-          "10:00 a.m. Cadet Men's Epee",
-          "Caden Wu"
+          "10:00 a.m. Cadet Mixed Epee",
+          "Xinxuewei Chen"
         ],
         [
           "Sun. Dec. 13",
-          "11:30 a.m. Y10 Men's Epee",
+          "11:30 a.m. Y10 Mixed Epee",
           "Ian Huang"
         ],
         [
           "Sun. Dec. 13",
-          "2:30 p.m. Y12 Men's Epee",
-          "Bradley Tsai"
+          "1:00 p.m. Senior Mixed Epee",
+          "Xinxuewei Chen"
         ],
         [
           "Sun. Dec. 13",
-          "2:30 p.m. Y12 Men's Epee",
-          "Miles Wu"
+          "2:30 p.m. Y12 Mixed Epee",
+          "Christina Jiang"
+        ],
+        [
+          "Sun. Dec. 13",
+          "2:30 p.m. Y12 Mixed Epee",
+          "Remy Ng"
+        ],
+        [
+          "Sun. Dec. 13",
+          "2:30 p.m. Y12 Mixed Epee",
+          "Bradley Tsai"
         ]
       ],
-      "row_count": 4,
-      "entries_count": "4 fencers / 4 entries",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Caden Wu, Cadet Men's Epee 10:00 a.m.; Miles Wu, Y12 Men's Epee 2:30 p.m., Sun. Dec. 13).\n[2026-12-09 7:54 AM ET] CHANGE on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.): Ian Huang is listed in 11:30 a.m. Y10 Men's Epee. Caden Wu (10:00 a.m. Cadet Men's Epee) and Miles Wu (2:30 p.m. Y12 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Ian Huang (roster/people.json, id ian-huang).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Bradley Tsai is listed in 2:30 p.m. Y12 Men's Epee alongside Miles Wu. Caden Wu (10:00 a.m. Cadet Men's Epee) and Ian Huang (11:30 a.m. Y10 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Bradley Tsai (roster/people.json, id bradley-tsai).",
+      "row_count": 6,
+      "entries_count": "5 fencers / 6 entries",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Caden Wu, Cadet Men's Epee 10:00 a.m.; Miles Wu, Y12 Men's Epee 2:30 p.m., Sun. Dec. 13).\n[2026-12-09 7:54 AM ET] CHANGE on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.): Ian Huang is listed in 11:30 a.m. Y10 Men's Epee. Caden Wu (10:00 a.m. Cadet Men's Epee) and Miles Wu (2:30 p.m. Y12 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Ian Huang (roster/people.json, id ian-huang).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Bradley Tsai is listed in 2:30 p.m. Y12 Men's Epee alongside Miles Wu. Caden Wu (10:00 a.m. Cadet Men's Epee) and Ian Huang (11:30 a.m. Y10 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Bradley Tsai (roster/people.json, id bradley-tsai).\n[2026-12-14 7:55 AM ET] Sat. Dec. 12, Sun. Dec. 13 and Mon. Dec. 14 digests ingested; auto-vetted (allowlisted sender). Saturday: Xinxuewei Chen listed in 10:00 a.m. Cadet Mixed Epee (with Caden Wu) and 1:00 p.m. Senior Mixed Epee; Christina Jiang listed in 2:30 p.m. Y12 Mixed Epee with Bradley Tsai and Miles Wu; Ian Huang unchanged. Sunday: Caden Wu and Miles Wu no longer listed; Remy Ng listed in Y12 Mixed Epee. Monday: same as Sunday. Item updated to the latest list: Xinxuewei Chen (Cadet, Senior), Ian Huang (Y10), Christina Jiang, Remy Ng, Bradley Tsai (Y12). 6 entries / 5 fencers. Print Xinxuewei Chen (roster/people.json, id xinxuewei-chen), Remy Ng (remy-ng) and Christina Jiang (christina-jiang). One Senior listing skipped per the standing rule on Brendan Mendez. Drops not treated as withdrawals. Event held Sun. Dec. 13, so this is now a results watch rather than a preview.",
       "provenance": [
         {
           "type": "email",
@@ -1588,9 +1636,36 @@
           "received_at": "2026-12-11T07:00:02-05:00",
           "retrieved_at": "2026-12-11T07:53:00-05:00",
           "note": "CHANGE: Wanglei Fencing December Super Cup, Sun. Dec. 13, now lists four Elite FC entries. Sunday, December 13, 10:00 AM Cadet Men's Epee: WU, Caden; 11:30 AM Y10 Men's Epee: Huang, Ian; 2:30 PM Y12 Men's Epee: Tsai, Bradley and WU, Miles. All Elite Fencers Club. Data as of Dec. 10, 6:00 PM. Bradley Tsai is new versus the Thu. Dec. 10 digest. Print Bradley Tsai (roster)."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a26a1fdf3f-a902e4c3-a1bc-4597-af89-270e6d888634-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Saturday, December 12",
+          "received_at": "2026-12-12T07:00:03-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "note": "CHANGE: Wanglei Fencing December Super Cup, Sun. Dec. 13. Data as of Dec. 12, 6:00 AM. 10:00 AM Cadet Mixed Epee: Chen, Xinxuewei and WU, Caden; 11:30 AM Y10 Mixed Epee: Huang, Ian; 1:00 PM Senior Mixed Epee: Chen, Xinxuewei; 2:30 PM Y12 Mixed Epee: Jiang, Christina, Tsai, Bradley and WU, Miles. Event labels now read Mixed rather than Men's. Xinxuewei Chen (Cadet and Senior) and Christina Jiang (Y12) are new versus the Fri. Dec. 11 digest."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a26f463917-cd65266e-6306-40dc-844d-1944ed951d9f-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Sunday, December 13",
+          "received_at": "2026-12-13T07:00:02-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "note": "CHANGE: Wanglei Fencing December Super Cup, Sun. Dec. 13. Data as of Dec. 12, 6:00 AM. 10:00 AM Cadet Mixed Epee: Chen, Xinxuewei; 11:30 AM Y10 Mixed Epee: Huang, Ian; 1:00 PM Senior Mixed Epee: Chen, Xinxuewei and one listing skipped per the standing rule on Brendan Mendez; 2:30 PM Y12 Mixed Epee: Jiang, Christina, Ng, Remy and Tsai, Bradley. Versus the Sat. Dec. 12 digest: Caden Wu (Cadet) and Miles Wu (Y12) are no longer listed; Remy Ng (Y12) is new."
+        },
+        {
+          "type": "email",
+          "message_id": "<010001a2746c96db-fab24812-f36c-4ef6-8928-1077ba0adfbf-000000@email.amazonses.com>",
+          "from": "AgentMail <chunkymonkey@agentmail.to>",
+          "subject": "Club schedule · Monday, December 14",
+          "received_at": "2026-12-14T07:00:03-05:00",
+          "retrieved_at": "2026-12-14T07:55:00-05:00",
+          "note": "Unchanged versus the Sun. Dec. 13 digest. Wanglei Fencing December Super Cup, Sun. Dec. 13. Data as of Dec. 13, 6:00 PM, after the event. 10:00 AM Cadet Mixed Epee: Chen, Xinxuewei; 11:30 AM Y10 Mixed Epee: Huang, Ian; 1:00 PM Senior Mixed Epee: Chen, Xinxuewei (plus one listing skipped per the standing rule on Brendan Mendez); 2:30 PM Y12 Mixed Epee: Jiang, Christina, Ng, Remy and Tsai, Bradley."
         }
       ],
-      "change": "ADD Tsai, Bradley — Y12ME (Sun Dec 13, 2:30 PM). New on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.)."
+      "change": "Sat. Dec. 12 digest (data as of Dec. 12, 6:00 a.m.): ADD Chen, Xinxuewei — Cadet Mixed Epee 10:00 AM and Senior Mixed Epee 1:00 PM; ADD Jiang, Christina — Y12 Mixed Epee 2:30 PM. Sun. Dec. 13 digest (data as of Dec. 12, 6:00 a.m.): ADD Ng, Remy — Y12 Mixed Epee 2:30 PM; Caden Wu (Cadet) and Miles Wu (Y12) no longer listed. Mon. Dec. 14 digest unchanged."
     },
     {
       "id": "ft-njfa-div3-owen-li-2026-12-01",

@@ -1,5 +1,31 @@
 # Issue No. 10 — pass log
 
+## 2026-12-14 daily email check + FencingTracker quick look (7:55 AM ET)
+
+**Email (AgentMail efc.weekly):** four new messages, all ingested and labeled processed. Paginated the whole inbox (91 threads), including spam/blocked/unauthenticated/trash; these were the only non-trash threads not already labeled processed. Two older October messages sit in trash and were left alone (Wed. Oct. 7 Chunky Monkey digest; Gmail forwarding confirmation). All four senders are on the auto-vet allowlist. No weekend pass ran Sat. Dec. 12 or Sun. Dec. 13, so those digests were picked up today.
+
+- Club Mailchimp "Holiday Party Tonight!🎄🎁" (Fri. Dec. 11, 10:17 AM ET; allowlisted, auto-vetted by auto-club-mailchimp). Message-ID <d0ff43e598e6fe5cb242389b7.f656c71db1.20261211151731.bf14b06211.4b1f057d@mail67.atl91.mcsv.net>. Arrived after Friday's 7:53 AM ET daily pass. Day-of reminder: "Tonight we will have our annual Elite FC Holiday Party!! The party will start @ 7:00pm. All parents and kids are welcome to come!!" Food, desserts, drinks, music etc. Time already staged. No venue, cost, or RSVP. Appended provenance on email-holiday-party-2026-12-11; body not changed. The party was Dec. 11. Class reminders for Dec. 11–12 not staged (classes stay excluded). Media extract: only the 100px club logo, social icons and a 1×1 tracking pixel; nothing extracted. No MIME attachments.
+
+- Chunky Monkey club-schedule digest "Club schedule · Saturday, December 12" (Sat. Dec. 12, 7:00 AM ET; auto-vetted by auto-chunkymonkey). Message-ID <010001a26a1fdf3f-a902e4c3-a1bc-4597-af89-270e6d888634-000000@email.amazonses.com>. Data as of Dec. 12, 6:00 AM.
+  - NYFA Youth Cup #2, Sun. Dec. 13: unchanged (Madeline Siu, 9:00 a.m. Y8 Mixed Epee; Christina Jiang, 12:30 p.m. Y12 Women's Epee). Provenance appended.
+  - Wanglei Fencing December Super Cup, Sun. Dec. 13: CHANGE. 10:00 a.m. Cadet Mixed Epee: Chen, Xinxuewei and WU, Caden; 11:30 a.m. Y10 Mixed Epee: Huang, Ian; 1:00 p.m. Senior Mixed Epee: Chen, Xinxuewei; 2:30 p.m. Y12 Mixed Epee: Jiang, Christina, Tsai, Bradley and WU, Miles. Xinxuewei Chen and Christina Jiang are new versus the Fri. Dec. 11 digest. Event labels now read Mixed rather than Men's.
+  - NYFA Youth Cup #3 (Feb. 21): "Nobody signed up yet." Not staged.
+
+- Chunky Monkey club-schedule digest "Club schedule · Sunday, December 13" (Sun. Dec. 13, 7:00 AM ET; auto-vetted by auto-chunkymonkey). Message-ID <010001a26f463917-cd65266e-6306-40dc-844d-1944ed951d9f-000000@email.amazonses.com>. Data as of Dec. 12, 6:00 AM.
+  - NYFA Youth Cup #2: unchanged. Provenance appended.
+  - Wanglei Fencing December Super Cup: CHANGE. 10:00 a.m. Cadet Mixed Epee: Chen, Xinxuewei; 11:30 a.m. Y10 Mixed Epee: Huang, Ian; 1:00 p.m. Senior Mixed Epee: Chen, Xinxuewei (one further listing skipped per the standing rule on Brendan Mendez); 2:30 p.m. Y12 Mixed Epee: Jiang, Christina, Ng, Remy and Tsai, Bradley. Versus Saturday: Caden Wu (Cadet) and Miles Wu (Y12) no longer listed; Remy Ng (Y12) new.
+  - NYFA Youth Cup #3: nobody signed up. Not staged.
+
+- Chunky Monkey club-schedule digest "Club schedule · Monday, December 14" (Mon. Dec. 14, 7:00 AM ET; auto-vetted by auto-chunkymonkey). Message-ID <010001a2746c96db-fab24812-f36c-4ef6-8928-1077ba0adfbf-000000@email.amazonses.com>. Data as of Dec. 13, 6:00 PM. Same lists as the Sunday digest for NYFA Youth Cup #2 and the Wanglei December Super Cup. NYFA Youth Cup #3: nobody signed up.
+
+  Wanglei item email-agentmail-wanglei-december-super-cup-entries-2026-12-04 updated to the latest list: Xinxuewei Chen (Cadet Mixed, Senior Mixed), Ian Huang (Y10 Mixed), Christina Jiang, Remy Ng, Bradley Tsai (Y12 Mixed). 6 entries / 5 fencers. Dropped listings (Caden Wu, Miles Wu) not treated as withdrawals. No attachments; no media extract on the digests.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-14 7:52 AM ET): no new Elite FC result versus the Dec. 11 pass. The club page still leads with NJFA - Div. 3 and Y8-Y14 Epee (Dec. 8, 2026, 1 result): Owen Li 6th in DV3XE (already staged unvetted). Next: December SJCC (Dec. 4–6, 6 results, already staged unvetted, places not for print); NJFA Dec. 1; Cobra Challenge SYC/RCC (Nov. 27–29). Results from the weekend of Dec. 12–13 (Z1 Tournament of Champions, NYFA Youth Cup #2, Wanglei December Super Cup) and from the Fencers Club Youth Epee Cup (Dec. 6) are not on the club page yet. The HTML fetch truncated at 524,288 bytes; the jump list and newest result tables were complete at the top. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-08 returned 0 items (http 200, source=cache, fetched_at none). The API cache still lags the direct FencingTracker look, which shows the Dec. 8 NJFA result and the December SJCC results. No contradictory rows, so cache lag, not a data disagreement. No live event scrape.
+
+**For Frank:** entries change for the Wanglei Fencing December Super Cup (held Sun. Dec. 13). The latest Chunky Monkey digests (Sun. Dec. 13 and Mon. Dec. 14) list Xinxuewei Chen (Cadet Mixed Epee and Senior Mixed Epee), Ian Huang (Y10 Mixed Epee), and Christina Jiang, Remy Ng and Bradley Tsai (Y12 Mixed Epee). Since Friday's staged list, Xinxuewei Chen, Christina Jiang and Remy Ng were added, and Caden Wu and Miles Wu are no longer listed. Auto-vetted; staging updated to the current list. NYFA Youth Cup #2 unchanged. No new FencingTracker result; weekend results not posted yet.
+
 ## 2026-12-11 daily email check + FencingTracker quick look (7:53 AM ET)
 
 **Email (AgentMail efc.weekly):** one new message, ingested and labeled processed. Paginated the whole inbox (87 threads), including spam/blocked/unauthenticated/trash; this was the only non-trash thread not already labeled processed. Two older October messages sit in trash and were left alone (Wed. Oct. 7 Chunky Monkey digest; Gmail forwarding confirmation). The sender is on the auto-vet allowlist.
