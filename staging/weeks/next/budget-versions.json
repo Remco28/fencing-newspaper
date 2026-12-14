@@ -1,6 +1,6 @@
 {
   "issue": 10,
-  "publish": "2026-12-08",
+  "publish": "2026-12-15",
   "versions": [
     {
       "v": 1,
@@ -9,8 +9,19 @@
       "page": "budget-paper-v2",
       "decisions_through": null,
       "decisions": 0,
-      "out": "budget-demo/out/budget-no-10-2026-12-08-v1.html"
+      "out": "budget-demo/out/budget-no-10-2026-12-08-v1.html",
+      "publish_target": "2026-12-08"
+    },
+    {
+      "v": 2,
+      "built_at": "2026-12-14T09:05:33-05:00",
+      "data": "bbab537ca446",
+      "page": "budget-paper-v2",
+      "decisions_through": null,
+      "decisions": 0,
+      "out": "budget-demo/out/budget-no-10-2026-12-15-v2.html"
     }
   ],
-  "decisions": []
+  "decisions": [],
+  "note": "No. 10 v1 (Dec. 7) targeted Tue. Dec. 8 and was never submitted or published; the log continues for the retargeted No. 10 (week of Dec. 14, publish Tue. Dec. 15) so v1 history is kept."
 }

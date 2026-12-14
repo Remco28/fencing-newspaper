@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-14T07:55:00-05:00",
+  "updated_at": "2026-12-14T09:00:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -46,7 +46,7 @@
       "vetted_by": "frank",
       "vet_scope": "angle_tone_only",
       "facts_status": "verified (price omitted)",
-      "vet_notes": "Frank chat 2026-10-07 18:53 ET: short reminder to sign up for Elite FC Winter Camp; pitch = tune-up for the second half of the competitive season; light joke = excuse to get away from visiting family for a few hours. Vetted for ANGLE AND TONE only (Frank's own idea). Facts pending: price, ages, sign-up method/deadline, and Sunday Dec 27 (club standing schedule lists Sunday closed). Do not print [NEED] placeholders. | 2026-10-07 19:20 ET: facts updated from Frank's forward of the club's Sep 30 Mailchimp email (source of truth per Frank). Still pending: price, sign-up method. | Clark 2026-10-18: price still unpublished; sign-up method = contact the club (website). Draft prints only verified facts; [NEED] placeholders removed. | Frank 2026-10-18 09:13 ET: leave at 'contact the club' (no email printed). | Clark 2026-10-23: club published the day-by-day schedule (see item email-mailchimp-winter-camp-schedule-2026-10-22). Body NOT rewritten; Frank to say whether to fold highlights (swag, yoga, crepes, headcount ask) into the reminder. | Frank 2026-10-23 (chat): yes, fold the Winter Camp highlights into the reminder. Clark 2026-10-23: v4 body adds the Oct 22 day-by-day schedule (swag, K2 Fitness S&C, yoga/breath control + lunch, crepes) and the headcount ask ('let the club know'). No price, no email printed. PENDING FRANK REVIEW; prior v3 kept in body_prior and drafts/winter-camp.md. | Frank chat 2026-11-02 20:56 ET: 'the winter camp can get a full write up since we have space.' Runs in full (~115w, v4 body) in No. 5. | Clark 2026-11-11: club Mailchimp ‘Winter Camp!’ (Tue Nov 10 11:01 AM ET) ingested. No new print facts; new photo flyer staged as media-winter-camp-flyer-photos-2026-11-10. | Clark 2026-11-19: club Mailchimp ‘Group Class + Winter Camp!’ (Wed Nov 18 10:19 AM ET) ingested. No new print facts; same schedule graphic already on file.\n[2026-11-23] Camps page re-checked (~9:09 AM ET): still Dec. 27–31, no price. About 5 weeks out; camp priority now medium-high. No new club email since Nov. 20. | Clark 2026-12-07: club Mailchimp 'Group Class + Winter Camp' (Fri. Dec. 4 9:47 AM ET) ingested on the Monday morning pass. No new print facts; same schedule graphic already on file.",
+      "vet_notes": "Frank chat 2026-10-07 18:53 ET: short reminder to sign up for Elite FC Winter Camp; pitch = tune-up for the second half of the competitive season; light joke = excuse to get away from visiting family for a few hours. Vetted for ANGLE AND TONE only (Frank's own idea). Facts pending: price, ages, sign-up method/deadline, and Sunday Dec 27 (club standing schedule lists Sunday closed). Do not print [NEED] placeholders. | 2026-10-07 19:20 ET: facts updated from Frank's forward of the club's Sep 30 Mailchimp email (source of truth per Frank). Still pending: price, sign-up method. | Clark 2026-10-18: price still unpublished; sign-up method = contact the club (website). Draft prints only verified facts; [NEED] placeholders removed. | Frank 2026-10-18 09:13 ET: leave at 'contact the club' (no email printed). | Clark 2026-10-23: club published the day-by-day schedule (see item email-mailchimp-winter-camp-schedule-2026-10-22). Body NOT rewritten; Frank to say whether to fold highlights (swag, yoga, crepes, headcount ask) into the reminder. | Frank 2026-10-23 (chat): yes, fold the Winter Camp highlights into the reminder. Clark 2026-10-23: v4 body adds the Oct 22 day-by-day schedule (swag, K2 Fitness S&C, yoga/breath control + lunch, crepes) and the headcount ask ('let the club know'). No price, no email printed. PENDING FRANK REVIEW; prior v3 kept in body_prior and drafts/winter-camp.md. | Frank chat 2026-11-02 20:56 ET: 'the winter camp can get a full write up since we have space.' Runs in full (~115w, v4 body) in No. 5. | Clark 2026-11-11: club Mailchimp ‘Winter Camp!’ (Tue Nov 10 11:01 AM ET) ingested. No new print facts; new photo flyer staged as media-winter-camp-flyer-photos-2026-11-10. | Clark 2026-11-19: club Mailchimp ‘Group Class + Winter Camp!’ (Wed Nov 18 10:19 AM ET) ingested. No new print facts; same schedule graphic already on file.\n[2026-11-23] Camps page re-checked (~9:09 AM ET): still Dec. 27–31, no price. About 5 weeks out; camp priority now medium-high. No new club email since Nov. 20. | Clark 2026-12-07: club Mailchimp 'Group Class + Winter Camp' (Fri. Dec. 4 9:47 AM ET) ingested on the Monday morning pass. No new print facts; same schedule graphic already on file.\n[2026-12-14 Monday full pass] No new camp email since Dec. 9. Camp starts Dec. 27, about two weeks after a Dec. 15 paper.",
       "facts": [
         {
           "claim": "Winter Camp runs Dec 27–31 (12/27 - 31st)",
@@ -257,7 +257,7 @@
         ],
         "text_copy": "staging/weeks/next/sources/email-fwd-winter-camp-2026-10-07.txt"
       },
-      "updated_at": "2026-12-10T07:58:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "ingest_notes": [
         "2026-10-08 daily email pass: Frank's 'Fwd: Group Class! + Winter Camp' (<CA+CzU4c_Vd4ooTs7gz7+N1XYqMWCVAaAwDpXWukP3qLCwwtX=Q@mail.gmail.com>) was already ingested 2026-10-07 ~19:20 ET; it had just not been labeled processed. Labeled now; no new facts (price and sign-up method still pending).",
         "2026-11-30 9:38 PM ET: Mon Nov 30 club Mailchimp ('Group Class! + Congrats!') renews the reminder: Winter Camp is coming up on 12/27; please reach out as soon as possible. No new dates, hours, or price. No new camp graphic in this mail.",
@@ -298,7 +298,7 @@
         "event",
         "holiday-party"
       ],
-      "vet_notes": "Frank chat t226u 2026-11-16 9:51 PM ET: add the holiday party announcement from the club email. Facts taken only as written: Friday, December 11th; food, drinks and snacks; everyone welcome; mark your calendars; hope you can join to celebrate everything we have accomplished. The email does not give a time, a specific venue, a cost, or an RSVP instruction; those were not invented. The 17 Watchung Ave, Chatham, N.J. line is the newsletter sign-off, not clearly stated as the party location. Same-email class reminders (lessons today/tomorrow, Musketeers 4:30 p.m., Advanced 6:00 p.m.) are for Nov. 16–17 and were not staged as a classes item (classes stay excluded).\n[2026-11-23] No new details (time/venue/RSVP) in any email since Nov. 16. Runs as the same short note if Frank wants it; 2.5 weeks out.\n[2026-12-07 8:02 AM ET] Fri. Dec. 4 club Mailchimp ('Group Class + Winter Camp') ingested. NEW: Holiday Party Friday, Dec. 11, at 7:00 p.m. Auto-vetted (club Mailchimp allowlist). Body updated to add the time and 'desserts' from this email; earlier 'snacks' and the mark-your-calendars / celebrate line from the Nov. 16 email are kept. Venue, cost, and RSVP still not stated. Same-email class reminders (Fri. Intermediate 5:00 p.m., Open Bouting 6:30 p.m.; Sat. Musketeers 11:00 a.m., Advanced 1:00 p.m.) were for Dec. 4–5 and were not staged (classes stay excluded).\n[2026-12-14 7:55 AM ET] Fri. Dec. 11 club Mailchimp 'Holiday Party Tonight!' ingested. Day-of reminder, same time (7:00 p.m.), no new print facts. The party took place Dec. 11; no photos or recap received.",
+      "vet_notes": "Frank chat t226u 2026-11-16 9:51 PM ET: add the holiday party announcement from the club email. Facts taken only as written: Friday, December 11th; food, drinks and snacks; everyone welcome; mark your calendars; hope you can join to celebrate everything we have accomplished. The email does not give a time, a specific venue, a cost, or an RSVP instruction; those were not invented. The 17 Watchung Ave, Chatham, N.J. line is the newsletter sign-off, not clearly stated as the party location. Same-email class reminders (lessons today/tomorrow, Musketeers 4:30 p.m., Advanced 6:00 p.m.) are for Nov. 16–17 and were not staged as a classes item (classes stay excluded).\n[2026-11-23] No new details (time/venue/RSVP) in any email since Nov. 16. Runs as the same short note if Frank wants it; 2.5 weeks out.\n[2026-12-07 8:02 AM ET] Fri. Dec. 4 club Mailchimp ('Group Class + Winter Camp') ingested. NEW: Holiday Party Friday, Dec. 11, at 7:00 p.m. Auto-vetted (club Mailchimp allowlist). Body updated to add the time and 'desserts' from this email; earlier 'snacks' and the mark-your-calendars / celebrate line from the Nov. 16 email are kept. Venue, cost, and RSVP still not stated. Same-email class reminders (Fri. Intermediate 5:00 p.m., Open Bouting 6:30 p.m.; Sat. Musketeers 11:00 a.m., Advanced 1:00 p.m.) were for Dec. 4–5 and were not staged (classes stay excluded).\n[2026-12-14 7:55 AM ET] Fri. Dec. 11 club Mailchimp 'Holiday Party Tonight!' ingested. Day-of reminder, same time (7:00 p.m.), no new print facts. The party took place Dec. 11; no photos or recap received.\n[2026-12-14 Monday full pass] Party is past; pre-party \"this Friday\" reminder retired. Past-tense draft staged as desk-holiday-party-recap-2026-12-14. No photo or recap received.",
       "provenance": [
         {
           "type": "email",
@@ -365,7 +365,7 @@
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-12-14T07:55:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11, 7:00 p.m., still upcoming. Time is now from the Dec. 4 club Mailchimp (auto-vetted). Venue, cost, and RSVP are still not in any vetted source; the 17 Watchung Ave line remains the newsletter sign-off, not clearly the party location.",
       "carried_at": "2026-12-01T04:05:00-05:00"
@@ -638,15 +638,15 @@
       "id": "desk-deadlines-2026-10-18",
       "kind": "fact",
       "headline": "Deadlines box: No. 10",
-      "body": "Deadlines for No. 10 (week of Dec. 7). USA Fencing fee deadlines are 11:59 p.m. Pacific. NJFA dates stay off (hold).",
+      "body": "Deadlines for No. 10 (week of Dec. 14). USA Fencing fee deadlines are 11:59 p.m. Pacific. NJFA dates stay off (hold).",
       "rows": [
-        [
-          "Dec. 10",
-          "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): late registration closes"
-        ],
         [
           "Dec. 16",
           "Fairfax Challenge (Fredericksburg, Va., Dec. 18–20): late registration closes"
+        ],
+        [
+          "Dec. 16",
+          "February NAC (Richmond, Va., Feb. 12–15): last day of regular fees"
         ],
         [
           "Jan. 6",
@@ -760,6 +760,11 @@
           "claim": "Fairfax late registration Dec 1–16 (no online registration from Dec 17) added for No. 10; Z1 Dec 10 still ahead",
           "source": "USA Fencing 12154 / 12141 fee periods already on file (fencingapi 2026-11-16; direct 12141 fetch 2026-11-30)",
           "status": "carried; not re-fetched this pass (fencing-api call cap)"
+        },
+        {
+          "claim": "February NAC Regular Fee Deadline Dec. 16, 2026; late entry until 5 p.m. local the night before; late fees $675/$960/$1,245 vs regular $225/$320/$415",
+          "source": "https://www.usafencing.org/2027-february-nac (retrieved 2026-12-14 ~9:05 AM ET)",
+          "status": "verified-usafencing"
         }
       ],
       "provenance": [
@@ -801,7 +806,7 @@
       "vetted": true,
       "vetted_by": "frank (voice 2026-10-18: refresh Deadlines box from USA Fencing/AskFRED)",
       "vetted_at": "2026-10-18T08:45:00-04:00",
-      "vet_notes": "Clark's build 2026-10-18 from official pages only. Morris/Ultimate late closes carry over from No. 2 (still valid). Medeo prereg closes (Oct 24 / Nov 7) left off: the Medeo line is on the board.\n[2026-11-10 4:21 PM ET] Rows for print: Nov. 11 JO regular-fee (publish day) and Jan. 8 NJSIAA independent entries. Winter Camp ASAP line dropped because Frank excluded the camp slot.\n[2026-11-16 Monday full pass] Rows rebuilt for No. 7: Nov. 11 JO row dropped (past); Z1 (7 Elite FC fencers entered) and Fairfax (4) regular-fee ends added; NJFA Dec. 1 prereg close; JO late registration end; Jan. 8 NJ HS kept. Bernards HS (Dec. 19) still unvetted, left off.\n[2026-11-16 3:25 PM ET] Frank budget submission: standing rule — do not recommend any NJFA tournaments for the time being (unreliable organizers; padded signups; turnout often 1–2; they push their class afterwards). Dropped the Nov. 30 NJFA Dec. 1 preregistration row from this Deadlines box. Provenance: Frank budget submission 2026-11-16.\n[2026-11-23 Monday full pass] Rows rebuilt for No. 8: Z1 Nov. 23 regular-fee row dropped (passes before a Tuesday paper) and replaced by its Dec. 10 late-registration close; March NAC Jan. 6 regular-fee deadline added (ties to the March NAC feature); Fairfax Nov. 30 kept (now 14 entries / 6 Elite FC fencers); JO Jan. 7 and NJ HS Jan. 8 kept. NJFA rows stay out (hold). Artdu Dec. 6 (prereg closes Dec. 4; 0 Elite FC entries) and Bernards HS Dec. 19 (unvetted) left off. Capitol Clash (Jan. 16–18, 13 entries / 8 fencers) fee dates not checked this pass (no USA Fencing id on file).\n[2026-11-30 Monday full pass] Fairfax Nov. 30 row dropped (past by a Tue. Dec. 1 paper). Z1 Dec. 10 re-verified on the USA Fencing page. Capitol Clash (Jan. 16-18) fee dates still unchecked (no USA Fencing id on file; fencing-api has no search). NJFA dates left off (hold).",
+      "vet_notes": "Clark's build 2026-10-18 from official pages only. Morris/Ultimate late closes carry over from No. 2 (still valid). Medeo prereg closes (Oct 24 / Nov 7) left off: the Medeo line is on the board.\n[2026-11-10 4:21 PM ET] Rows for print: Nov. 11 JO regular-fee (publish day) and Jan. 8 NJSIAA independent entries. Winter Camp ASAP line dropped because Frank excluded the camp slot.\n[2026-11-16 Monday full pass] Rows rebuilt for No. 7: Nov. 11 JO row dropped (past); Z1 (7 Elite FC fencers entered) and Fairfax (4) regular-fee ends added; NJFA Dec. 1 prereg close; JO late registration end; Jan. 8 NJ HS kept. Bernards HS (Dec. 19) still unvetted, left off.\n[2026-11-16 3:25 PM ET] Frank budget submission: standing rule — do not recommend any NJFA tournaments for the time being (unreliable organizers; padded signups; turnout often 1–2; they push their class afterwards). Dropped the Nov. 30 NJFA Dec. 1 preregistration row from this Deadlines box. Provenance: Frank budget submission 2026-11-16.\n[2026-11-23 Monday full pass] Rows rebuilt for No. 8: Z1 Nov. 23 regular-fee row dropped (passes before a Tuesday paper) and replaced by its Dec. 10 late-registration close; March NAC Jan. 6 regular-fee deadline added (ties to the March NAC feature); Fairfax Nov. 30 kept (now 14 entries / 6 Elite FC fencers); JO Jan. 7 and NJ HS Jan. 8 kept. NJFA rows stay out (hold). Artdu Dec. 6 (prereg closes Dec. 4; 0 Elite FC entries) and Bernards HS Dec. 19 (unvetted) left off. Capitol Clash (Jan. 16–18, 13 entries / 8 fencers) fee dates not checked this pass (no USA Fencing id on file).\n[2026-11-30 Monday full pass] Fairfax Nov. 30 row dropped (past by a Tue. Dec. 1 paper). Z1 Dec. 10 re-verified on the USA Fencing page. Capitol Clash (Jan. 16-18) fee dates still unchecked (no USA Fencing id on file; fencing-api has no search). NJFA dates left off (hold).\n[2026-12-14 Monday full pass] Rows rebuilt for No. 10 (week of Dec. 14): Z1 Dec. 10 row dropped (past). Added February NAC regular-fee end Dec. 16 (official USA Fencing page; 5 Elite FC entries / 3 fencers on FT). Fairfax Dec. 16, March NAC Jan. 6 (re-read today), JO Jan. 7, NJ HS Jan. 8 kept. Neil Lazar ROC closed Dec. 6 (secondary source), not listed. NJFA Dec. 29 left off (hold).",
       "tags": [
         "deadlines",
         "desk-built"
@@ -812,7 +817,7 @@
       "dropped_for_no4": [
         "Morris Cup late entry (Oct 22) — passes before No. 4 publishes"
       ],
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
@@ -821,11 +826,6 @@
       "headline": "Epee on Screen: No. 10",
       "body": "Epee on Screen for No. 10, from the FIE competitions page (rendered 2026-12-07 ~9:10 AM ET). Tashkent dropped (over). No upcoming epee event before mid-January carries a 'Watch on' badge on the FIE page, so every row reads 'No stream listed'.",
       "rows": [
-        [
-          "Dec. 11–13",
-          "Junior/Cadet men's World Cup (Xiongan, China)",
-          "No stream listed"
-        ],
         [
           "Dec. 18–20",
           "Junior/Cadet women's World Cup (Budapest)",
@@ -837,7 +837,7 @@
           "No stream listed"
         ]
       ],
-      "row_count": 3,
+      "row_count": 2,
       "source": "fie",
       "target_week": "next",
       "slot_hint": "tv",
@@ -892,7 +892,7 @@
       "vetted": true,
       "vetted_by": "frank (voice 2026-10-18: fresh 3–5 rows from FIE calendar/FencingTV)",
       "vetted_at": "2026-10-18T08:45:00-04:00",
-      "vet_notes": "Rows 1 and 3 also ran in No. 2's box (still upcoming); rows 2 and 4 are new. Drop 1 and 3 if you want only new rows. | No. 4 refresh 2026-10-19: San José dropped (past), Novi Sad added (new). Rows 1, 2 and 4 were in the cut No. 3 box (never printed).\n[2026-11-10 4:21 PM ET] Nov. 10 women’s YOG epee dropped (past by a Wednesday paper). Men’s epee Nov. 11 kept.\n[2026-11-16] Past rows dropped; 2 rows left. FIE calendar re-check failed this pass (non-JSON), so no new rows.\n[2026-11-23] Both rows still upcoming (Nov. 26–29 Novi Sad junior/cadet; Dec. 3–6 Vancouver senior). FIE calendar not re-fetched (endpoint failed last week; fie.org/news only). FIE ComEx (Nov. 20, fie.org/news/1808) moved the 2027 Junior & Cadet World Championships to Erzurum, Türkiye, Apr. 1–9, 2027 — not a screen row yet.\n[2026-11-30 Monday full pass] FIE calendar rendered with headless Chrome: Dec 3-6 Tashkent World Cup (senior, men+women, individual+team, epee; WATCH ON); Dec 11-13 Xiongan World Cup (junior/cadet men's epee); Dec 18-20 Budapest World Cup (junior/cadet women's epee). Vancouver no longer appears. CORRECTION QUESTION for Frank: Nos. 4 and 6 printed Vancouver for Dec. 3-6.",
+      "vet_notes": "Rows 1 and 3 also ran in No. 2's box (still upcoming); rows 2 and 4 are new. Drop 1 and 3 if you want only new rows. | No. 4 refresh 2026-10-19: San José dropped (past), Novi Sad added (new). Rows 1, 2 and 4 were in the cut No. 3 box (never printed).\n[2026-11-10 4:21 PM ET] Nov. 10 women’s YOG epee dropped (past by a Wednesday paper). Men’s epee Nov. 11 kept.\n[2026-11-16] Past rows dropped; 2 rows left. FIE calendar re-check failed this pass (non-JSON), so no new rows.\n[2026-11-23] Both rows still upcoming (Nov. 26–29 Novi Sad junior/cadet; Dec. 3–6 Vancouver senior). FIE calendar not re-fetched (endpoint failed last week; fie.org/news only). FIE ComEx (Nov. 20, fie.org/news/1808) moved the 2027 Junior & Cadet World Championships to Erzurum, Türkiye, Apr. 1–9, 2027 — not a screen row yet.\n[2026-11-30 Monday full pass] FIE calendar rendered with headless Chrome: Dec 3-6 Tashkent World Cup (senior, men+women, individual+team, epee; WATCH ON); Dec 11-13 Xiongan World Cup (junior/cadet men's epee); Dec 18-20 Budapest World Cup (junior/cadet women's epee). Vancouver no longer appears. CORRECTION QUESTION for Frank: Nos. 4 and 6 printed Vancouver for Dec. 3-6.\n[2026-12-14 Monday full pass] Past Dec. 11–13 Xiongan row dropped (3 -> 2 rows). FIE news page re-read: Shanghai foil World Cup (Dec. 11–13) only; no new epee events.",
       "tags": [
         "tv",
         "desk-built"
@@ -900,7 +900,7 @@
       "created_at": "2026-10-18T08:45:00-04:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9. Clark refreshes rows for No. 10's week.",
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "carried_at": "2026-12-01T04:05:00-05:00"
     },
     {
@@ -968,7 +968,8 @@
         "club",
         "travel",
         "registrations",
-        "national"
+        "national",
+        "excluded-frank-2026-12-08"
       ],
       "provenance": [
         {
@@ -986,15 +987,15 @@
           "note": "6 active entries / 3 club members"
         }
       ],
-      "vet_notes": "Monday full pass 2026-11-23. Scraped registrations (unvetted rule). The same three names were listed as 'next travel' in the vetted November NAC item (official USA Fencing entries, Nov. 16); event days are new from FencingTracker. Replaces the November NAC table in On the Road (that event is over).\n[2026-11-30 Monday full pass] FencingTracker registrations now 6 entries / 3 fencers (was 5/3): NEW Anayaa Sheth, Junior Women, Sat. Dec. 5 (scraped; the rest Frank vetted Nov. 24). Flag the new row on the slip.",
+      "vet_notes": "Monday full pass 2026-11-23. Scraped registrations (unvetted rule). The same three names were listed as 'next travel' in the vetted November NAC item (official USA Fencing entries, Nov. 16); event days are new from FencingTracker. Replaces the November NAC table in On the Road (that event is over).\n[2026-11-30 Monday full pass] FencingTracker registrations now 6 entries / 3 fencers (was 5/3): NEW Anayaa Sheth, Junior Women, Sat. Dec. 5 (scraped; the rest Frank vetted Nov. 24). Flag the new row on the slip.\n[2026-12-14] Frank chat Dec. 8 (as relayed in the 2026-12-14 Monday full-pass brief): leave out completely; no \"also fenced\" line. Not proposed for No. 10.",
       "created_at": "2026-11-23T09:12:00-05:00",
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-12-01",
       "carried_at": "2026-12-01T04:05:00-05:00",
       "carry_note": "Ran in No. 9. December SJCC, Milwaukee, Dec. 4–6, still upcoming.",
-      "print_hint": "Event is over (Dec. 4–6). Results watch, not a board. No results posted as of 2026-12-07 ~9:00 AM ET: not on the FencingTracker club page; USA Fencing tournament 12428 page shows entrant counts only (CDTME 159, JNRWE 152, JNRME 184, CDTWE 142); fencing-api live results for all four events returned 0 rows (final=false). When results post, apply the national bar (top 32) before anything prints. Do not invent a place.",
+      "print_hint": "EXCLUDED by Frank (Dec. 8): do not print, no also-fenced line.",
       "facts": [
         {
           "claim": "December SJCC = USA Fencing tournament 12428 (Baird Center, Milwaukee, Dec 4–6). Event ids: CDTME 79209 (159), JNRWE 79221 (152), JNRME 79218 (184), CDTWE 79212 (142). Results not posted.",
@@ -1030,9 +1031,9 @@
           "retrieved_at": "2026-11-23T09:01:56-05:00"
         }
       ],
-      "vet_notes": "Scraped registrations: unvetted until Frank confirms. Used as the 'already entered' line in the March NAC feature draft. Names via roster (WU, Caden -> Caden Wu). USA Fencing per-day schedule is not posted yet; the days come from FencingTracker's entry rows.\n[2026-11-30 Monday full pass] Up from 6 entries / 4 fencers to 9 / 6: NEW Remy Ng (Y14 Men Fri. Mar. 5; Y12 Men Sun. Mar. 7) and Ash Shah-Mirani (Y14 Men Fri. Mar. 5), scraped, not yet vetted. The No. 8 feature printed the earlier four.\n[2026-12-07 Monday full pass] NEW: Pablo Aguirre, Division II Men, Sat. Mar. 6 (scraped). Now 10 entries / 7 fencers.",
+      "vet_notes": "Scraped registrations: unvetted until Frank confirms. Used as the 'already entered' line in the March NAC feature draft. Names via roster (WU, Caden -> Caden Wu). USA Fencing per-day schedule is not posted yet; the days come from FencingTracker's entry rows.\n[2026-11-30 Monday full pass] Up from 6 entries / 4 fencers to 9 / 6: NEW Remy Ng (Y14 Men Fri. Mar. 5; Y12 Men Sun. Mar. 7) and Ash Shah-Mirani (Y14 Men Fri. Mar. 5), scraped, not yet vetted. The No. 8 feature printed the earlier four.\n[2026-12-07 Monday full pass] NEW: Pablo Aguirre, Division II Men, Sat. Mar. 6 (scraped). Now 10 entries / 7 fencers.\n[2026-12-14 Monday full pass] Printable list unchanged at 10 entries / 7 fencers (FT 11/8 includes one listing skipped per the standing rule). Frank chat Dec. 8 (as relayed in the 2026-12-14 Monday full-pass brief): mention the March NAC again. Proposed as a short this week.",
       "created_at": "2026-11-23T09:12:00-05:00",
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "vetted_at": "2026-11-24T15:39:59-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-12-01",
@@ -1043,6 +1044,16 @@
           "claim": "10 active entries / 7 club members (was 9/6 on Nov. 30): adds Aguirre, Pablo DV2ME Sat Mar 6",
           "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-07 8:58 AM ET)",
           "status": "scraped; new row unvetted"
+        },
+        {
+          "claim": "FT now 11 active entries / 8 club members; the new row is Mendez, Brendan DV2ME Sat Mar 6, skipped per the standing Brendan Mendez rule, so the printable count stays 10 entries / 7 fencers (unchanged names)",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-14 8:58 AM ET)",
+          "status": "scraped"
+        },
+        {
+          "claim": "March NAC Atlantic City Mar. 5–8, 2027; regular fee deadline Jan. 6, 2027",
+          "source": "https://www.usafencing.org/2027-march-nac (re-read 2026-12-14 ~9:05 AM ET)",
+          "status": "re-verified-usafencing"
         }
       ]
     },
@@ -1130,10 +1141,10 @@
           "status": "not completed: the live job was still polling when the client's 8-call cap was hit; nothing returned. Names rest on FencingTracker (mirror)."
         }
       ],
-      "print_hint": "Nearby Tournaments board (core). Names in roster form (Young, Penelope -> Penny Young; Shah Mirani, Rahi -> Rahi Shah-Mirani). Not NJFA.",
-      "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.\n[2026-12-07 Monday full pass] Board refreshed: 13 entries / 8 fencers. NEW since your Nov. 30 vet: Penny Young (Junior Women, Sat.) and Mila Siu (Cadet Women, Sun.), scraped.",
+      "print_hint": "PAST: do not print as a board.",
+      "vet_notes": "Monday full pass 2026-11-30. Next nearby event with Elite FC entries after Cobra. Scraped registrations stay unvetted until Frank vets on the slip.\n[2026-12-07 Monday full pass] Board refreshed: 13 entries / 8 fencers. NEW since your Nov. 30 vet: Penny Young (Junior Women, Sat.) and Mila Siu (Cadet Women, Sun.), scraped.\n[2026-12-14 Monday full pass] Z1 is over (Dec. 12–13); board retired. Results staged as fencingapi-z1-results-2026-12-12. Z1 no longer on the FT registrations page.",
       "created_at": "2026-11-30T09:01:00-05:00",
-      "updated_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "vetted_at": "2026-11-30T23:10:47-05:00",
       "vetted_by": "frank",
       "carried_from": "staging/weeks/2026-12-01",
@@ -1269,14 +1280,15 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-01T07:55:00-05:00",
       "created_at": "2026-12-01T07:55:00-05:00",
-      "updated_at": "2026-12-08T08:00:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "entries_last_confirmed": "2026-12-07T08:02:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
       "suggested_slot": "nearby-tournaments",
       "tags": [
         "entries",
-        "nearby_tournaments"
+        "nearby_tournaments",
+        "excluded-frank-2026-12-08"
       ],
       "rows": [
         [
@@ -1287,7 +1299,7 @@
       ],
       "row_count": 1,
       "entries_count": "1 fencer / 1 entry",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. CHANGE on the Wed. Dec. 2 digest (data as of Dec. 2, 6:00 a.m.): the event now shows nobody signed up. The Tue. Dec. 1 digest had listed Christina Jiang in 1:00 p.m. Y12 Women's Epee (data as of Nov. 30, 9:35 p.m.). Reason unknown (withdrawal vs digest/registration glitch). Do not print as a withdrawal; just reflect the current list. Not a Nearby Tournaments row while the list is empty. Event remains Sun. Dec. 6.\n[2026-12-04 7:53 AM ET] CHANGE on the Fri. Dec. 4 digest (data as of Dec. 3, 9:42 a.m.): Remy Ng is listed in 10:00 a.m. Y14 Men's Epee. The Wed./Thu. digests had an empty list (data as of Dec. 2, 6:00 a.m.). Auto-vetted (allowlisted sender). Print as Remy Ng (roster).\n[2026-12-07 8:02 AM ET] Sat.–Mon. Chunky Monkey digests ingested on the Monday morning pass (weekend mail). Entry list unchanged: Remy Ng still in 10:00 a.m. Y14 Men's Epee. As-of times: Sat. digest Dec. 4, 6:00 p.m.; Sun. digest Dec. 5, 11:06 p.m.; Mon. digest Dec. 7, 6:00 a.m. Event is now past; no results on FencingTracker this morning.",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. CHANGE on the Wed. Dec. 2 digest (data as of Dec. 2, 6:00 a.m.): the event now shows nobody signed up. The Tue. Dec. 1 digest had listed Christina Jiang in 1:00 p.m. Y12 Women's Epee (data as of Nov. 30, 9:35 p.m.). Reason unknown (withdrawal vs digest/registration glitch). Do not print as a withdrawal; just reflect the current list. Not a Nearby Tournaments row while the list is empty. Event remains Sun. Dec. 6.\n[2026-12-04 7:53 AM ET] CHANGE on the Fri. Dec. 4 digest (data as of Dec. 3, 9:42 a.m.): Remy Ng is listed in 10:00 a.m. Y14 Men's Epee. The Wed./Thu. digests had an empty list (data as of Dec. 2, 6:00 a.m.). Auto-vetted (allowlisted sender). Print as Remy Ng (roster).\n[2026-12-07 8:02 AM ET] Sat.–Mon. Chunky Monkey digests ingested on the Monday morning pass (weekend mail). Entry list unchanged: Remy Ng still in 10:00 a.m. Y14 Men's Epee. As-of times: Sat. digest Dec. 4, 6:00 p.m.; Sun. digest Dec. 5, 11:06 p.m.; Mon. digest Dec. 7, 6:00 a.m. Event is now past; no results on FencingTracker this morning.\n[2026-12-14] Frank chat Dec. 8 (as relayed in the 2026-12-14 Monday full-pass brief): leave out completely; no \"also fenced\" line. Not proposed for No. 10.",
       "provenance": [
         {
           "type": "email",
@@ -1363,7 +1375,7 @@
         }
       ],
       "change": "ADD Ng, Remy — Y14ME (Sun Dec 6, 10:00 AM). Event had been empty since the Wed. Dec. 2 digest.",
-      "print_hint": "Event was Sun. Dec. 6. Remy Ng remained on the entry list through the Mon. Dec. 7 digest (data as of Dec. 7, 6:00 a.m.). No Fencers Club Youth Epee Cup results were on the FencingTracker club page this morning. Treat as a results watch, not a Nearby Tournaments preview, until results post. Do not invent a place. [2026-12-07 Monday full pass] Still no results: not on the FencingTracker club page; not in the AskFRED nearby list (the API list starts from today and no longer shows Dec. 6 events). Question for Frank on the budget."
+      "print_hint": "EXCLUDED by Frank (Dec. 8): do not print, no also-fenced line."
     },
     {
       "id": "email-agentmail-nyfa-youth-cup-2-entries-2026-12-04",
@@ -1379,7 +1391,7 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-11T07:53:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "entries_last_confirmed": "2026-12-14T07:55:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
@@ -1402,7 +1414,7 @@
       ],
       "row_count": 2,
       "entries_count": "2 fencers / 2 entries",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:54 a.m.). Print as Christina Jiang (roster).\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Madeline Siu is listed in 9:00 a.m. Y8 Mixed Epee. Christina Jiang (12:30 p.m. Y12 Women's Epee) unchanged. Auto-vetted (allowlisted sender). Print Madeline Siu (roster/people.json, id madeline-siu).\n[2026-12-14 7:55 AM ET] Sat. Dec. 12, Sun. Dec. 13 and Mon. Dec. 14 digests ingested. Entry list unchanged (Madeline Siu, 9:00 a.m. Y8 Mixed Epee; Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13). The event was held Sun. Dec. 13; results watch.",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:54 a.m.). Print as Christina Jiang (roster).\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Madeline Siu is listed in 9:00 a.m. Y8 Mixed Epee. Christina Jiang (12:30 p.m. Y12 Women's Epee) unchanged. Auto-vetted (allowlisted sender). Print Madeline Siu (roster/people.json, id madeline-siu).\n[2026-12-14 7:55 AM ET] Sat. Dec. 12, Sun. Dec. 13 and Mon. Dec. 14 digests ingested. Entry list unchanged (Madeline Siu, 9:00 a.m. Y8 Mixed Epee; Christina Jiang, 12:30 p.m. Y12 Women's Epee, Sun. Dec. 13). The event was held Sun. Dec. 13; results watch.\n[2026-12-14 Monday full pass] Event held Dec. 13; board retired. Results watch: not on the FencingTracker club page at 8:58 AM ET; tournament not in AskFRED/fencing-api catalog. Print only a strong result if one posts.",
       "provenance": [
         {
           "type": "email",
@@ -1504,7 +1516,8 @@
           "note": "Unchanged: NYFA Youth Cup #2 still lists Madeline Siu (9:00 AM Y8 Mixed Epee) and Christina Jiang (12:30 PM Y12 Women's Epee). Data as of Dec. 13, 6:00 PM, after the event."
         }
       ],
-      "change": "ADD Siu, Madeline — Y8 Mixed Epee (Sun Dec 13, 9:00 AM). New on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.)."
+      "change": "ADD Siu, Madeline — Y8 Mixed Epee (Sun Dec 13, 9:00 AM). New on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.).",
+      "print_hint": "PAST: results watch only."
     },
     {
       "id": "email-agentmail-wanglei-december-super-cup-entries-2026-12-04",
@@ -1520,7 +1533,7 @@
       "vetted_by": "auto-chunkymonkey",
       "vetted_at": "2026-12-04T07:53:00-05:00",
       "created_at": "2026-12-04T07:53:00-05:00",
-      "updated_at": "2026-12-14T07:55:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00",
       "entries_last_confirmed": "2026-12-14T07:55:00-05:00",
       "board": "Nearby Tournaments",
       "slot_hint": "signup",
@@ -1563,7 +1576,7 @@
       ],
       "row_count": 6,
       "entries_count": "5 fencers / 6 entries",
-      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Caden Wu, Cadet Men's Epee 10:00 a.m.; Miles Wu, Y12 Men's Epee 2:30 p.m., Sun. Dec. 13).\n[2026-12-09 7:54 AM ET] CHANGE on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.): Ian Huang is listed in 11:30 a.m. Y10 Men's Epee. Caden Wu (10:00 a.m. Cadet Men's Epee) and Miles Wu (2:30 p.m. Y12 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Ian Huang (roster/people.json, id ian-huang).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Bradley Tsai is listed in 2:30 p.m. Y12 Men's Epee alongside Miles Wu. Caden Wu (10:00 a.m. Cadet Men's Epee) and Ian Huang (11:30 a.m. Y10 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Bradley Tsai (roster/people.json, id bradley-tsai).\n[2026-12-14 7:55 AM ET] Sat. Dec. 12, Sun. Dec. 13 and Mon. Dec. 14 digests ingested; auto-vetted (allowlisted sender). Saturday: Xinxuewei Chen listed in 10:00 a.m. Cadet Mixed Epee (with Caden Wu) and 1:00 p.m. Senior Mixed Epee; Christina Jiang listed in 2:30 p.m. Y12 Mixed Epee with Bradley Tsai and Miles Wu; Ian Huang unchanged. Sunday: Caden Wu and Miles Wu no longer listed; Remy Ng listed in Y12 Mixed Epee. Monday: same as Sunday. Item updated to the latest list: Xinxuewei Chen (Cadet, Senior), Ian Huang (Y10), Christina Jiang, Remy Ng, Bradley Tsai (Y12). 6 entries / 5 fencers. Print Xinxuewei Chen (roster/people.json, id xinxuewei-chen), Remy Ng (remy-ng) and Christina Jiang (christina-jiang). One Senior listing skipped per the standing rule on Brendan Mendez. Drops not treated as withdrawals. Event held Sun. Dec. 13, so this is now a results watch rather than a preview.",
+      "vet_notes": "Allowlisted sender (chunkymonkey@agentmail.to) = auto-vetted. New watched tournament on the Fri. Dec. 4 digest (data as of Dec. 3, 9:53 a.m.). Print Caden Wu from the roster. Miles Wu is not in roster/people.json; print as Miles Wu from the digest form \"WU, Miles\" until an official page is on file. Do not ask Frank to confirm the spelling.\n[2026-12-07 8:02 AM ET] Sat.–Mon. digests ingested. Entry list unchanged (Caden Wu, Cadet Men's Epee 10:00 a.m.; Miles Wu, Y12 Men's Epee 2:30 p.m., Sun. Dec. 13).\n[2026-12-09 7:54 AM ET] CHANGE on the Wed. Dec. 9 digest (data as of Dec. 9, 6:00 a.m.): Ian Huang is listed in 11:30 a.m. Y10 Men's Epee. Caden Wu (10:00 a.m. Cadet Men's Epee) and Miles Wu (2:30 p.m. Y12 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Ian Huang (roster/people.json, id ian-huang).\n[2026-12-11 7:53 AM ET] CHANGE on the Fri. Dec. 11 digest (data as of Dec. 10, 6:00 p.m.): Bradley Tsai is listed in 2:30 p.m. Y12 Men's Epee alongside Miles Wu. Caden Wu (10:00 a.m. Cadet Men's Epee) and Ian Huang (11:30 a.m. Y10 Men's Epee) unchanged. Auto-vetted (allowlisted sender). Print Bradley Tsai (roster/people.json, id bradley-tsai).\n[2026-12-14 7:55 AM ET] Sat. Dec. 12, Sun. Dec. 13 and Mon. Dec. 14 digests ingested; auto-vetted (allowlisted sender). Saturday: Xinxuewei Chen listed in 10:00 a.m. Cadet Mixed Epee (with Caden Wu) and 1:00 p.m. Senior Mixed Epee; Christina Jiang listed in 2:30 p.m. Y12 Mixed Epee with Bradley Tsai and Miles Wu; Ian Huang unchanged. Sunday: Caden Wu and Miles Wu no longer listed; Remy Ng listed in Y12 Mixed Epee. Monday: same as Sunday. Item updated to the latest list: Xinxuewei Chen (Cadet, Senior), Ian Huang (Y10), Christina Jiang, Remy Ng, Bradley Tsai (Y12). 6 entries / 5 fencers. Print Xinxuewei Chen (roster/people.json, id xinxuewei-chen), Remy Ng (remy-ng) and Christina Jiang (christina-jiang). One Senior listing skipped per the standing rule on Brendan Mendez. Drops not treated as withdrawals. Event held Sun. Dec. 13, so this is now a results watch rather than a preview.\n[2026-12-14 Monday full pass] Event held Dec. 13; board retired. Results watch: not on the FencingTracker club page at 8:58 AM ET; tournament not in AskFRED/fencing-api catalog. Print only a strong result if one posts.",
       "provenance": [
         {
           "type": "email",
@@ -1665,7 +1678,8 @@
           "note": "Unchanged versus the Sun. Dec. 13 digest. Wanglei Fencing December Super Cup, Sun. Dec. 13. Data as of Dec. 13, 6:00 PM, after the event. 10:00 AM Cadet Mixed Epee: Chen, Xinxuewei; 11:30 AM Y10 Mixed Epee: Huang, Ian; 1:00 PM Senior Mixed Epee: Chen, Xinxuewei (plus one listing skipped per the standing rule on Brendan Mendez); 2:30 PM Y12 Mixed Epee: Jiang, Christina, Ng, Remy and Tsai, Bradley."
         }
       ],
-      "change": "Sat. Dec. 12 digest (data as of Dec. 12, 6:00 a.m.): ADD Chen, Xinxuewei — Cadet Mixed Epee 10:00 AM and Senior Mixed Epee 1:00 PM; ADD Jiang, Christina — Y12 Mixed Epee 2:30 PM. Sun. Dec. 13 digest (data as of Dec. 12, 6:00 a.m.): ADD Ng, Remy — Y12 Mixed Epee 2:30 PM; Caden Wu (Cadet) and Miles Wu (Y12) no longer listed. Mon. Dec. 14 digest unchanged."
+      "change": "Sat. Dec. 12 digest (data as of Dec. 12, 6:00 a.m.): ADD Chen, Xinxuewei — Cadet Mixed Epee 10:00 AM and Senior Mixed Epee 1:00 PM; ADD Jiang, Christina — Y12 Mixed Epee 2:30 PM. Sun. Dec. 13 digest (data as of Dec. 12, 6:00 a.m.): ADD Ng, Remy — Y12 Mixed Epee 2:30 PM; Caden Wu (Cadet) and Miles Wu (Y12) no longer listed. Mon. Dec. 14 digest unchanged.",
+      "print_hint": "PAST: results watch only."
     },
     {
       "id": "ft-njfa-div3-owen-li-2026-12-01",
@@ -1716,14 +1730,14 @@
       "id": "desk-lead-tashkent-imrek-2026-12-07",
       "kind": "graf",
       "headline": "Imrek Brothers Share a Podium in Tashkent",
-      "body": "Two American brothers stood on the same World Cup podium on Saturday. Elijah and Samuel Imrek each won bronze in men's epee at the Tashkent World Cup in Uzbekistan on Dec. 5, in a field of 289. For Elijah, seeded 46th, it was his first senior international medal. He won three main-draw bouts by a single touch, including 14–13 over third seed Mencarelli of Italy, the European champion, before losing 15–13 to Egypt's Mohamed Elsayed in the semifinal. Samuel, the 2024 Pan American champion, beat fifth seed Yamada of Japan 15–8 in the quarterfinal, then lost 15–13 to the eventual winner, Germany's Marco Brinkmann, who started as the 64th seed. The next day the U.S. men's team of Gabriel Feinberg, Elijah Imrek, Oleg Knysh and Ariel Simmons, seeded 10th, beat second-seeded France 45–43 on its way to team bronze. On the women's side, Alexandra Ndolo won Kenya's first World Cup gold.",
-      "word_count": 151,
+      "body": "Two American brothers shared a World Cup podium on Dec. 5. Elijah and Samuel Imrek each took bronze in men's epee at the Tashkent World Cup in Uzbekistan, in a field of 289. For Elijah, seeded 46th, it was his first senior international medal; he lost 15–13 in the semifinal to Egypt's Mohamed Elsayed. Samuel, the 2024 Pan American champion, lost 15–13 to the eventual winner, Germany's Marco Brinkmann, the 64th seed. The next day the U.S. men's team beat second-seeded France 45–43 on its way to team bronze, and Alexandra Ndolo won Kenya's first World Cup gold.",
+      "word_count": 98,
       "source": "desk",
       "from": "clark",
       "target_week": "next",
       "vetted": false,
-      "slot_hint": "lead",
-      "suggested_slot": "lead",
+      "slot_hint": "secondary",
+      "suggested_slot": "secondary",
       "tags": [
         "lead",
         "fie",
@@ -1754,8 +1768,10 @@
         }
       ],
       "print_hint": "Lead (2 columns) unless SJCC results bring a strong club result; then this becomes Secondary A. No club angle — say so honestly in the budget.",
-      "vet_notes": "Clark draft, Monday full pass 2026-12-07. FIE's own report (tier 1). Needs Frank's Vet.",
-      "created_at": "2026-12-07T09:20:00-05:00"
+      "vet_notes": "Clark draft, Monday full pass 2026-12-07. FIE's own report (tier 1). Needs Frank's Vet.\n[2026-12-14 Monday full pass] Frank chat Dec. 8 (as relayed in the 2026-12-14 Monday full-pass brief): Tashkent moves to a secondary story. Trimmed to a secondary-length body from the same FIE facts (old lead body kept as body_lead_version). Still unvetted.",
+      "created_at": "2026-12-07T09:20:00-05:00",
+      "body_lead_version": "Two American brothers stood on the same World Cup podium on Saturday. Elijah and Samuel Imrek each won bronze in men's epee at the Tashkent World Cup in Uzbekistan on Dec. 5, in a field of 289. For Elijah, seeded 46th, it was his first senior international medal. He won three main-draw bouts by a single touch, including 14–13 over third seed Mencarelli of Italy, the European champion, before losing 15–13 to Egypt's Mohamed Elsayed in the semifinal. Samuel, the 2024 Pan American champion, beat fifth seed Yamada of Japan 15–8 in the quarterfinal, then lost 15–13 to the eventual winner, Germany's Marco Brinkmann, who started as the 64th seed. The next day the U.S. men's team of Gabriel Feinberg, Elijah Imrek, Oleg Knysh and Ariel Simmons, seeded 10th, beat second-seeded France 45–43 on its way to team bronze. On the women's side, Alexandra Ndolo won Kenya's first World Cup gold.",
+      "updated_at": "2026-12-14T09:00:00-05:00"
     },
     {
       "id": "desk-by-the-book-bumping-2026-12-07",
@@ -1868,11 +1884,17 @@
           "claim": "Sarah Sun, Kang Sun and Eric Anderson are not in roster/people.json; FencingTracker is a mirror, not an official page. Not added to the roster this pass; official USA Fencing entrant check (Fairfax 12154) not made (fencing-api call cap).",
           "source": "roster/people.json",
           "status": "names print as FT lists them only if Frank includes the board; check the USA Fencing entrant list at compose"
+        },
+        {
+          "claim": "Re-checked: Fairfax 14/6 (13 epee), Austin 3/1, Boston 1/1, names unchanged",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-14 8:58 AM ET)",
+          "status": "scraped; unchanged since Dec. 7"
         }
       ],
       "print_hint": "Optional travel board (cut-order step 2: shrink before dropping). Nearby Tournaments (Z1 + Dec. 13 locals) comes first. Fairfax counts unchanged since Nov. 23 (14/6); Austin 3/1, Boston 1/1 unchanged.",
-      "vet_notes": "Monday full pass 2026-12-07. Scraped; needs Frank's Vet.",
-      "created_at": "2026-12-07T09:20:00-05:00"
+      "vet_notes": "Monday full pass 2026-12-07. Scraped; needs Frank's Vet.\n[2026-12-14 Monday full pass] Entries unchanged. These events are this coming weekend, so the board is proposed for No. 10. Fairfax official entrant cross-check not made (fencing-api call budget).",
+      "created_at": "2026-12-07T09:20:00-05:00",
+      "updated_at": "2026-12-14T09:00:00-05:00"
     },
     {
       "id": "ft-njfa-div3-owen-li-2026-12-08",
@@ -1931,7 +1953,8 @@
         "result",
         "national",
         "sjcc",
-        "do-not-print-places"
+        "do-not-print-places",
+        "excluded-frank-2026-12-08"
       ],
       "rows": [
         [
@@ -1972,8 +1995,8 @@
         ]
       ],
       "row_count": 6,
-      "print_hint": "Do not print these places. National bar is top 32; all six places are 102nd or worse. Dec. 7 USA Fencing entrant counts on file for tournament 12428: CDTME 159, JNRME 184, JNRWE 152, CDTWE 142, so each place is in the bottom half. Keep as staging facts. If Club Results mentions December SJCC, use an 'also fenced' line (Nico Ng, Amina Gore, Anayaa Sheth) with no places, and only if Frank wants that.",
-      "vet_notes": "Daily FT quick look 2026-12-10 (7:58 AM ET). New versus Dec. 9: December SJCC is on the club results page with 6 Elite FC result rows. Staged unvetted. Not a strong result. No Brendan Mendez row on this tournament.",
+      "print_hint": "EXCLUDED by Frank (Dec. 8): do not print, no also-fenced line.",
+      "vet_notes": "Daily FT quick look 2026-12-10 (7:58 AM ET). New versus Dec. 9: December SJCC is on the club results page with 6 Elite FC result rows. Staged unvetted. Not a strong result. No Brendan Mendez row on this tournament.\n[2026-12-14] Frank chat Dec. 8 (as relayed in the 2026-12-14 Monday full-pass brief): leave out completely; no \"also fenced\" line. Not proposed for No. 10.",
       "provenance": [
         {
           "type": "web",
@@ -1985,7 +2008,202 @@
         }
       ],
       "created_at": "2026-12-10T07:58:00-05:00",
-      "updated_at": "2026-12-10T07:58:00-05:00"
+      "updated_at": "2026-12-14T09:00:00-05:00"
+    },
+    {
+      "id": "fencingapi-z1-results-2026-12-12",
+      "kind": "result",
+      "headline": "Z1 Tournament of Champions (Newtown, Conn., Dec. 12–13): three strong Elite FC finishes",
+      "body": "USA Fencing final results for the Z1 Tournament of Champions (RYC/RJCC, NYA Sports & Fitness, Newtown, Conn., Dec. 12–13), read through fencing-api (live, final: true) at 8:59 AM ET Dec. 14. Strong Elite FC finishes against the regional bar (top 16, not in the bottom half): Penny Young, 9th of 53 in Youth 12 Women (Sun. Dec. 13); Mila Siu, 13th of 48 in Cadet Women (Sun. Dec. 13); Rahi Shah-Mirani, 8th of 22 in Youth 10 Men (Sun. Dec. 13). No ratings earned by Elite FC fencers. Other Elite FC places at Z1 are below the print bar or in the bottom half of their fields and are not staged for print.",
+      "source": "fencingapi",
+      "from": "fencing-api (USA Fencing results)",
+      "url": "https://member.usafencing.org/details/tournaments/12141",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "regional",
+        "z1"
+      ],
+      "rows": [
+        [
+          "Youth 12 Women",
+          "Penny Young",
+          "9th of 53"
+        ],
+        [
+          "Cadet Women",
+          "Mila Siu",
+          "13th of 48"
+        ],
+        [
+          "Youth 10 Men",
+          "Rahi Shah-Mirani",
+          "8th of 22"
+        ]
+      ],
+      "row_count": 3,
+      "facts": [
+        {
+          "claim": "Y12WE (event 75426), 53 fencers: Young, Penelope 9 (not tied)",
+          "source": "fencingapi live /v1/usfa/tournaments/12141/events/75426/results, fetched_at 2026-12-14T13:59:48Z (8:59 AM ET), final true",
+          "status": "USA Fencing official results via fencing-api; unvetted (Frank vets)"
+        },
+        {
+          "claim": "CDTWE (event 75450), 48 fencers: Siu, Mila 13 (not tied)",
+          "source": "fencingapi live /v1/usfa/tournaments/12141/events/75450/results, fetched_at 2026-12-14T13:59:42Z (8:59 AM ET), final true",
+          "status": "same"
+        },
+        {
+          "claim": "Y10ME (event 75429), 22 fencers: Shah Mirani, Rahi 8 (not tied)",
+          "source": "fencingapi live /v1/usfa/tournaments/12141/events/75429/results, fetched_at 2026-12-14T13:59:58Z (8:59 AM ET), final true",
+          "status": "same"
+        },
+        {
+          "claim": "Elite FC results also fetched for JNRWE 75444, CDTME 75447, Y14WE 75420, Y14ME 75417 (and the other Y10ME/CDTWE rows): all outside the top 16 or in the bottom half of the field; not staged for print. No Elite FC rating earned in any of the seven events.",
+          "source": "same endpoints, 2026-12-14 8:59 AM ET",
+          "status": "do not print"
+        },
+        {
+          "claim": "Names print via roster: 'Young, Penelope' -> Penny Young; 'Shah Mirani, Rahi' -> Rahi Shah-Mirani; 'Siu, Mila' -> Mila Siu",
+          "source": "roster/people.json",
+          "status": "roster"
+        }
+      ],
+      "print_hint": "Club Results box. Regional bar = top 16; none of the three is in the bottom half. No 'also fenced' line. Results not yet on the FencingTracker club page (8:58 AM ET); fencing-api cache club-results also empty (cache lag, not a disagreement).",
+      "provenance": [
+        {
+          "type": "api",
+          "source": "fencingapi",
+          "endpoint": "/v1/usfa/tournaments/12141/events/{75426,75450,75429}/results?live=true",
+          "fetched_at": "2026-12-14T13:59:42Z",
+          "fetched_at_et": "2026-12-14 8:59 AM ET",
+          "underlying": "member.usafencing.org results"
+        }
+      ],
+      "vet_notes": "Monday full pass 2026-12-14. New: first results from the Dec. 12–13 weekend. Unvetted until Frank vets (fencingapi rule).",
+      "created_at": "2026-12-14T09:00:00-05:00"
+    },
+    {
+      "id": "desk-holiday-party-recap-2026-12-14",
+      "kind": "graf",
+      "headline": "Holiday Party Caps the Year",
+      "body": "Elite FC's annual Holiday Party was Friday night, Dec. 11. The club invited every fencer and parent to come at 7 p.m. for food, drinks, desserts and music, and to celebrate everything the club accomplished this year.",
+      "word_count": 38,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "lead",
+      "suggested_slot": "club-events",
+      "related_item": "email-holiday-party-2026-12-11",
+      "tags": [
+        "club",
+        "event",
+        "holiday-party",
+        "past-tense"
+      ],
+      "facts": [
+        {
+          "claim": "Party Fri. Dec. 11, 7:00 p.m.; all parents and kids welcome; food, desserts, drinks, music",
+          "source": "club Mailchimp 'Holiday Party Tonight!' Dec. 11 (message-ID <d0ff43e598e6fe5cb242389b7.f656c71db1.20261211151731.bf14b06211.4b1f057d@mail67.atl91.mcsv.net>) + Dec. 4 / Nov. 16 club emails",
+          "status": "auto-vetted club email (invitation facts only)"
+        },
+        {
+          "claim": "'celebrate everything we have accomplished'",
+          "source": "club Mailchimp Nov. 16 (message-ID <d0ff43e598e6fe5cb242389b7.f656c71db1.20261116151823.8f59fffb3b.49d225ef@mail67.atl91.mcsv.net>)",
+          "status": "auto-vetted"
+        }
+      ],
+      "print_hint": "Past tense from the invitations only: no turnout, no venue, no who-was-there, no invented details. Grows into the lead only if Frank sends a photo or a few lines (e.g. the Coach Nick photo/comic).",
+      "vet_notes": "Frank chat Dec. 8 (as relayed in the 2026-12-14 Monday full-pass brief): the Holiday Party is the most important thing this issue; Frank would look for a photo of Coach Nick from last year and maybe make a comic/image. Neither has arrived (gazette inbox checked 2026-12-14 9:00 AM ET; no message from Frank since Oct. 7). The party has now happened, so this is a past-tense Clark draft built only from the invitation emails. Question for Frank: keep or drop.",
+      "created_at": "2026-12-14T09:00:00-05:00"
+    },
+    {
+      "id": "desk-winter-entries-2026-12-14",
+      "kind": "graf",
+      "headline": "The Winter Calendar Fills In",
+      "body": "Elite FC entries are piling up for the new year: 4 entries from 3 fencers at the Neil Lazar ROC in Bridgeport, Conn. (Jan. 1–3); 6 from 3 at the Junior Olympics and January NAC in Oklahoma City (Jan. 8–11); 18 from 12 at Capitol Clash in Oxon Hill, Md. (Jan. 16–18); and 5 from 3 at the February NAC in Richmond, Va. (Feb. 12–15), where regular fees end Dec. 16.",
+      "word_count": 66,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "shorts",
+      "suggested_slot": "shorts",
+      "tags": [
+        "club",
+        "registrations",
+        "upcoming"
+      ],
+      "facts": [
+        {
+          "claim": "Counts (active entries / club members): Neil Lazar Div1/Div2/Veteran ROC 4/3; Junior Olympics + January NAC 6/3; Capitol Clash SYC/RCC & Y8 18/12 (one withdrawn row not counted); February NAC 5/3",
+          "source": "https://fencingtracker.com/club/100261977/Elite%20FC/registrations (2026-12-14 8:58 AM ET); snapshot staging/weeks/next/sources/ft-registrations-2026-12-14.json",
+          "status": "scraped registrations: unvetted"
+        },
+        {
+          "claim": "Neil Lazar ROC Jan. 1–3, 2027, University of Bridgeport",
+          "source": "https://fencingtracker.com/tournament/1813",
+          "status": "scraped"
+        },
+        {
+          "claim": "February NAC Feb. 12–15, 2027, Greater Richmond Convention Center; Regular Fee Deadline Dec. 16, 2026",
+          "source": "https://www.usafencing.org/2027-february-nac (retrieved 2026-12-14 ~9:05 AM ET)",
+          "status": "verified-usafencing"
+        },
+        {
+          "claim": "JO + January NAC Jan. 8–11, Oklahoma City; Capitol Clash Jan. 16–18, Oxon Hill, Md. (Gaylord National)",
+          "source": "usafencing.org JO page (on file) + FencingTracker registrations",
+          "status": "verified / scraped"
+        }
+      ],
+      "print_hint": "Counts only, no names (the Capitol Clash list includes two names not yet in the roster). Filler/upcoming short; Frank asked to build around upcoming events.",
+      "vet_notes": "Clark draft, Monday full pass 2026-12-14. New since Dec. 7 on FT: Capitol Clash 16/10 -> 18/12 (adds Amina Gore CDTWE, Lyra Winton Y14WE, Theodore Winton Y8ME; Nico Ng CDTME now withdrawn); Duel of the East Coast 3/2 -> 7/4; American Challenge 5/4 -> 9/6; new tournaments Wildcat SYC/RCC (Penny Young x3) and Absolute Foundation (Nico and Remy Ng). Needs Frank's Vet.",
+      "created_at": "2026-12-14T09:00:00-05:00"
+    },
+    {
+      "id": "desk-lead-z1-2026-12-14",
+      "kind": "graf",
+      "headline": "Three Top-16 Finishes at Z1",
+      "body": "Three Elite FC fencers finished in the top 16 at the Z1 Tournament of Champions in Newtown, Conn., on Dec. 12–13. Penny Young placed 9th of 53 in Youth 12 Women. Mila Siu finished 13th of 48 in Cadet Women. Rahi Shah-Mirani took 8th of 22 in Youth 10 Men. All three came on Sunday, the second day of the regional youth and junior-cadet tournament. Next up is a busy road weekend, Dec. 18–20: Elite FC fencers are entered in Fredericksburg, Va., Round Rock, Texas, and Norton, Mass. (see On the Road).",
+      "word_count": 92,
+      "source": "desk",
+      "from": "clark",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "lead",
+      "suggested_slot": "lead",
+      "related_item": "fencingapi-z1-results-2026-12-12",
+      "tags": [
+        "lead",
+        "club",
+        "result",
+        "z1"
+      ],
+      "facts": [
+        {
+          "claim": "Places and field sizes",
+          "source": "fencingapi-z1-results-2026-12-12 (USA Fencing final results via fencing-api, 2026-12-14 8:59 AM ET)",
+          "status": "unvetted (fencingapi)"
+        },
+        {
+          "claim": "Z1 = RYC/RJCC, NYA Sports & Fitness, Newtown, Conn., Dec. 12–13; Y12WE, CDTWE, Y10ME all on Sun. Dec. 13",
+          "source": "fencingapi live /v1/usfa/tournaments/12141 (2026-12-14 8:59 AM ET)",
+          "status": "USA Fencing catalog"
+        },
+        {
+          "claim": "Dec. 18–20 entries at Fairfax Challenge (Fredericksburg, Va.), Austin Challenge (Round Rock, Texas), Boston Fencing Club RYC/RCC (Norton, Mass.)",
+          "source": "FT registrations 2026-12-14 8:58 AM ET",
+          "status": "scraped"
+        }
+      ],
+      "print_hint": "Lead unless Frank sends a party photo/recap (then the party leads and this becomes Secondary A). Strong finishes only; no other Z1 places.",
+      "vet_notes": "Clark draft, Monday full pass 2026-12-14. Needs Frank's Vet.",
+      "created_at": "2026-12-14T09:00:00-05:00"
     }
   ]
 }

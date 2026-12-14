@@ -1,5 +1,31 @@
 # Issue No. 10 — pass log
 
+## 2026-12-14 Monday full pass + No. 10 budget v2 (8:57–9:06 AM ET)
+
+**Retarget:** No. 10 (budget v1 built Dec. 7 for Tue. Dec. 8) was never submitted or published, so the next issue is still No. 10, now week of Dec. 14, target Tue. Dec. 15 (alt Wed. Dec. 16). Lineup patched in place; budget-versions.json keeps v1 and adds v2.
+
+**Frank chat Dec. 8 (as relayed in today's brief; applied):** SJCC (Dec. 4–6) and Remy's Fencers Club Youth Epee Cup are left out completely, no "also fenced". Build around upcoming events; mention the March NAC again; the Holiday Party (Fri. Dec. 11, 7 p.m.) was the most important thing; Frank would look for a photo of Coach Nick from last year and maybe make a comic/image; Tashkent moves to a secondary story. The verbatim chat text is not on file, so no record_chat_decision entry was written.
+
+**Email (AgentMail efc.weekly), first and second pass:** nothing new since the 7:55 AM ET daily pass (newest thread is the Mon. Dec. 14 Chunky Monkey digest, already processed). Second pass right before the budget build (~9:05 AM ET): still nothing new. No mail from Frank since Oct. 7, so no Coach Nick photo or comic. No labels changed.
+
+**USA Fencing results via fencing-api (live, final):** Z1 Tournament of Champions (USA Fencing 12141, Newtown, Conn., Dec. 12–13) results are posted. Seven epee events with Elite FC entries read (75444 JNRWE, 75447 CDTME, 75420 Y14WE, 75450 CDTWE, 75426 Y12WE, 75417 Y14ME, 75429 Y10ME; fetched 8:59 AM ET). Strong (regional bar: top 16, not bottom half): Penny Young 9th of 53 Y12WE; Mila Siu 13th of 48 CDTWE; Rahi Shah-Mirani 8th of 22 Y10ME. All other Elite FC places are below the bar or in the bottom half; not staged for print. No Elite FC rating earned. Staged as fencingapi-z1-results-2026-12-12 (unvetted) + lead draft desk-lead-z1-2026-12-14. fencing-api cached club-results since Dec. 11: 0 items (cache lag, not a disagreement). 11 fencing-api calls this pass.
+
+**FencingTracker club results** (1 fetch, 8:58 AM ET): no new tournament versus this morning; Z1, NYFA Youth Cup #2, Wanglei December Super Cup and Fencers Club Youth Epee Cup not on the club page yet. Z1 is on USA Fencing but not yet mirrored on FT.
+
+**FencingTracker registrations** (Monday-only, 1 fetch, 8:58 AM ET; snapshot sources/ft-registrations-2026-12-14.json): Z1 gone (past). Fairfax 14/6, Austin 3/1, Boston 1/1, Neil Lazar 4/3, JO + January NAC 6/3, Miles Chamley-Watson 2/1, February NAC 5/3, Cherry Blossom 1/1 all unchanged by name. Capitol Clash 16/10 -> 18/12 (adds Amina Gore CDTWE, Lyra Winton Y14WE, Theodore Winton Y8ME; Nico Ng CDTME now withdrawn). Duel of the East Coast 3/2 -> 7/4 and American Challenge 5/4 -> 9/6 (Nico and Remy Ng added). New: Wildcat SYC/RCC (Penny Young x3), Absolute Foundation (Nico and Remy Ng). March NAC 10/7 -> 11/8, but the new row is the Brendan Mendez listing (skipped per the standing rule), so the printable list is unchanged at 10/7. Lyra and Theodore Winton are not in the roster (counts only in print).
+
+**AskFRED** (1 call): no Elite FC-relevant change; NYFA Youth Cup #2 and the Wanglei December Super Cup are not AskFRED tournaments (not in the fencing-api AskFRED catalog either), so Dec. 13 local results remain a watch. Medeo Youth Challenge #6 (Jan. 3) preregistration via fencing-api: nobody entered yet. Bernards HS (Dec. 19) no Elite FC entries; NJFA Dec. 29 left off (hold).
+
+**Web:** FIE news: Shanghai foil World Cup only (no new epee since Tashkent). USA Fencing epee feed stale. usafencing.org 2027 February NAC page: Regular Fee Deadline Dec. 16, 2026 (new Deadlines row); March NAC page: Jan. 6 re-confirmed. NJ.com boys/girls fencing: still 2025–26 season pages. Google News RSS (fencing epee / +New Jersey): nothing relevant. Bout-Buddy (secondary) says Neil Lazar ROC registration closed Dec. 6; not used for print.
+
+**X** (6 calls): FIE timeline (Shanghai foil only); NJSIAA (no fencing); NJIT Fencing (ranked No. 1 in the USFCA November poll; all weapons, not staged); Princeton (season finale Dec. 6); search for epee World Cup/NAC posts (Tashkent/Ndolo coverage only; one post notes the Tashkent event was relocated from Richmond, B.C.; lead only, not staged); NJ HS fencing search: 0 results.
+
+**Clean step:** names checked against roster/people.json (Penny Young, Rahi Shah-Mirani, Mila Siu via roster forms). Retired: Z1 board and Dec. 13 locals board (past), pre-party "this Friday" reminder, Z1 Dec. 10 late-registration row, Dec. 11–13 Xiongan Epee on Screen row. Party rewritten as a past-tense draft from the invitations only (desk-holiday-party-recap-2026-12-14). Tashkent trimmed to a ~100w secondary. New short desk-winter-entries-2026-12-14 (entry counts only).
+
+**Budget v2:** budget-demo/out/budget-no-10-2026-12-15-v2.html (not committed). Meter: 10% as built (only vetted items can be placed); about 50% with everything proposed vetted; fillers in the bank (classes table, Epee on Screen, Photo from History, camp art) would take it to roughly 80%.
+
+**For Frank:** Z1 brought three strong finishes: Penny Young 9th of 53 (Youth 12 Women), Mila Siu 13th of 48 (Cadet Women), Rahi Shah-Mirani 8th of 22 (Youth 10 Men). Proposed as the lead. Party: keep a past-tense line or drop it? Coach Nick photo/comic hasn't arrived. Dec. 13 local results not posted yet.
+
 ## 2026-12-14 daily email check + FencingTracker quick look (7:55 AM ET)
 
 **Email (AgentMail efc.weekly):** four new messages, all ingested and labeled processed. Paginated the whole inbox (91 threads), including spam/blocked/unauthenticated/trash; these were the only non-trash threads not already labeled processed. Two older October messages sit in trash and were left alone (Wed. Oct. 7 Chunky Monkey digest; Gmail forwarding confirmation). All four senders are on the auto-vet allowlist. No weekend pass ran Sat. Dec. 12 or Sun. Dec. 13, so those digests were picked up today.
