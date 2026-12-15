@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-01T04:05:00-05:00",
+  "updated_at": "2026-12-15T08:00:00-05:00",
   "note": "Media for Issue No. 10. Carried at the No. 9 roll-forward: Photo from History 10 (Tímea Nagy), the two Winter Camp graphics, and the held Kiefer Meinhardt podium group. Cobra Challenge photos from No. 9 stay in staging/weeks/2026-12-01/media/.",
   "items": [
     {
@@ -73,6 +73,42 @@
       "h": 480,
       "used_in_no7": false,
       "note": "Landscape 640x480. Extracted from the same newsletter but not used in No. 7 proof v1: Frank asked for the two-girl photo (Mila and Stella) and the Penny photo. This frame is a wider podium group; Stella is not clearly identifiable, and the other medalists are not named in the club email. Held for Frank if he wants it. Image normalized (EXIF orientation applied, saved as JPEG) so printed pixels match the displayed frame; not cropped."
+    },
+    {
+      "kind": "photo",
+      "source": "email",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+      "retrieved_at": "2026-12-15T08:00:00-05:00",
+      "vetted": false,
+      "w": 640,
+      "h": 480,
+      "id": "media-club-newsletter-group-2026-12-14",
+      "filename": "club-newsletter-group-2026-12-14.jpg",
+      "media_path": "staging/weeks/next/media/club-newsletter-group-2026-12-14.jpg",
+      "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/93859264-8bc1-8092-b437-f65a5e5952a9.jpg",
+      "caption": "Elite FC fencers gathered in the club salle.",
+      "alt": "A large group of young fencers posing together in the Elite FC salle.",
+      "parent_item_id": "desk-holiday-party-recap-2026-12-14",
+      "note": "Landscape 640x480, first of two photos at the bottom of the Dec. 14 club newsletter, which thanks families for the Holiday Party. The email does not caption the photo or say where or when it was taken, so do not caption it as the Holiday Party unless Frank confirms. Names not captioned. Unvetted photo: Frank vets photos. Candidate for the party piece, which Frank called the most important item this issue."
+    },
+    {
+      "kind": "photo",
+      "source": "email",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+      "retrieved_at": "2026-12-15T08:00:00-05:00",
+      "vetted": false,
+      "w": 640,
+      "h": 480,
+      "id": "media-club-newsletter-podium-2026-12-14",
+      "filename": "club-newsletter-podium-2026-12-14.jpg",
+      "media_path": "staging/weeks/next/media/club-newsletter-podium-2026-12-14.jpg",
+      "url": "https://mcusercontent.com/d0ff43e598e6fe5cb242389b7/images/dbb5a042-8eec-de2f-9859-73e3c9a1009c.jpeg",
+      "caption": "Young medalists on the podium with medals and trophies.",
+      "alt": "Four young fencers wearing medals stand on a three-tier podium, flanked by two adults.",
+      "parent_item_id": "email-mailchimp-weekend-results-2026-12-14",
+      "note": "Landscape 640x480, second photo at the bottom of the Dec. 14 club newsletter. EXIF capture time Dec. 13, 2026, 12:21 (iPhone 17 Pro Max). The email does not caption it or name the event or the people; banners are partly hidden. Do not name anyone in the caption unless Frank identifies them. Unvetted photo: Frank vets photos."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-14T09:00:00-05:00",
+  "updated_at": "2026-12-15T08:00:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -362,10 +362,19 @@
           "retrieved_at": "2026-12-14T07:55:00-05:00",
           "vetted_by": "auto-club-mailchimp",
           "note": "Fri. Dec. 11 club Mailchimp (10:17 AM ET, after Friday's 7:53 AM ET daily pass); ingested Mon. Dec. 14 daily pass. Day-of reminder: 'Tonight we will have our annual Elite FC Holiday Party!! The party will start @ 7:00pm. All parents and kids are welcome to come!!' Food, desserts, drinks, music etc. Time already staged. No venue, cost, or RSVP. Body not changed. The party was Dec. 11, so the announcement is now past. Same-email class reminders (lessons today and tomorrow; no Mini-Musketeers group class today; Intermediate Group Class today 5:00 p.m.; Sat. Musketeers 11:00 a.m., Advanced 1:00 p.m.) were for Dec. 11–12 and were not staged (classes stay excluded)."
+        },
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class + Thank You!🙏",
+          "received_at": "2026-12-14T10:33:45-05:00",
+          "retrieved_at": "2026-12-15T08:00:00-05:00",
+          "note": "Club newsletter sent Mon. Dec. 14 after the Monday full pass; picked up on the Tue. Dec. 15 daily pass. Thank-you for the Holiday Party: 'We want to say a huge THANK YOU to everyone who attended and supported our annual Holiday Party!' No turnout or other new party facts. Two photos at the bottom of the email extracted to media (group in the salle; podium)."
         }
       ],
       "created_at": "2026-11-16T21:56:35-05:00",
-      "updated_at": "2026-12-14T09:00:00-05:00",
+      "updated_at": "2026-12-15T08:00:00-05:00",
       "carried_from": "staging/weeks/2026-12-01",
       "carry_note": "Ran in No. 9 (and earlier). Party Fri. Dec. 11, 7:00 p.m., still upcoming. Time is now from the Dec. 4 club Mailchimp (auto-vetted). Venue, cost, and RSVP are still not in any vetted source; the 17 Watchung Ave line remains the newsletter sign-off, not clearly the party location.",
       "carried_at": "2026-12-01T04:05:00-05:00"
@@ -2082,10 +2091,19 @@
           "fetched_at": "2026-12-14T13:59:42Z",
           "fetched_at_et": "2026-12-14 8:59 AM ET",
           "underlying": "member.usafencing.org results"
+        },
+        {
+          "type": "web",
+          "source": "fencingtracker",
+          "url": "https://fencingtracker.com/club/100261977/Elite%20FC/results",
+          "retrieved_at": "2026-12-15T07:56:00-05:00",
+          "method": "daily FT quick look, one fetch",
+          "note": "Z1 Tournament of Champions now mirrored on the FencingTracker club page (12 results). Places agree with the USA Fencing results staged here: Young, Penelope 9 Y12WE; Siu, Mila 13 CDTWE; Shah Mirani, Rahi 8 Y10ME. Also listed: Cheng, Bryce 12 Y10ME (bottom half of 22, not for print); Sullivan, Adela 22 JNRWE; Young, Penelope 33 JNRWE and 30 Y14WE; Gore, Amina 39 JNRWE and 24 CDTWE; Shah-Mirani, Ash 33 Y14ME; Gore, Noah 91 CDTME and 80 Y14ME. No ratings earned."
         }
       ],
       "vet_notes": "Monday full pass 2026-12-14. New: first results from the Dec. 12–13 weekend. Unvetted until Frank vets (fencingapi rule).",
-      "created_at": "2026-12-14T09:00:00-05:00"
+      "created_at": "2026-12-14T09:00:00-05:00",
+      "updated_at": "2026-12-15T08:00:00-05:00"
     },
     {
       "id": "desk-holiday-party-recap-2026-12-14",
@@ -2204,6 +2222,125 @@
       "print_hint": "Lead unless Frank sends a party photo/recap (then the party leads and this becomes Secondary A). Strong finishes only; no other Z1 places.",
       "vet_notes": "Clark draft, Monday full pass 2026-12-14. Needs Frank's Vet.",
       "created_at": "2026-12-14T09:00:00-05:00"
+    },
+    {
+      "id": "email-mailchimp-weekend-results-2026-12-14",
+      "kind": "result",
+      "headline": "Club newsletter weekend results: local medals for Madeline Siu and Remy Ng",
+      "body": "Club newsletter 'Group Class + Thank You!' (Mon. Dec. 14, 10:33 AM ET): \"Congrats to everyone who competed in regional and local competitions this weekend! We had some pretty solid results!\" Z1 Tournament: Adela Sullivan - top 32 in Juniors; Penny Young - 9th place in Y12 and top 32 in Juniors; Mila Siu - 13th place in Cadet; Amina Gore - top 32 in Cadet; Rahi Shah-Mirani - 8th place in Y10; Bryce Cheng - 12th place Y10. NYFA Youth Cup: Madeline Siu - 3rd place Y8. NYAC Men's Elite: Nico Ng - 5th place. Wanglei Youth Cup: Remy Ng - 3rd place Y12; Christina Jiang - 7th place Y12. No field sizes given. The newsletter also thanks everyone who attended and supported the annual Holiday Party.",
+      "source": "email",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "subject": "Group Class + Thank You!🙏",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-club-mailchimp",
+      "vetted_at": "2026-12-15T08:00:00-05:00",
+      "slot_hint": "club_results",
+      "suggested_slot": "club_results",
+      "tags": [
+        "club",
+        "result",
+        "local",
+        "weekend-2026-12-13"
+      ],
+      "rows": [
+        [
+          "NYFA Youth Cup #2",
+          "Madeline Siu",
+          "3rd, Y8"
+        ],
+        [
+          "Wanglei December Super Cup (newsletter: Wanglei Youth Cup)",
+          "Remy Ng",
+          "3rd, Y12"
+        ],
+        [
+          "Wanglei December Super Cup (newsletter: Wanglei Youth Cup)",
+          "Christina Jiang",
+          "7th, Y12"
+        ],
+        [
+          "NYAC Men's Elite",
+          "Nico Ng",
+          "5th"
+        ]
+      ],
+      "row_count": 4,
+      "facts": [
+        {
+          "claim": "Madeline Siu, 3rd place, Y8, NYFA Youth Cup (Sun. Dec. 13; she was entered in 9:00 a.m. Y8 Mixed Epee per the Chunky Monkey digests)",
+          "source": "club newsletter <d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+          "status": "auto-vetted club email; medal"
+        },
+        {
+          "claim": "Remy Ng, 3rd place, Y12, Wanglei Youth Cup; Christina Jiang, 7th place, Y12, Wanglei Youth Cup (Sun. Dec. 13; both were entered in 2:30 p.m. Y12 Mixed Epee at the Wanglei Fencing December Super Cup per the Chunky Monkey digests)",
+          "source": "club newsletter <d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+          "status": "auto-vetted club email; Remy medal; Christina 7th, field size not given"
+        },
+        {
+          "claim": "Nico Ng, 5th place, NYAC Men's Elite. Event date not stated in the newsletter; not previously in the No. 10 pile.",
+          "source": "club newsletter <d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+          "status": "auto-vetted club email; date and field size not given"
+        },
+        {
+          "claim": "Z1 lines match the staged USA Fencing / FencingTracker places for Penny Young (9th Y12WE), Mila Siu (13th CDTWE), Rahi Shah-Mirani (8th Y10ME) and Bryce Cheng (12th Y10ME). Club says Penny Young 'top 32 in Juniors'; FencingTracker and fencing-api both list her 33rd in JNRWE. Adela Sullivan 22nd and Amina Gore 24th CDTWE are outside the regional top-16 bar.",
+          "source": "club newsletter; FencingTracker club page 2026-12-15 7:56 AM ET; fencing-api cached club-results",
+          "status": "Z1 already staged in fencingapi-z1-results-2026-12-12"
+        }
+      ],
+      "print_hint": "Medals: Madeline Siu 3rd (Y8, NYFA) and Remy Ng 3rd (Y12, Wanglei) meet the bar (always a medal). Christina Jiang 7th (Y12, Wanglei) and Nico Ng 5th (NYAC Men's Elite) are inside the local top 8 only if the field is large enough that the place is not in the bottom half; no field size given, so do not print those places until a field size is sourced. Bryce Cheng 12th of 22 (Y10ME, Z1) is in the bottom half: do not print. Use the roster names. The newsletter calls the Wanglei event 'Wanglei Youth Cup'.",
+      "vet_notes": "Daily pass 2026-12-15. First club report of the Dec. 13 local results, which were a results watch after the Monday full pass. Auto-vetted (allowlisted club Mailchimp). New strong results for Frank: Madeline Siu 3rd Y8 and Remy Ng 3rd Y12. Budget v2 (Dec. 14) was built before these results arrived.",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class + Thank You!🙏",
+          "received_at": "2026-12-14T10:33:45-05:00",
+          "retrieved_at": "2026-12-15T08:00:00-05:00",
+          "note": "Club newsletter sent Mon. Dec. 14 after the Monday full pass; picked up on the Tue. Dec. 15 daily pass."
+        }
+      ],
+      "created_at": "2026-12-15T08:00:00-05:00",
+      "updated_at": "2026-12-15T08:00:00-05:00"
+    },
+    {
+      "id": "email-mailchimp-arena-epee-challenge-2026-12-14",
+      "kind": "signup_row",
+      "headline": "Local competition this weekend: Y8/Y10/Y12/Y14 Epee Challenge at Arena (Waldwick, NJ)",
+      "body": "Club newsletter 'Group Class + Thank You!' (Mon. Dec. 14): 'Local Competition This Weekend: Y8/Y10/Y12/Y14 Epee Challenge at Arena (Sanctioned)'. Link text: Arena Fencing Academy, Waldwick, NJ, AskFRED. No date, time, or Elite FC entries given.",
+      "source": "email",
+      "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+      "from": "elitefencersclub@111617670.mailchimpapp.com",
+      "subject": "Group Class + Thank You!🙏",
+      "target_week": "next",
+      "vetted": true,
+      "vetted_by": "auto-club-mailchimp",
+      "vetted_at": "2026-12-15T08:00:00-05:00",
+      "board": "Nearby Tournaments",
+      "slot_hint": "signup",
+      "suggested_slot": "nearby-tournaments",
+      "tags": [
+        "nearby_tournaments",
+        "upcoming",
+        "local"
+      ],
+      "print_hint": "Candidate Nearby Tournaments row only if Frank wants it; no Elite FC entries known, no exact day. The Dec. 14 budget v2 built around upcoming events.",
+      "vet_notes": "Daily pass 2026-12-15. Auto-vetted (allowlisted club Mailchimp). Not on the staged Nearby board.",
+      "provenance": [
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261214153340.25a679db10.71d2c9d8@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class + Thank You!🙏",
+          "received_at": "2026-12-14T10:33:45-05:00",
+          "retrieved_at": "2026-12-15T08:00:00-05:00",
+          "note": "Club newsletter sent Mon. Dec. 14 after the Monday full pass; picked up on the Tue. Dec. 15 daily pass."
+        }
+      ],
+      "created_at": "2026-12-15T08:00:00-05:00",
+      "updated_at": "2026-12-15T08:00:00-05:00"
     }
   ]
 }
