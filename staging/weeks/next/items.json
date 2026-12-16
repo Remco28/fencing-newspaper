@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-15T08:00:00-05:00",
+  "updated_at": "2026-12-16T10:00:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -2338,7 +2338,7 @@
         "local"
       ],
       "print_hint": "Candidate Nearby Tournaments row only if Frank wants it; no Elite FC entries known, no exact day. The Dec. 14 budget v2 built around upcoming events.",
-      "vet_notes": "Daily pass 2026-12-15. Auto-vetted (allowlisted club Mailchimp). Not on the staged Nearby board.",
+      "vet_notes": "Daily pass 2026-12-15. Auto-vetted (allowlisted club Mailchimp). Not on the staged Nearby board.\n[2026-12-16 Wednesday skim] AskFRED listing found: Sun. Dec. 20, 2026 at Arena Fencing Academy, Waldwick; preregistration closes Fri. Dec. 18; day registration closes on event day at 9:00 a.m. (Y8, Y12) or 1:00 p.m. (Y10, Y14). The newsletter line said no day; AskFRED supplies Sun. Dec. 20. Fills the missing day only; no Elite FC entries known. Body left as written.",
       "provenance": [
         {
           "type": "email",
@@ -2348,10 +2348,83 @@
           "received_at": "2026-12-14T10:33:45-05:00",
           "retrieved_at": "2026-12-15T08:00:00-05:00",
           "note": "Club newsletter sent Mon. Dec. 14 after the Monday full pass; picked up on the Tue. Dec. 15 daily pass."
+        },
+        {
+          "type": "api",
+          "source": "askfred",
+          "url": "https://www.askfred.net/tournaments/1f842ef3-da33-42c6-a69d-68db6f0ae90f",
+          "retrieved_at": "2026-12-16T09:53:18-05:00",
+          "note": "Wednesday skim 2026-12-16 (scripts/askfred.py tournaments, page 3 of nearby epee): 'Y8/Y10/Y12/Y14 Epee Challenge at Arena (Sanctioned)', Arena Fencing Academy, 152 Franklin Turnpike, Waldwick, NJ; start and end Sun. Dec. 20, 2026; tournament preregistration closes Fri. Dec. 18; not cancelled; USA Fencing sanction 13358 verified. Events call (09:53 ET): seven events, Y8 Mixed; Y10, Y12, Y14 Men's and Women's; event registration closes Sun. Dec. 20 9:00 a.m. (Y8 Mixed, Y12 Men's/Women's) or 1:00 p.m. (Y10 and Y14 Men's/Women's); fee $35. Elite FC entries not checked."
         }
       ],
       "created_at": "2026-12-15T08:00:00-05:00",
-      "updated_at": "2026-12-15T08:00:00-05:00"
+      "updated_at": "2026-12-16T10:00:00-05:00",
+      "askfred_details": {
+        "date": "Sun. Dec. 20, 2026",
+        "prereg_close": "Fri. Dec. 18, 2026",
+        "event_registration_close": "Sun. Dec. 20, 9:00 a.m. (Y8 Mixed, Y12) / 1:00 p.m. (Y10, Y14)",
+        "venue": "Arena Fencing Academy, Waldwick, NJ",
+        "events": [
+          "Y8 Mixed",
+          "Y10 Men's",
+          "Y10 Women's",
+          "Y12 Men's",
+          "Y12 Women's",
+          "Y14 Men's",
+          "Y14 Women's"
+        ],
+        "status": "AskFRED listing, scraped; unvetted"
+      }
+    },
+    {
+      "id": "web-fie-brisbane-2032-recommendation-2026-12-15",
+      "kind": "fact",
+      "headline": "IOC Executive Board recommends fencing for Brisbane 2032",
+      "body": "FIE statement (Dec. 15, 2026): the IOC Executive Board recommended fencing, with all three weapons, for the Brisbane 2032 Olympic Games programme. The final programme will be decided at the 147th IOC Session in April 2027.",
+      "source": "web",
+      "from": "FIE news",
+      "url": "https://fie.org/news/1824-fencing-recommended-for-the-brisbane-2032-olympic-games-by-the-ioc-executive-board",
+      "target_week": "next",
+      "vetted": false,
+      "slot_hint": "shorts",
+      "suggested_slot": "shorts",
+      "tags": [
+        "fie",
+        "olympics",
+        "international",
+        "news"
+      ],
+      "facts": [
+        {
+          "claim": "On Dec. 15, 2026 the IOC Executive Board recommended fencing (epee, foil and sabre) for the Brisbane 2032 Olympic programme; final decision at the 147th IOC Session in April 2027.",
+          "source": "https://fie.org/news/1824-fencing-recommended-for-the-brisbane-2032-olympic-games-by-the-ioc-executive-board (retrieved 2026-12-16 9:56 AM ET)",
+          "status": "FIE's own statement (tier 1); unvetted for print"
+        },
+        {
+          "claim": "FIE post on X, Dec. 15, 2026 12:09 PM ET, repeats the recommendation and April 2027 final decision.",
+          "source": "https://x.com/FIE_fencing/status/2132885863876980967 (retrieved 2026-12-16 ~9:57 AM ET)",
+          "status": "tier-A account on its own news; consistent with FIE site"
+        }
+      ],
+      "print_hint": "Optional international short/filler for No. 10 if space; no club angle. Frank decides.",
+      "vet_notes": "Wednesday skim 2026-12-16. New on FIE news since the Dec. 14 Monday pass. Unvetted.",
+      "provenance": [
+        {
+          "type": "web",
+          "source": "fie",
+          "url": "https://fie.org/news/1824-fencing-recommended-for-the-brisbane-2032-olympic-games-by-the-ioc-executive-board",
+          "retrieved_at": "2026-12-16T09:56:28-05:00"
+        },
+        {
+          "type": "social",
+          "source": "x",
+          "url": "https://x.com/FIE_fencing/status/2132885863876980967",
+          "posted_at": "2026-12-15T17:09:51Z (12:09 PM ET)",
+          "retrieved_at": "2026-12-16T09:57:30-05:00"
+        }
+      ],
+      "created_at": "2026-12-16T10:00:00-05:00",
+      "updated_at": "2026-12-16T10:00:00-05:00"
     }
   ]
 }
