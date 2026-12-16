@@ -1,5 +1,19 @@
 # Issue No. 10 — pass log
 
+## 2026-12-16 daily email check + FencingTracker quick look (7:55 AM ET)
+
+**Email (AgentMail efc.weekly):** two new messages, both ingested and labeled processed. Paginated the whole inbox (95 threads), including spam/blocked/unauthenticated/trash; these were the only non-trash threads not already labeled processed. Two older October messages sit in trash and were left alone. Both senders are on the auto-vet allowlist.
+
+- Club Mailchimp "Winter Camp!❄️⚔️" (Tue. Dec. 15, 10:16 AM ET; allowlisted, auto-vetted by auto-club-mailchimp). Message-ID <d0ff43e598e6fe5cb242389b7.f656c71db1.20261215151654.775b42f1b3.183993ec@mail67.atl91.mcsv.net>. Arrived after Tuesday's daily pass. Reminder: camp Sun. 12/27 to Thu. 12/31, 9:30 a.m.–2:00 p.m., pack a lunch/snack; swag giveaway, professional yoga instructor (yoga/breathing, breath control in competition), K2 Fitness for 2 more strength & conditioning sessions, crepe catering; asks attendees to let the club know as soon as possible for a headcount. All of this is already in the staged Winter Camp reminder (chat-winter-camp-reminder). No new dates, hours, price, or sign-up method. Provenance appended there. Media extract: the embedded 1080x1350 schedule graphic is identical bytes (same URL) to media/winter-camp-schedule-2026-10-22.png, already on file; not re-saved. The 100px club logo, social icons, Mailchimp badge and 1x1 tracking pixel skipped. No MIME attachments.
+
+- Chunky Monkey club-schedule digest "Club schedule · Wednesday, December 16" (Wed. Dec. 16, 7:00 AM ET; auto-vetted by auto-chunkymonkey). Message-ID <010001a27eb94d0a-2a95b625-9198-43c1-99e0-d26c3c851ba8-000000@email.amazonses.com>. Only watched tournament: NYFA Youth Cup #3 (NYFA Brooklyn), Feb. 21, data as of Dec. 15, 6:00 a.m.: "Nobody signed up yet." Same as Tuesday's digest. Not staged. No entries change. No attachments; no media extract.
+
+**FencingTracker** (1 fetch, club results page, 2026-12-16 7:54 AM ET): no new Elite FC result versus the Dec. 15 pass. The club page still leads with Z1 Tournament of Champions (Dec. 12–13, 2026, 12 results), already staged. Next on the page: NJFA Dec. 8 (Owen Li 6th, already staged), December SJCC, NJFA Dec. 1, Cobra Challenge. NYFA Youth Cup #2, the Wanglei December Super Cup, NYAC Men's Elite and the Arena Y8/Y10/Y12/Y14 Epee Challenge are not on the club page. Brendan Mendez listings skipped per the standing rule. URL: https://fencingtracker.com/club/100261977/Elite%20FC/results.
+
+**fencing-api cross-check:** cached club-results since 2026-12-11 returned 12 items (http 200, source=cache, fetched_at 2026-12-14 8:59 AM ET), all Z1, matching the FencingTracker club page. Since 2026-12-14: 0 items. No API-vs-direct mismatch. No Elite FC tournament in progress today, so no live results scrape.
+
+**Result:** nothing new for print; no strong new result and no entries change. Frank not messaged.
+
 ## 2026-12-15 daily email check + FencingTracker quick look (7:56 AM ET)
 
 **Email (AgentMail efc.weekly):** two new messages, both ingested and labeled processed. Paginated the whole inbox (93 threads), including spam/blocked/unauthenticated/trash; these were the only non-trash threads not already labeled processed. Two older October messages sit in trash and were left alone. Both senders are on the auto-vet allowlist.
