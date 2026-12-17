@@ -1,6 +1,6 @@
 {
   "target_week": "next",
-  "updated_at": "2026-12-16T10:00:00-05:00",
+  "updated_at": "2026-12-17T08:00:00-05:00",
   "note": "Hold pile for Issue No. 10. Started at the No. 9 roll-forward 2026-12-01 4:05 AM ET. after-next was empty; still-relevant held and upcoming items copied from staging/weeks/2026-12-01 with carried_from. Carried: Winter Camp reminder (short mention ran in No. 9; camp Dec. 27–31 still upcoming), Holiday Party reminder (Dec. 11, still pending), standing class schedule, Photo from History 10, Deadlines, Epee on Screen, December SJCC travel, March NAC registrations, Z1 Tournament of Champions (Dec. 12–13), Bernards HS (unvetted), and unvetted Maksim Novi Sad results and FIE referee-language secondary (kept unvetted). Not carried: the Cobra lead, official results, turnout short, By the Book, and the Nov. 30 club newsletter, all printed or used in No. 9 and now past.",
   "rolled_forward": {
     "from": [
@@ -2338,7 +2338,7 @@
         "local"
       ],
       "print_hint": "Candidate Nearby Tournaments row only if Frank wants it; no Elite FC entries known, no exact day. The Dec. 14 budget v2 built around upcoming events.",
-      "vet_notes": "Daily pass 2026-12-15. Auto-vetted (allowlisted club Mailchimp). Not on the staged Nearby board.\n[2026-12-16 Wednesday skim] AskFRED listing found: Sun. Dec. 20, 2026 at Arena Fencing Academy, Waldwick; preregistration closes Fri. Dec. 18; day registration closes on event day at 9:00 a.m. (Y8, Y12) or 1:00 p.m. (Y10, Y14). The newsletter line said no day; AskFRED supplies Sun. Dec. 20. Fills the missing day only; no Elite FC entries known. Body left as written.",
+      "vet_notes": "Daily pass 2026-12-15. Auto-vetted (allowlisted club Mailchimp). Not on the staged Nearby board.\n[2026-12-16 Wednesday skim] AskFRED listing found: Sun. Dec. 20, 2026 at Arena Fencing Academy, Waldwick; preregistration closes Fri. Dec. 18; day registration closes on event day at 9:00 a.m. (Y8, Y12) or 1:00 p.m. (Y10, Y14). The newsletter line said no day; AskFRED supplies Sun. Dec. 20. Fills the missing day only; no Elite FC entries known. Body left as written.\n[2026-12-17 daily pass] Club Mailchimp 'Group Class! + NO Footwork Class' (Wed. Dec. 16 10:05 AM ET) repeats the Arena Challenge listing with no new facts. Provenance appended.",
       "provenance": [
         {
           "type": "email",
@@ -2355,10 +2355,21 @@
           "url": "https://www.askfred.net/tournaments/1f842ef3-da33-42c6-a69d-68db6f0ae90f",
           "retrieved_at": "2026-12-16T09:53:18-05:00",
           "note": "Wednesday skim 2026-12-16 (scripts/askfred.py tournaments, page 3 of nearby epee): 'Y8/Y10/Y12/Y14 Epee Challenge at Arena (Sanctioned)', Arena Fencing Academy, 152 Franklin Turnpike, Waldwick, NJ; start and end Sun. Dec. 20, 2026; tournament preregistration closes Fri. Dec. 18; not cancelled; USA Fencing sanction 13358 verified. Events call (09:53 ET): seven events, Y8 Mixed; Y10, Y12, Y14 Men's and Women's; event registration closes Sun. Dec. 20 9:00 a.m. (Y8 Mixed, Y12 Men's/Women's) or 1:00 p.m. (Y10 and Y14 Men's/Women's); fee $35. Elite FC entries not checked."
+        },
+        {
+          "type": "email",
+          "message_id": "<d0ff43e598e6fe5cb242389b7.f656c71db1.20261216150207.af89b5ad8e.3bd17fb2@mail150.atl241.mcsv.net>",
+          "from": "Elite Fencers Club <elitefencersclub@111617670.mailchimpapp.com>",
+          "subject": "Group Class! + NO Footwork Class",
+          "received_at": "2026-12-16T10:05:47-05:00",
+          "retrieved_at": "2026-12-17T07:56:00-05:00",
+          "url": "https://mailchi.mp/f40c1d6fafae/group-class-no-footwork-class?e=f656c71db1",
+          "vetted_by": "auto-club-mailchimp",
+          "note": "Wed. Dec. 16 club Mailchimp, ingested Thu. Dec. 17 daily pass. Repeats 'Local Competition This Weekend: Y8/Y10/Y12/Y14 Epee Challenge at Arena (Sanctioned)', link text Arena Fencing Academy, Waldwick, NJ, AskFRED. Still no day, time, or Elite FC entries. No new facts. Rest of the email is class reminders (lessons Dec. 16-17, Musketeers Group Class Dec. 16 5:00 p.m., Advanced Group Class Dec. 17 6:00 p.m., no Footwork Group Class Dec. 16); classes stay excluded. Media: 100px club logo, social icons, Mailchimp badge and 1x1 tracking pixel only, skipped. No MIME attachments."
         }
       ],
       "created_at": "2026-12-15T08:00:00-05:00",
-      "updated_at": "2026-12-16T10:00:00-05:00",
+      "updated_at": "2026-12-17T08:00:00-05:00",
       "askfred_details": {
         "date": "Sun. Dec. 20, 2026",
         "prereg_close": "Fri. Dec. 18, 2026",
